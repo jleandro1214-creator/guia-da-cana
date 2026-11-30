@@ -1,193 +1,45 @@
-{
-  "gerado": "2026-11-28T22:45:03-03:00",
-  "assuntos": {
-    "cana": [
-      {
-        "titulo": "Governo diz que não falta etanol anidro na entressafra",
-        "resumo": "O Ministério de Minas e Energia afirmou que não há risco de faltar etanol anidro até a próxima safra. A conta já considera a mistura de 32% de etanol na gasolina.",
-        "fonte": "O Povo (Agência Estado)",
-        "link": "https://opovo.com.br/noticias/economia/2026/11/26/ministerio-afasta-risco-de-desabastecimento-de-etanol-anidro-em-entressafra-de-cana-de-acucar.html"
-      },
-      {
-        "titulo": "Etanol hidratado sobe pela sétima semana seguida",
-        "resumo": "Pelo indicador Cepea, o etanol hidratado chegou a cerca de 2 reais e 98 centavos o litro, e o anidro a 3 reais e 54. O açúcar cristal também subiu, e as chuvas pararam a moagem em algumas usinas do Centro-Sul.",
-        "fonte": "Visão Agro",
-        "link": "https://visaoagro.com.br/precos-do-etanol-e-do-acucar-sobem-no-mercado-brasileiro-2/"
-      },
-      {
-        "titulo": "Norte-Nordeste já moeu quase 40% da cana prevista",
-        "resumo": "A região moeu cerca de 23 milhões de toneladas de cana até o fim de outubro, um pouco menos que na safra passada. A previsão para o ciclo todo é de quase 60 milhões de toneladas.",
-        "fonte": "NovaCana",
-        "link": "https://www.novacana.com/noticias/moagem-da-safra-de-cana-2026-27-do-norte-nordeste-se-aproxima-de-40-do-previsto"
-      }
-    ],
-    "politica": [
-      {
-        "titulo": "PL terá a maior bancada do Congresso",
-        "resumo": "O PL elegeu 121 deputados e terá a maior bancada de um partido no Congresso desde 1988. É a primeira vez que o partido do presidente eleito, o PT, não lidera nenhuma das duas Casas.",
-        "fonte": "TV Sim Brasil",
-        "link": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/11/28/partido-lula-fica-sem-maior-bancada-no-congresso"
-      },
-      {
-        "titulo": "Lula busca nome de consenso para vaga no STF",
-        "resumo": "Lula deve se reunir com ministros do Supremo e com os presidentes da Câmara e do Senado para escolher quem ocupará a vaga de Luís Roberto Barroso. Davi Alcolumbre sugeriu o presidente do STJ, Luís Felipe Salomão.",
-        "fonte": "Rádio Pampa (Folhapress)",
-        "link": "https://www.radiopampa.com.br/lula-vai-se-reunir-com-ministros-do-supremo-e-presidente-do-supremo-para-indicar-um-nome-de-consenso-a-vaga-no-tribunal/"
-      },
-      {
-        "titulo": "STF vai julgar regra contra gastos sem previsão de impacto",
-        "resumo": "Entre 11 e 18 de dezembro, o Supremo julga no plenário virtual uma proposta de Gilmar Mendes. Ela trata como inconstitucionais leis que criem despesas ou cortem receitas sem estimar o impacto e sem compensação.",
-        "fonte": "Brasil 247 (com informações do Estadão)",
-        "link": "https://www.brasil247.com/brasil/stf-marca-julgamento-de-proposta-de-gilmar-mendes-contra-pautas-bomba-do-congresso/"
-      },
-      {
-        "titulo": "Escolha de Trabuco para a Fazenda gera reações",
-        "resumo": "A indicação de Trabuco para o Ministério da Fazenda no próximo governo Lula provocou reações de aliados e de opositores.",
-        "fonte": "Veja",
-        "link": "https://veja.abril.com.br/politica/de-durigan-a-flavio-bolsonaro-as-reacoes-a-escolha-de-trabuco-por-lula-na-fazenda/"
-      },
-      {
-        "titulo": "Alckmin deve assumir o Ministério da Segurança",
-        "resumo": "Segundo coluna do Metrópoles, Geraldo Alckmin será o ministro da Segurança no novo governo. Ele avalia chamar Gakiya para ser secretário.",
-        "fonte": "Metrópoles",
-        "link": "https://www.metropoles.com/colunas/igor-gadelha/alckmin-sera-ministro-da-seguranca-e-avalia-convidar-gakiya-para-secretario"
-      }
-    ],
-    "tecnologia": [
-      {
-        "titulo": "Plano da SpaceX de um milhão de satélites preocupa cientistas",
-        "resumo": "A agência americana FCC autorizou a SpaceX a lançar até um milhão de satélites para processar inteligência artificial em órbita. Cientistas temem lixo espacial e prejuízo às observações do céu.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/plano-da-spacex-de-lancar-um-milhao-de-satelites-de-ia-preocupa-cientistas/"
-      },
-      {
-        "titulo": "OpenAI acusa Apple de roubar segredos comerciais",
-        "resumo": "A OpenAI entrou na Justiça contra a Apple, alegando roubo de segredos comerciais. É uma resposta a um processo que a Apple já tinha aberto contra a OpenAI.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/11/27/pro/openai-contra-ataca-e-acusa-apple-de-roubar-segredos-comerciais/"
-      },
-      {
-        "titulo": "Visa mostra primeiros pagamentos feitos por agentes de IA no Brasil",
-        "resumo": "A Visa apresentou os primeiros casos no país de compras feitas por agentes de inteligência artificial, com Santander, Banco do Brasil e Getnet.",
-        "fonte": "Mobile Time",
-        "link": "https://www.mobiletime.com.br/noticias/26/11/2026/visa-esforcos-agenticos/"
-      },
-      {
-        "titulo": "Um em cada sete brasileiros com celular usou telemedicina",
-        "resumo": "Pesquisa da Mobile Time com a Opinion Box mostra que 14,4% dos brasileiros com smartphone fizeram consulta online no último ano. Os aplicativos de planos de saúde lideram esse uso.",
-        "fonte": "Mobile Time",
-        "link": "https://www.mobiletime.com.br/noticias/27/11/2026/telemedicina-super/"
-      },
-      {
-        "titulo": "Hackers invadem nuvem da Força Aérea dos Estados Unidos",
-        "resumo": "Um ataque atingiu a Cloud One, sistema de nuvem da Força Aérea americana. A invasão pode ter exposto dados de pessoal, de logística e de operações.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/11/27/seguranca/hackers-invadem-nuvem-da-forca-aerea-dos-eua-veja-o-que-se-sabe/"
-      }
-    ],
-    "ciencia": [
-      {
-        "titulo": "Bactéria da gonorreia muda de forma para resistir a remédios",
-        "resumo": "Pesquisadores europeus viram que, com pouco oxigênio, as colônias da bactéria se reorganizam. As que ficam no centro entram em repouso e escapam de vários antibióticos.",
-        "fonte": "Correio Braziliense",
-        "link": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/11/7546137-como-a-bacteria-da-gonorreia-muda-de-forma-para-escapar-de-antibioticos.html"
-      },
-      {
-        "titulo": "Anticorpo do intestino pode ajudar a prevenir câncer de cólon",
-        "resumo": "Em camundongos, a falta do anticorpo IgA mais que dobrou os tumores no intestino, e repor a molécula pela boca anulou esse risco. Ainda não se sabe se funciona em pessoas.",
-        "fonte": "Exame",
-        "link": "https://exame.com/ciencia/cancer-de-colon-cientistas-descobrem-como-anticorpo-do-intestino-pode-prevenir-tumores/"
-      },
-      {
-        "titulo": "Peixes do fundo do mar dão sinais de risco de extinção",
-        "resumo": "Doze anos de dados genéticos do Golfo do México mostram perda de diversidade em cinco espécies de águas profundas. Modelos do clima preveem grande perda de habitat até o fim do século.",
-        "fonte": "ScienceDaily",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm"
-      },
-      {
-        "titulo": "Nova pílula diária reduz muito o colesterol ruim",
-        "resumo": "Um remédio recém-aprovado, a enlicitida, de um comprimido por dia, pode baixar o colesterol ruim em até 65%, com poucos efeitos colaterais.",
-        "fonte": "ScienceDaily",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
-      },
-      {
-        "titulo": "Dois poluentes eternos ligados a mais câncer de fígado",
-        "resumo": "Duas substâncias químicas pouco estudadas do grupo PFAS foram associadas a até duas vezes e meia mais chance de câncer de fígado, talvez por agirem juntas.",
-        "fonte": "ScienceDaily",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm"
-      }
-    ],
-    "astronomia": [
-      {
-        "titulo": "Superlua de 23 de dezembro será a maior do ano",
-        "resumo": "A Lua cheia acontece na noite de 23 de dezembro, às 22h28 no horário de Brasília, e fica mais perto da Terra na madrugada seguinte. Dá para ver de todo o Brasil, logo ao anoitecer.",
-        "fonte": "Diário do Grande ABC",
-        "link": "https://www.dgabc.com.br/Noticia/4354470/superlua-de-dezembro-sera-a-maior-de-2026-veja-quando-observar"
-      },
-      {
-        "titulo": "Estudo sugere planeta escondido além de Netuno",
-        "resumo": "Astrônomos propõem um possível planeta com até o dobro da massa da Terra, muito longe do Sol, para explicar órbitas estranhas de corpos gelados. Por enquanto é só uma hipótese.",
-        "fonte": "Gizmodo Brasil",
-        "link": "https://www.gizmodo.com.br/astronomos-tentam-explicar-estranhas-trajetorias-nos-confins-do-sistema-solar-e-a-resposta-pode-ser-um-novo-planeta-76697"
-      },
-      {
-        "titulo": "Tripulação da Artemis III conhece sua nave Orion",
-        "resumo": "Os quatro astronautas da Artemis III posaram com a cápsula Orion na Flórida. A missão vai testar, em órbita da Terra, o encontro com os futuros módulos de pouso na Lua.",
-        "fonte": "Space.com",
-        "link": "https://space.com/space-exploration/artemis/artemis-iii-astronauts-meet-their-moonship-space-photo-of-the-day-for-nov-27-2026"
-      },
-      {
-        "titulo": "Semana no espaço: nave de carga chega à estação espacial",
-        "resumo": "A nave russa Progress 97 acoplou à Estação Espacial Internacional no dia 26. Na mesma semana, astrônomos criticaram a aprovação da megaconstelação de satélites da SpaceX.",
-        "fonte": "Starlust",
-        "link": "https://starlust.org/space-weekly-recap-november-21-november-27-2026-key-stories-you-may-have-missed/"
-      }
-    ],
-    "filosofia": [
-      {
-        "titulo": "Nova editora estreia com livro sobre filosofia das plantas",
-        "resumo": "A Editora Alto lançou como primeiro título Pensar-Planta, do filósofo Michael Marder, que propõe pensar o mundo a partir das plantas.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/11/25/editora-alto-estreia/"
-      },
-      {
-        "titulo": "Livro de padre tocantinense discute fé e razão",
-        "resumo": "Caminhos do Pensamento, do padre Eldinei Carneiro, percorre a filosofia dos gregos até o pensamento cristão medieval. O lançamento é em Gurupi, no Tocantins.",
-        "fonte": "Conexão Tocantins",
-        "link": "https://conexaoto.com.br/2026/11/27/em-seu-livro-caminhos-do-pensamento-o-padre-eldinei-carneiro-analisa-o-dialogo-entre-fe-e-razao"
-      }
-    ],
-    "livros": [
-      {
-        "titulo": "Quatro Cinco Um divulga os melhores livros de 2026",
-        "resumo": "Com votos de 127 colaboradores, a revista escolheu Os imortais, de Paulliny Tort, como melhor livro de literatura brasileira. Mariana Enriquez e Lydia Davis lideram outras categorias.",
-        "fonte": "Quatro Cinco Um",
-        "link": "https://quatrocincoum.com.br/noticias/os-melhores-livros-de-2026/os-melhores-livros-de-2026/"
-      },
-      {
-        "titulo": "Geraldo Carneiro lança livro de poemas e celebra 50 anos",
-        "resumo": "O poeta lançou Ensaio sobre o mar em São Paulo, com leitura de poemas por convidados como Zélia Duncan e Lilia Schwarcz.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/11/26/geraldo-carneiro-poemas-sp/"
-      },
-      {
-        "titulo": "Festa literária da Casa de Rui Barbosa recebe Milton Hatoum",
-        "resumo": "A segunda edição da FliRui tem como tema literatura e territórios e terá nomes como Milton Hatoum, Paulinho da Viola e Ruy Castro.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/11/27/festa-literaria-da-fundacao-casa-de-rui-barbosa-recebe-milton-hatoum-paulinho-da-viola-e-nancy-morejon/"
-      },
-      {
-        "titulo": "Festival Mário de Andrade ocupa São Paulo neste fim de semana",
-        "resumo": "O festival vai de 27 a 29 de novembro, com 34 expositores e o tema a cidade lê, a cidade lida.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/11/27/festival-mario-andrade/"
-      },
-      {
-        "titulo": "Feira do Livro de Guadalajara chega à 40ª edição",
-        "resumo": "A maior feira do livro em língua espanhola deve reunir mais de 18 mil profissionais do setor, com participação brasileira.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/11/27/feira-do-livro-de-guadalajara-2026/"
-      }
-    ]
-  }
-}
+{"gerado": "2026-11-29T23:20:00-03:00", "assuntos": {
+"cana": [
+{"titulo": "Setor pede renovação da mistura de 32% de etanol", "resumo": "UNICA, Unem e Bioenergia Brasil defendem manter o E32 na gasolina. Segundo o Ministério de Minas e Energia, a medida evita a importação de cerca de 900 milhões de litros de gasolina por ano.", "fonte": "UNICA", "link": "https://unica.com.br/noticias/e32-deu-certo-e-hora-de-renovar/"},
+{"titulo": "Entidades alertam para alta de tarifa dos EUA sobre açúcar", "resumo": "Os Estados Unidos propõem elevar a tarifa sobre açúcar importado fora da cota, o que atinge o Brasil. As entidades dizem que a carga sobre o açúcar bruto brasileiro pode passar de 200% do valor do produto.", "fonte": "UNICA", "link": "https://unica.com.br/noticias/bioenergia-brasil-e-unica-alertam-para-tarifas-dos-eua-sobre-acucar/"},
+{"titulo": "Roraima deve ganhar usina de etanol de 2 bilhões de reais", "resumo": "O MC Group planeja uma usina em Roraima, começando com 500 milhões de litros por ano. Ela vai usar principalmente milho, mas também poderá moer cana, e deve operar em cerca de dois anos.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/roraima-deve-receber-usina-de-etanol-de-r-2-bilhoes-afirma-secretario"},
+{"titulo": "Etanol sobe pela sétima semana seguida", "resumo": "Pelo indicador do Cepea, o etanol hidratado chegou a cerca de 2 reais e 98 centavos o litro na usina. O açúcar cristal também subiu, e as chuvas pararam a moagem em algumas usinas do Centro-Sul.", "fonte": "Visão Agro", "link": "https://visaoagro.com.br/precos-do-etanol-e-do-acucar-sobem-no-mercado-brasileiro-2/"},
+{"titulo": "Moagem no Norte-Nordeste chega perto de 40% da safra", "resumo": "Até o fim de outubro, a região moeu 23 milhões de toneladas de cana, um pouco menos que no ano passado. A previsão para a safra inteira é de quase 60 milhões de toneladas, alta de 6%.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/moagem-da-safra-de-cana-2026-27-do-norte-nordeste-se-aproxima-de-40-do-previsto"}
+],
+"politica": [
+{"titulo": "Governo corre para aprovar pautas econômicas antes do recesso", "resumo": "O Planalto quer votar o Orçamento de 2027, a medida do Imposto Seletivo e a alíquota da CBS ainda em dezembro. O Congresso deve encerrar os trabalhos por volta de 18 de dezembro.", "fonte": "CNN Brasil", "link": "https://www.cnnbrasil.com.br/politica/planalto-foca-em-aprovar-pautas-economicas-a-um-mes-do-recesso-do-congresso/"},
+{"titulo": "Lula deve anunciar novos ministros antes da cúpula do Mercosul", "resumo": "Segundo a reportagem, Lula pode definir nomes para áreas estratégicas do novo mandato nos próximos dias. A Cúpula do Mercosul, no Uruguai, acontece em 3 e 4 de dezembro.", "fonte": "CNN Brasil", "link": "https://www.cnnbrasil.com.br/politica/lula-deve-avancar-com-escolha-de-ministros-antes-da-cupula-do-mercosul/"},
+{"titulo": "Lula busca nome de consenso para vaga no Supremo", "resumo": "O presidente conversa com ministros do STF e com os presidentes da Câmara e do Senado sobre a vaga de Luís Roberto Barroso. Davi Alcolumbre sugeriu o presidente do STJ, Luís Felipe Salomão.", "fonte": "Rádio Pampa (Folhapress)", "link": "https://www.radiopampa.com.br/lula-vai-se-reunir-com-ministros-do-supremo-e-presidente-do-supremo-para-indicar-um-nome-de-consenso-a-vaga-no-tribunal/"},
+{"titulo": "STF vota em dezembro regra contra pautas-bomba", "resumo": "A partir de 11 de dezembro, o Supremo analisa proposta que obriga o Congresso a mostrar o impacto e a compensação de leis que aumentem gastos. A votação no plenário virtual vai até 18 de dezembro.", "fonte": "Gazeta do Povo", "link": "https://www.gazetadopovo.com.br/republica/stf-votacao-pautas-bomba/"},
+{"titulo": "Valdemar pede encontro com Lula sobre indulto do 8 de Janeiro", "resumo": "O presidente do PL disse que quer discutir com Lula um indulto para condenados pelos atos de 8 de janeiro. A reunião está prevista para terça-feira, no Palácio do Planalto.", "fonte": "Gazeta do Povo", "link": "https://www.gazetadopovo.com.br/republica/reuniao-de-valdemar-com-lula/"}
+],
+"tecnologia": [
+{"titulo": "Órgão dos EUA aprova satélites da SpaceX para processar IA", "resumo": "A FCC autorizou a SpaceX a lançar até um milhão de satélites Starmind, que funcionariam como centros de dados de inteligência artificial em órbita. Astrônomos e concorrentes se opuseram ao plano.", "fonte": "TecMundo", "link": "https://tecmundo.net/fcc-aprova-spacex-starmind-centros-de-dados-de-ia-em-orbita"},
+{"titulo": "Busca do Google com IA passa a ler gastos da Wallet", "resumo": "O Modo IA da busca do Google agora pode consultar gastos e cartões salvos no Google Wallet para sugerir economia. A função é opcional e vem desligada.", "fonte": "TecMundo", "link": "https://tecmundo.net/o-modo-de-ia-do-google-agora-pode-ler-seus-gastos-no-google-wallet"}
+],
+"ciencia": [
+{"titulo": "Fibras ajudam células de defesa a reparar o intestino", "resumo": "Pesquisadores da Unicamp mostraram em camundongos que uma substância feita por bactérias a partir das fibras ativa células de defesa que ajudam a regenerar o intestino. Os dados em humanos ainda são preliminares.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/curiosidades/2026/11/29/celulas-de-defesa-que-pareciam-vilas-reparam-o-intestino-cientistas-descobrem-como-as-fibras-ativam-esse-mecanismo/"},
+{"titulo": "Poluição do ar atrasa o verde das plantas na primavera", "resumo": "Um estudo chinês com dados de satélite de 20 anos mostrou que partículas finas de poluição reduzem o crescimento das plantas na primavera. Elas bloqueiam a luz e atrapalham a respiração das folhas.", "fonte": "Correio Braziliense", "link": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/11/7546154-estudo-inedito-revela-o-impacto-da-poluicao-do-ar-na-vida-das-plantas.html"},
+{"titulo": "Porco-espinho mexicano brilha sob luz ultravioleta", "resumo": "Cientistas do México registraram pela primeira vez porcos-espinhos vivos que brilham em azul, verde e amarelo sob luz ultravioleta. O estudo acompanhou vinte animais adultos.", "fonte": "Estado de Minas", "link": "https://www.em.com.br/internacional/2026/11/7545890-cientistas-descobrem-especie-de-porco-espinho-que-brilha-sob-luz-uv.html"},
+{"titulo": "Estudo mostra como a Terra recicla placas antigas", "resumo": "Usando o elemento selênio como pista, pesquisadores rastrearam pedaços de placas que afundam no manto e voltam a formar nova crosta no fundo do oceano. O trabalho saiu na revista Science Advances.", "fonte": "O Antagonista", "link": "https://oantagonista.com.br/mundo/cientistas-descobrem-como-a-terra-recicla-placas-tectonicas-antigas-e-transforma-material-do-fundo-do-oceano-em-nova-crosta/"},
+{"titulo": "Nova espécie de bugio é descrita em Mato Grosso", "resumo": "Cientistas descreveram o bugio-vermelho-do-Mato-Grosso com base em análises genéticas. O macaco foi flagrado por câmeras usando uma ponte de cordas sobre uma rodovia em Alta Floresta.", "fonte": "Insoonia", "link": "https://www.insoonia.com/bugio-vermelho-do-mato-grosso-nova-especie-brasil/"}
+],
+"astronomia": [
+{"titulo": "Chuva de meteoros Geminídeas terá céu escuro em dezembro", "resumo": "O melhor momento para ver as Geminídeas no Brasil é a madrugada de 13 para 14 de dezembro. A Lua quase não vai atrapalhar, o que favorece a observação.", "fonte": "Astronomia Brasil", "link": "https://astronomiabrasil.com/observacao/dezembro"},
+{"titulo": "Lua nova em 8 de dezembro traz noites escuras", "resumo": "Entre 4 e 13 de dezembro a Lua fica pouco iluminada, com Lua nova no dia 8. É uma boa semana para observar estrelas longe das luzes da cidade.", "fonte": "Astronomia Brasil", "link": "https://astronomiabrasil.com/observacao/dezembro"},
+{"titulo": "Dados da NASA sugerem cavernas escondidas na Lua", "resumo": "Pesquisadores usaram medições de gravidade da missão GRAIL e encontraram quatro possíveis cavidades sob a superfície lunar. A existência delas ainda precisa ser confirmada.", "fonte": "Gizmodo Brasil", "link": "https://www.gizmodo.com.br/a-nasa-mapeou-a-gravidade-da-lua-e-pesquisadores-encontraram-algo-que-pode-transformar-os-planos-de-colonizacao-lunar-77098"},
+{"titulo": "James Webb vê galáxia antiga quase sem elementos pesados", "resumo": "O telescópio observou uma galáxia de cerca de 13 bilhões de anos atrás com a menor quantidade de oxigênio já medida. A luz dela foi ampliada por um aglomerado de galáxias que funcionou como lente.", "fonte": "Mix Vale", "link": "https://mixvale.com.br/2026/11/29/telescopio-james-webb-identifica-galaxia-primitiva-quase-intocada-e-amplia-descobertas"},
+{"titulo": "Telescópio Swift, da NASA, volta à Terra após 22 anos", "resumo": "O telescópio Swift reentrou na atmosfera sobre a Indonésia depois de quase 22 anos em órbita. Ele foi feito para durar dois anos e registrou mais de duas mil explosões de raios gama.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/curiosidades/2026/11/29/telescopio-da-nasa-cai-na-terra-apos-22-anos-no-espaco-e-mais-de-2-mil-explosoes-cosmicas-observadas/"}
+],
+"filosofia": [
+{"titulo": "Revista americana conta a história da Enciclopédia Stanford", "resumo": "A The New Yorker publicou um perfil da Enciclopédia Stanford de Filosofia, criada em 1995 com apenas dois arquivos de texto. Hoje ela é uma das principais obras de referência da área.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/27/the-sep-from-two-files-to-the-preeminent-reference-work-of-philosophy/"},
+{"titulo": "Filósofo Quill Kukla assume cátedra na Alemanha", "resumo": "Quill Kukla, que deixou a Universidade Georgetown, vai para a Universidade Leibniz de Hannover. Lá vai liderar um projeto europeu sobre filosofia social da ciência e da linguagem.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/27/kukla-to-leibniz-university-hannover/"},
+{"titulo": "IA que identifica autores anônimos preocupa filósofos", "resumo": "Um estudo indica que modelos de inteligência artificial conseguem descobrir quem escreveu textos anônimos, como pareceres de revistas. Filósofos debatem o futuro da avaliação às cegas.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/24/what-the-end-of-anonymous-writing-means-for-academia/"},
+{"titulo": "Jogo de sala de aula ensina filosofia antiga", "resumo": "Um professor da Universidade de Richmond criou um jogo em que estoicos, epicuristas, budistas e céticos disputam a atenção de uma corte antiga. Os materiais são gratuitos.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/24/a-game-for-teaching-ancient-philosophy/"}
+],
+"livros": [
+{"titulo": "Romance de Cristina Rivera Garza chega a Portugal", "resumo": "O livro vencedor do Pulitzer de 2024, sobre a irmã da autora assassinada em 1990, sai em Portugal em dezembro. O lançamento coincide com a campanha contra a violência de gênero.", "fonte": "Head Topics (Sábado)", "link": "https://pt.headtopics.com/news/premio-pulitzer-cristina-rivera-garza-chega-a-portugal-90285039"},
+{"titulo": "FliParaíba reuniu 120 lançamentos em João Pessoa", "resumo": "A festa literária aconteceu de 26 a 28 de novembro no Centro Histórico, com entrada gratuita. Teve autores como Socorro Acioli, Leonardo Padura e Ondjaki.", "fonte": "Blog do Dércio", "link": "https://dercio.com.br/fliparaiba-2026-tera-120-lancamentos-de-livros-e-shows-gratuitos-no-centro-historico-de-joao-pessoa"},
+{"titulo": "Mineiro vence Prêmio Caminhos de Literatura", "resumo": "Túlio Pires Bragança venceu com um romance sobre heranças de família, que sai em 2027 no Brasil, em Angola e em Portugal. A cerimônia será em 9 de dezembro, em São Paulo.", "fonte": "Quatro Cinco Um", "link": "https://quatrocincoum.com.br/noticias/bagagem-literaria/romance-que-analisa-herancas-familiares-vence-premio-caminhos-de-literatura-2026/"}
+]
+}}
