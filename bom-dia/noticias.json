@@ -1,45 +1,223 @@
-{"gerado": "2026-11-29T23:20:00-03:00", "assuntos": {
-"cana": [
-{"titulo": "Setor pede renovação da mistura de 32% de etanol", "resumo": "UNICA, Unem e Bioenergia Brasil defendem manter o E32 na gasolina. Segundo o Ministério de Minas e Energia, a medida evita a importação de cerca de 900 milhões de litros de gasolina por ano.", "fonte": "UNICA", "link": "https://unica.com.br/noticias/e32-deu-certo-e-hora-de-renovar/"},
-{"titulo": "Entidades alertam para alta de tarifa dos EUA sobre açúcar", "resumo": "Os Estados Unidos propõem elevar a tarifa sobre açúcar importado fora da cota, o que atinge o Brasil. As entidades dizem que a carga sobre o açúcar bruto brasileiro pode passar de 200% do valor do produto.", "fonte": "UNICA", "link": "https://unica.com.br/noticias/bioenergia-brasil-e-unica-alertam-para-tarifas-dos-eua-sobre-acucar/"},
-{"titulo": "Roraima deve ganhar usina de etanol de 2 bilhões de reais", "resumo": "O MC Group planeja uma usina em Roraima, começando com 500 milhões de litros por ano. Ela vai usar principalmente milho, mas também poderá moer cana, e deve operar em cerca de dois anos.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/roraima-deve-receber-usina-de-etanol-de-r-2-bilhoes-afirma-secretario"},
-{"titulo": "Etanol sobe pela sétima semana seguida", "resumo": "Pelo indicador do Cepea, o etanol hidratado chegou a cerca de 2 reais e 98 centavos o litro na usina. O açúcar cristal também subiu, e as chuvas pararam a moagem em algumas usinas do Centro-Sul.", "fonte": "Visão Agro", "link": "https://visaoagro.com.br/precos-do-etanol-e-do-acucar-sobem-no-mercado-brasileiro-2/"},
-{"titulo": "Moagem no Norte-Nordeste chega perto de 40% da safra", "resumo": "Até o fim de outubro, a região moeu 23 milhões de toneladas de cana, um pouco menos que no ano passado. A previsão para a safra inteira é de quase 60 milhões de toneladas, alta de 6%.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/moagem-da-safra-de-cana-2026-27-do-norte-nordeste-se-aproxima-de-40-do-previsto"}
-],
-"politica": [
-{"titulo": "Governo corre para aprovar pautas econômicas antes do recesso", "resumo": "O Planalto quer votar o Orçamento de 2027, a medida do Imposto Seletivo e a alíquota da CBS ainda em dezembro. O Congresso deve encerrar os trabalhos por volta de 18 de dezembro.", "fonte": "CNN Brasil", "link": "https://www.cnnbrasil.com.br/politica/planalto-foca-em-aprovar-pautas-economicas-a-um-mes-do-recesso-do-congresso/"},
-{"titulo": "Lula deve anunciar novos ministros antes da cúpula do Mercosul", "resumo": "Segundo a reportagem, Lula pode definir nomes para áreas estratégicas do novo mandato nos próximos dias. A Cúpula do Mercosul, no Uruguai, acontece em 3 e 4 de dezembro.", "fonte": "CNN Brasil", "link": "https://www.cnnbrasil.com.br/politica/lula-deve-avancar-com-escolha-de-ministros-antes-da-cupula-do-mercosul/"},
-{"titulo": "Lula busca nome de consenso para vaga no Supremo", "resumo": "O presidente conversa com ministros do STF e com os presidentes da Câmara e do Senado sobre a vaga de Luís Roberto Barroso. Davi Alcolumbre sugeriu o presidente do STJ, Luís Felipe Salomão.", "fonte": "Rádio Pampa (Folhapress)", "link": "https://www.radiopampa.com.br/lula-vai-se-reunir-com-ministros-do-supremo-e-presidente-do-supremo-para-indicar-um-nome-de-consenso-a-vaga-no-tribunal/"},
-{"titulo": "STF vota em dezembro regra contra pautas-bomba", "resumo": "A partir de 11 de dezembro, o Supremo analisa proposta que obriga o Congresso a mostrar o impacto e a compensação de leis que aumentem gastos. A votação no plenário virtual vai até 18 de dezembro.", "fonte": "Gazeta do Povo", "link": "https://www.gazetadopovo.com.br/republica/stf-votacao-pautas-bomba/"},
-{"titulo": "Valdemar pede encontro com Lula sobre indulto do 8 de Janeiro", "resumo": "O presidente do PL disse que quer discutir com Lula um indulto para condenados pelos atos de 8 de janeiro. A reunião está prevista para terça-feira, no Palácio do Planalto.", "fonte": "Gazeta do Povo", "link": "https://www.gazetadopovo.com.br/republica/reuniao-de-valdemar-com-lula/"}
-],
-"tecnologia": [
-{"titulo": "Órgão dos EUA aprova satélites da SpaceX para processar IA", "resumo": "A FCC autorizou a SpaceX a lançar até um milhão de satélites Starmind, que funcionariam como centros de dados de inteligência artificial em órbita. Astrônomos e concorrentes se opuseram ao plano.", "fonte": "TecMundo", "link": "https://tecmundo.net/fcc-aprova-spacex-starmind-centros-de-dados-de-ia-em-orbita"},
-{"titulo": "Busca do Google com IA passa a ler gastos da Wallet", "resumo": "O Modo IA da busca do Google agora pode consultar gastos e cartões salvos no Google Wallet para sugerir economia. A função é opcional e vem desligada.", "fonte": "TecMundo", "link": "https://tecmundo.net/o-modo-de-ia-do-google-agora-pode-ler-seus-gastos-no-google-wallet"}
-],
-"ciencia": [
-{"titulo": "Fibras ajudam células de defesa a reparar o intestino", "resumo": "Pesquisadores da Unicamp mostraram em camundongos que uma substância feita por bactérias a partir das fibras ativa células de defesa que ajudam a regenerar o intestino. Os dados em humanos ainda são preliminares.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/curiosidades/2026/11/29/celulas-de-defesa-que-pareciam-vilas-reparam-o-intestino-cientistas-descobrem-como-as-fibras-ativam-esse-mecanismo/"},
-{"titulo": "Poluição do ar atrasa o verde das plantas na primavera", "resumo": "Um estudo chinês com dados de satélite de 20 anos mostrou que partículas finas de poluição reduzem o crescimento das plantas na primavera. Elas bloqueiam a luz e atrapalham a respiração das folhas.", "fonte": "Correio Braziliense", "link": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/11/7546154-estudo-inedito-revela-o-impacto-da-poluicao-do-ar-na-vida-das-plantas.html"},
-{"titulo": "Porco-espinho mexicano brilha sob luz ultravioleta", "resumo": "Cientistas do México registraram pela primeira vez porcos-espinhos vivos que brilham em azul, verde e amarelo sob luz ultravioleta. O estudo acompanhou vinte animais adultos.", "fonte": "Estado de Minas", "link": "https://www.em.com.br/internacional/2026/11/7545890-cientistas-descobrem-especie-de-porco-espinho-que-brilha-sob-luz-uv.html"},
-{"titulo": "Estudo mostra como a Terra recicla placas antigas", "resumo": "Usando o elemento selênio como pista, pesquisadores rastrearam pedaços de placas que afundam no manto e voltam a formar nova crosta no fundo do oceano. O trabalho saiu na revista Science Advances.", "fonte": "O Antagonista", "link": "https://oantagonista.com.br/mundo/cientistas-descobrem-como-a-terra-recicla-placas-tectonicas-antigas-e-transforma-material-do-fundo-do-oceano-em-nova-crosta/"},
-{"titulo": "Nova espécie de bugio é descrita em Mato Grosso", "resumo": "Cientistas descreveram o bugio-vermelho-do-Mato-Grosso com base em análises genéticas. O macaco foi flagrado por câmeras usando uma ponte de cordas sobre uma rodovia em Alta Floresta.", "fonte": "Insoonia", "link": "https://www.insoonia.com/bugio-vermelho-do-mato-grosso-nova-especie-brasil/"}
-],
-"astronomia": [
-{"titulo": "Chuva de meteoros Geminídeas terá céu escuro em dezembro", "resumo": "O melhor momento para ver as Geminídeas no Brasil é a madrugada de 13 para 14 de dezembro. A Lua quase não vai atrapalhar, o que favorece a observação.", "fonte": "Astronomia Brasil", "link": "https://astronomiabrasil.com/observacao/dezembro"},
-{"titulo": "Lua nova em 8 de dezembro traz noites escuras", "resumo": "Entre 4 e 13 de dezembro a Lua fica pouco iluminada, com Lua nova no dia 8. É uma boa semana para observar estrelas longe das luzes da cidade.", "fonte": "Astronomia Brasil", "link": "https://astronomiabrasil.com/observacao/dezembro"},
-{"titulo": "Dados da NASA sugerem cavernas escondidas na Lua", "resumo": "Pesquisadores usaram medições de gravidade da missão GRAIL e encontraram quatro possíveis cavidades sob a superfície lunar. A existência delas ainda precisa ser confirmada.", "fonte": "Gizmodo Brasil", "link": "https://www.gizmodo.com.br/a-nasa-mapeou-a-gravidade-da-lua-e-pesquisadores-encontraram-algo-que-pode-transformar-os-planos-de-colonizacao-lunar-77098"},
-{"titulo": "James Webb vê galáxia antiga quase sem elementos pesados", "resumo": "O telescópio observou uma galáxia de cerca de 13 bilhões de anos atrás com a menor quantidade de oxigênio já medida. A luz dela foi ampliada por um aglomerado de galáxias que funcionou como lente.", "fonte": "Mix Vale", "link": "https://mixvale.com.br/2026/11/29/telescopio-james-webb-identifica-galaxia-primitiva-quase-intocada-e-amplia-descobertas"},
-{"titulo": "Telescópio Swift, da NASA, volta à Terra após 22 anos", "resumo": "O telescópio Swift reentrou na atmosfera sobre a Indonésia depois de quase 22 anos em órbita. Ele foi feito para durar dois anos e registrou mais de duas mil explosões de raios gama.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/curiosidades/2026/11/29/telescopio-da-nasa-cai-na-terra-apos-22-anos-no-espaco-e-mais-de-2-mil-explosoes-cosmicas-observadas/"}
-],
-"filosofia": [
-{"titulo": "Revista americana conta a história da Enciclopédia Stanford", "resumo": "A The New Yorker publicou um perfil da Enciclopédia Stanford de Filosofia, criada em 1995 com apenas dois arquivos de texto. Hoje ela é uma das principais obras de referência da área.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/27/the-sep-from-two-files-to-the-preeminent-reference-work-of-philosophy/"},
-{"titulo": "Filósofo Quill Kukla assume cátedra na Alemanha", "resumo": "Quill Kukla, que deixou a Universidade Georgetown, vai para a Universidade Leibniz de Hannover. Lá vai liderar um projeto europeu sobre filosofia social da ciência e da linguagem.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/27/kukla-to-leibniz-university-hannover/"},
-{"titulo": "IA que identifica autores anônimos preocupa filósofos", "resumo": "Um estudo indica que modelos de inteligência artificial conseguem descobrir quem escreveu textos anônimos, como pareceres de revistas. Filósofos debatem o futuro da avaliação às cegas.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/24/what-the-end-of-anonymous-writing-means-for-academia/"},
-{"titulo": "Jogo de sala de aula ensina filosofia antiga", "resumo": "Um professor da Universidade de Richmond criou um jogo em que estoicos, epicuristas, budistas e céticos disputam a atenção de uma corte antiga. Os materiais são gratuitos.", "fonte": "Daily Nous", "link": "https://dailynous.com/2026/11/24/a-game-for-teaching-ancient-philosophy/"}
-],
-"livros": [
-{"titulo": "Romance de Cristina Rivera Garza chega a Portugal", "resumo": "O livro vencedor do Pulitzer de 2024, sobre a irmã da autora assassinada em 1990, sai em Portugal em dezembro. O lançamento coincide com a campanha contra a violência de gênero.", "fonte": "Head Topics (Sábado)", "link": "https://pt.headtopics.com/news/premio-pulitzer-cristina-rivera-garza-chega-a-portugal-90285039"},
-{"titulo": "FliParaíba reuniu 120 lançamentos em João Pessoa", "resumo": "A festa literária aconteceu de 26 a 28 de novembro no Centro Histórico, com entrada gratuita. Teve autores como Socorro Acioli, Leonardo Padura e Ondjaki.", "fonte": "Blog do Dércio", "link": "https://dercio.com.br/fliparaiba-2026-tera-120-lancamentos-de-livros-e-shows-gratuitos-no-centro-historico-de-joao-pessoa"},
-{"titulo": "Mineiro vence Prêmio Caminhos de Literatura", "resumo": "Túlio Pires Bragança venceu com um romance sobre heranças de família, que sai em 2027 no Brasil, em Angola e em Portugal. A cerimônia será em 9 de dezembro, em São Paulo.", "fonte": "Quatro Cinco Um", "link": "https://quatrocincoum.com.br/noticias/bagagem-literaria/romance-que-analisa-herancas-familiares-vence-premio-caminhos-de-literatura-2026/"}
-]
-}}
+{
+ "gerado": "2026-11-30T22:52:18-03:00",
+ "assuntos": {
+  "cana": [
+   {
+    "titulo": "StoneX prevê moagem recorde de cana no Centro-Sul em 2027/28",
+    "resumo": "A consultoria StoneX estima cerca de 662 milhões de toneladas de cana moídas na próxima safra, um recorde, porque parte da cana ficou no campo por causa das chuvas. O açúcar deve crescer perto de 14%, e o etanol deve chegar a quase 40 bilhões de litros, puxado pelo milho.",
+    "fonte": "Forbes Brasil",
+    "link": "https://forbes.com.br/forbes-agro/2026/11/moagem-de-cana-do-centro-sul-deve-ser-recorde-em-2027-28/"
+   },
+   {
+    "titulo": "Green Pool aumenta previsão de falta de açúcar no mundo",
+    "resumo": "A consultoria Green Pool elevou para cerca de 6,9 milhões de toneladas o déficit global de açúcar previsto para 2026/27. Para o Centro-Sul do Brasil, a estimativa é de 37,3 milhões de toneladas, mas as chuvas podem reduzir esse número.",
+    "fonte": "Canal Rural",
+    "link": "https://canalrural.com.br/economia/green-pool-eleva-previsao-de-deficit-global-de-acucar-em-2026-27"
+   },
+   {
+    "titulo": "Setor de etanol defende que mistura E32 continue depois de janeiro",
+    "resumo": "Unica, Unem e Bioenergia Brasil pediram ao governo que mantenha a gasolina com 32% de etanol, regra que hoje vale só até o fim de janeiro de 2027. Segundo as entidades, a mistura reduz a importação de gasolina e a emissão de poluentes.",
+    "fonte": "XP Investimentos",
+    "link": "https://conteudos.xpi.com.br/esg/industria-de-etanol-pressiona-pela-continuidade-do-e32-valido-ate-janeiro-de-2027-cafe-com-esg-30-11/"
+   },
+   {
+    "titulo": "Safra de cana do Norte e Nordeste deve crescer mais de 6%",
+    "resumo": "Com dados do Ministério da Agricultura divulgados pela NovaBio, a região deve moer cerca de 59,5 milhões de toneladas de cana nesta safra. A produção total de etanol, somando cana e milho, subiu 37% até o fim de outubro.",
+    "fonte": "Plox",
+    "link": "https://plox.com.br/noticia/29/11/2026/safra-cana-norte-nordeste-crescer-64-superar-59-milhoes-toneladas"
+   }
+  ],
+  "politica": [
+   {
+    "titulo": "Alckmin é convidado para chefiar o novo Ministério da Segurança Pública",
+    "resumo": "O presidente Lula convidou o vice Geraldo Alckmin para comandar o Ministério da Segurança Pública. A pasta será criada no próximo mandato, que começa em 5 de janeiro.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica"
+   },
+   {
+    "titulo": "Morre o deputado Eunício Oliveira, ex-presidente do Senado",
+    "resumo": "O deputado federal Eunício Oliveira, do MDB do Ceará, morreu no domingo, aos 74 anos, após longo tratamento contra a leucemia. Ele presidiu o Senado de 2017 a 2019, e a Casa decretou três dias de luto.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado"
+   },
+   {
+    "titulo": "Governo cria grupo para organizar a posse presidencial de 2027",
+    "resumo": "Uma portaria no Diário Oficial criou um grupo para organizar a posse de Lula e Alckmin, marcada para 5 de janeiro de 2027. A coordenação ficará com a primeira-dama Janja, e o Planalto espera cerca de 500 mil pessoas.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027"
+   },
+   {
+    "titulo": "Dino dá cinco dias ao governo para reforçar combate a queimadas",
+    "resumo": "O ministro Flávio Dino, do STF, deu cinco dias ao governo federal para reforçar o combate às queimadas no Pará e no Maranhão com a Força Nacional e as Forças Armadas. O governo do Pará tem 48 horas para explicar suas ações, sob pena de multa diária.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para"
+   },
+   {
+    "titulo": "Fachin pede cautela no debate sobre o salário dos ministros do STF",
+    "resumo": "O presidente do STF, Edson Fachin, disse que qualquer discussão sobre o salário dos ministros precisa considerar a situação das contas públicas. Ele negou que haja proposta de aumento e defendeu organizar melhor os salários nos três Poderes.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-debate-sobre-salario-de-ministros"
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "OpenAI propõe limites para o avanço da superinteligência artificial",
+    "resumo": "A OpenAI sugeriu limites de capacidade para sistemas de IA muito avançados, que só subiriam quando as técnicas de segurança se mostrassem confiáveis. A proposta veio poucas horas depois de a Anthropic apresentar sugestões de leis sobre o mesmo tema.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/openai-segue-anthropic-e-propoe-limites-para-avanco-da-ia"
+   },
+   {
+    "titulo": "Alemanha investiga boato de que IA quebrou criptografia usada por bancos",
+    "resumo": "A agência alemã de segurança digital apura relatos de que um laboratório de IA teria quebrado a criptografia RSA-2048, que protege dados na internet. Até agora não há prova pública, e especialistas dizem que não há motivo para pânico.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/30/seguranca/alemanha-investiga-rumor-de-que-ia-conseguiu-quebrar-criptografia-usada-por-bancos"
+   },
+   {
+    "titulo": "China passa a controlar exportação de robôs com pernas",
+    "resumo": "Robôs com pernas mais avançados, suas peças e programas vão precisar de licença do governo chinês para serem exportados. A regra vale a partir de 29 de dezembro, e o motivo alegado é o possível uso militar.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/30/robotica/china-restringe-exportacao-de-robos-com-pernas-e-tecnologias-relacionadas"
+   },
+   {
+    "titulo": "Reino Unido estuda restringir venda de óculos inteligentes com câmera",
+    "resumo": "O governo britânico avalia limitar a venda e o uso de óculos com câmera, depois de casos de mulheres filmadas sem consentimento. Uma das ideias é liberar esses óculos só para pessoas cegas ou com baixa visão.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/reino-unido-pode-restringir-a-venda-de-oculos-inteligentes-no-pais"
+   },
+   {
+    "titulo": "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão",
+    "resumo": "No domingo, a empresa sul-coreana Innospace lançou um foguete de testes da base de Alcântara, que chegou a cerca de 28 quilômetros de altitude. Segundo a FAB, o voo não teve falhas.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/30/ciencia-e-espaco/lancado-do-brasil-foguete-sul-coreano-testa-motores-e-sistemas-de-voo"
+   }
+  ],
+  "ciencia": [
+   {
+    "titulo": "Brasileiros identificam nova espécie de dinossauro herbívoro na Inglaterra",
+    "resumo": "Pesquisadores da USP mostraram que um esqueleto guardado há cerca de 25 anos num museu de Londres é de uma espécie nova, a Paludohadros proudlovii. O animal comia plantas, viveu há uns 125 milhões de anos e media de 4 a 5 metros.",
+    "fonte": "Agência FAPESP",
+    "link": "https://agencia.fapesp.br/pesquisadores-brasileiros-descrevem-nova-especie-de-dinossauro-herbivoro-do-reino-unido/59705"
+   },
+   {
+    "titulo": "Exercício com melatonina fortaleceu ossos em teste com ratas",
+    "resumo": "Na UFSCar, ratas numa condição que imita a menopausa nadaram e receberam melatonina, e ficaram com ossos mais fortes. Os autores avisam que ainda é preciso testar em pessoas.",
+    "fonte": "Agência FAPESP",
+    "link": "https://agencia.fapesp.br/combinacao-de-atividade-fisica-e-melatonina-pode-prevenir-perda-ossea-ligada-a-menopausa/59704"
+   },
+   {
+    "titulo": "Porco-espinho-anão do México brilha em verde-azulado no escuro",
+    "resumo": "Cientistas mexicanos viram que esse pequeno porco-espinho brilha à noite na cabeça, nas costas, nas patas e no rabo. Ainda não se sabe para que serve o brilho, talvez para comunicação.",
+    "fonte": "Metrópoles",
+    "link": "https://www.metropoles.com/ciencia/cientistas-descobrem-que-porco-espinho-anao-do-mexico-brilha-no-escuro"
+   },
+   {
+    "titulo": "LSD e psilocibina agem de formas diferentes no cérebro",
+    "resumo": "Um estudo dinamarquês com exames de imagem em ratos mostrou que cada psicodélico ativa regiões diferentes do cérebro, com mudanças que duram até uma semana. Os pesquisadores dizem que ainda é preciso estudar em humanos.",
+    "fonte": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+   },
+   {
+    "titulo": "Suplemento antienvelhecimento melhorou vasos sanguíneos em pequeno teste",
+    "resumo": "Num teste britânico com 61 pessoas, quem tomou o suplemento por seis meses teve artérias mais flexíveis e pressão mais baixa do que quem tomou placebo. O fabricante ajudou a financiar o estudo, e os autores pedem pesquisas maiores.",
+    "fonte": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm"
+   }
+  ],
+  "astronomia": [
+   {
+    "titulo": "Superlua de Natal e Gemínidas são destaques do céu de dezembro",
+    "resumo": "A chuva de meteoros Gemínidas tem pico na madrugada de 13 para 14 de dezembro, melhor por volta das 2h. A Lua cheia de 23 de dezembro será uma superlua, e no fim do mês a Lua passa perto de Júpiter e Marte.",
+    "fonte": "Meteored",
+    "link": "https://www.meteored.com.br/noticias/astronomia/superlua-de-natal-geminidas-e-manobra-em-mercurio-o-calendario-astronomico-e-espacial-de-dezembro-de.html"
+   },
+   {
+    "titulo": "Europa decide em dezembro se cria programa próprio de astronautas",
+    "resumo": "Ministros europeus se reúnem em Roma em 15 de dezembro para decidir sobre um programa de voos tripulados de cerca de 10 bilhões de euros. A ideia é depender menos dos Estados Unidos para levar pessoas ao espaço.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/29/ciencia-e-espaco/europa-decide-em-dezembro-se-tera-programa-espacial-tripulado-proprio"
+   },
+   {
+    "titulo": "Livro reúne mais de 500 fotos do céu feitas por brasileiros",
+    "resumo": "Cento e vinte astrofotógrafos amadores do Brasil juntaram mais de 500 imagens do Universo num livro. A capa mostra o cometa Tsuchinshan-ATLAS fotografado em João Pessoa.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/30/ciencia-e-espaco/por-tras-de-cada-foto-do-ceu-existe-uma-historia-e-um-livro-reune-mais-de-500-delas"
+   },
+   {
+    "titulo": "Plano da SpaceX com um milhão de satélites preocupa astrônomos",
+    "resumo": "Os Estados Unidos autorizaram a SpaceX a lançar até um milhão de satélites que funcionariam como centros de dados. Cientistas temem que o brilho e as interferências atrapalhem a observação do céu.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/plano-da-spacex-de-lancar-um-milhao-de-satelites-de-ia-preocupa-cientistas/"
+   },
+   {
+    "titulo": "Poeira lunar e papelão reciclado podem isolar futuras bases na Lua",
+    "resumo": "Pesquisadores americanos criaram um isolante leve que mistura papelão reciclado com uma imitação do solo lunar. A ideia é proteger astronautas das temperaturas extremas da Lua.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/poeira-lunar-e-papelao-reciclado-podem-ajudar-nasa-a-construir-base-na-lua/"
+   }
+  ],
+  "filosofia": [
+   {
+    "titulo": "Nilton Bonder lança livro sobre inteligência artificial em Porto Alegre",
+    "resumo": "O rabino e pensador Nilton Bonder apresenta o livro Segunda Mordida nesta segunda à noite, na Fundação Projeto Pescar. Ele conversa sobre IA, humanidade e os limites da vida, e depois autografa.",
+    "fonte": "Matinal Jornalismo",
+    "link": "https://www.matinal.org/a-semana-na-cultura-30-de-novembro-a-6-de-dezembro/"
+   },
+   {
+    "titulo": "New Yorker conta a história da Enciclopédia Stanford de Filosofia",
+    "resumo": "A revista New Yorker publicou um perfil da enciclopédia, que começou em 1995 com poucos arquivos num computador. Hoje ela é a principal obra de referência gratuita da filosofia, revisada por especialistas.",
+    "fonte": "Daily Nous",
+    "link": "https://dailynous.com/2026/11/27/the-sep-from-two-files-to-the-preeminent-reference-work-of-philosophy/"
+   },
+   {
+    "titulo": "Filósofo Quill Kukla assume cátedra na Universidade de Hannover",
+    "resumo": "Quill Kukla deixou a Universidade Georgetown para uma cátedra de filosofia social da ciência e da linguagem na Alemanha. Lá vai liderar um projeto europeu sobre como as pessoas habitam os espaços.",
+    "fonte": "Daily Nous",
+    "link": "https://dailynous.com/2026/11/27/kukla-to-leibniz-university-hannover/"
+   },
+   {
+    "titulo": "Jogo gratuito ensina filosofia antiga em sala de aula",
+    "resumo": "Um professor da Universidade de Richmond criou um jogo em que grupos de estoicos, epicuristas, budistas e céticos disputam o apoio de um rei. O material é gratuito para professores.",
+    "fonte": "Daily Nous",
+    "link": "https://dailynous.com/2026/11/24/a-game-for-teaching-ancient-philosophy/"
+   },
+   {
+    "titulo": "Nova revista chinesa de filosofia estreia com palestra de Timothy Williamson",
+    "resumo": "Foi lançada uma revista acadêmica de filosofia de acesso aberto, publicada pela Oxford University Press. Junto, começa uma série de palestras na Universidade de Pequim, aberta pelo filósofo britânico Timothy Williamson.",
+    "fonte": "Daily Nous",
+    "link": "https://dailynous.com/2026/11/23/new-chinese-journal-of-philosophy-and-lecture-series/"
+   }
+  ],
+  "livros": [
+   {
+    "titulo": "Socorro Acioli segue no topo dos livros mais vendidos do país",
+    "resumo": "A cabeça do santo, de Socorro Acioli, liderou pela segunda semana seguida a lista Nielsen-PublishNews. A autora tem três livros no ranking geral.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/11/30/socorro-acioli-mantem-o-topo-e-coloca-tres-livros-no-ranking-geral-da-lista-nielsen-publishnews/"
+   },
+   {
+    "titulo": "Prêmio das editoras universitárias anuncia os vencedores de 2026",
+    "resumo": "A Associação Brasileira das Editoras Universitárias premiou livros em nove categorias, na Academia Paulista de Letras. Entre os vencedores estão obras da Fiocruz, da UFMG e um dicionário da língua kuikuro.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/11/30/premio-abeu-vencedor-26/"
+   },
+   {
+    "titulo": "Waterstones escolhe London Falling como livro do ano",
+    "resumo": "Os livreiros da rede britânica Waterstones elegeram London Falling, do jornalista Patrick Radden Keefe, como o livro do ano. A obra investiga a morte misteriosa de um adolescente em Londres, em 2019.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/11/30/london-falling-e-eleito-o-livro-do-ano-de-2026-da-waterstones/"
+   },
+   {
+    "titulo": "Clube de leitura África em Livros lança livro coletivo no Rio",
+    "resumo": "O clube comemora cinco anos com um livro escrito por seus leitores, lançado em 9 de dezembro no Rio de Janeiro. Em 2027, a nova temporada terá onze livros de autores africanos.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/11/30/africa-em-livros/"
+   },
+   {
+    "titulo": "São Paulo terá festival de literatura erótica para mulheres",
+    "resumo": "A primeira edição do Festival Hot será em 13 de março de 2027, em São Paulo, aberta só a mulheres maiores de 18 anos. A autora homenageada será Nàna Pavolih.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/11/30/festival-literatura-hot/"
+   }
+  ]
+ }
+}
