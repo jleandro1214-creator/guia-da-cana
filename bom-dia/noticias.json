@@ -1,217 +1,211 @@
 {
- "gerado": "2026-12-02T22:45:16-03:00",
- "assuntos": {
-  "cana": [
-   {
-    "titulo": "Governo libera R$ 1,2 bilhão para apoiar produtores de etanol",
-    "resumo": "Uma medida provisória abriu crédito de 11 bilhões de reais para o Ministério de Minas e Energia. A maior parte vai para o subsídio do diesel, e 1,2 bilhão vai para produtores de etanol hidratado.",
-    "fonte": "NovaCana / Agência Senado",
-    "link": "https://www.novacana.com/noticias/medida-provisoria-abre-credito-de-r-11-bilhoes-para-subsidiar-diesel-e-etanol"
-   },
-   {
-    "titulo": "El Niño deve derrubar a safra de cana em Pernambuco",
-    "resumo": "Os fornecedores de cana de Pernambuco preveem perda de cerca de 17,5% na Zona da Mata por causa do calor e da seca. O clima deve seguir quente e seco até fevereiro, afetando açúcar e etanol.",
-    "fonte": "JornalCana",
-    "link": "https://jornalcana.com.br/agricultura/cana-de-acucar/el-nino-impacta-canaviais-de-pe-e-devera-afetar-acucar-e-etanol-destaca-associacao-de-fornecedores/"
-   },
-   {
-    "titulo": "Produção de açúcar no Centro-Sul dobra no começo de novembro",
-    "resumo": "Na primeira quinzena de novembro, as usinas do Centro-Sul fizeram pouco mais de 2 milhões de toneladas de açúcar, mais que o dobro do ano passado. No acumulado da safra, porém, o açúcar ainda está cerca de 11% abaixo.",
-    "fonte": "PN7",
-    "link": "https://pn7.com.br/producao-acucar-centro-sul-novembro-2026/"
-   },
-   {
-    "titulo": "Etanol sobe em novembro e perde vantagem em três estados",
-    "resumo": "O preço médio do etanol subiu cerca de 2,4% em novembro, para perto de 4,47 reais o litro, enquanto a gasolina caiu um pouco. Com isso, o etanol passou a compensar em 18 estados, contra 21 no mês anterior.",
-    "fonte": "2 Cabeças",
-    "link": "https://www.2cabecas.com.br/etanol-registra-alta-em-novembro-e-perde-competitividade/"
-   },
-   {
-    "titulo": "CNA pede mais diesel e biocombustível nacional na Câmara",
-    "resumo": "Em audiência na Câmara, a CNA defendeu aumentar a produção brasileira de diesel e biocombustíveis. A entidade citou que o diesel usado na cana em Minas subiu mais de 22% em um ano.",
-    "fonte": "Canal Rural",
-    "link": "https://www.canalrural.com.br/economia/cna-defende-reforco-a-producao-de-diesel-e-biocombustiveis-em-audiencia-na-camara/"
-   }
-  ],
-  "politica": [
-   {
-    "titulo": "Lula deixa indicação ao STF para 2027",
-    "resumo": "O presidente decidiu adiar a escolha do novo ministro do Supremo e avisou o presidente do Senado. A vaga está aberta desde a saída de Barroso e ficará para a nova legislatura.",
-    "fonte": "Diário do Grande ABC",
-    "link": "https://www.dgabc.com.br/Noticia/4371995/lula-deixa-indicacao-para-vaga-no-stf-para-2027"
-   },
-   {
-    "titulo": "Centrão deve comandar 11 ministérios no novo governo",
-    "resumo": "Segundo a CNN, o MDB deve ficar com três pastas, e PSD, União Brasil, PP e Republicanos com duas cada. Parte dos nomes pode ser anunciada até sexta-feira.",
-    "fonte": "CNN Brasil",
-    "link": "https://www.cnnbrasil.com.br/politica/planalto-fecha-mapa-de-ministerios-com-centrao-que-deve-comandar-11-pastas/"
-   },
-   {
-    "titulo": "Novo ministério deve sair antes da viagem ao G20",
-    "resumo": "Lula quer anunciar a nova equipe na semana que vem, antes de viajar ao G20 no dia 13. A disputa entre MDB, PSD e União Brasil por algumas pastas ainda trava o anúncio.",
-    "fonte": "ParaibaOnline",
-    "link": "https://paraibaonline.com.br/politica/2026/12/02/lula-devera-anunciar-o-seu-novo-ministerio-na-proxima-semana/"
-   },
-   {
-    "titulo": "Trabuco já participa das decisões da Fazenda",
-    "resumo": "O ministro Dario Durigan disse que Luiz Carlos Trabuco, futuro ministro da Fazenda, vai participar de todas as decisões até o fim do ano. A equipe prepara uma proposta de ajuste fiscal para enviar ao Congresso em dezembro.",
-    "fonte": "News Rondônia",
-    "link": "https://newsrondonia.com.br/politica/2026/12/02/luiz-carlos-trabuco-participara-de-todas-as-decisoes-da-fazenda-ate-o-fim-de-2026-afirma-dario-durigan"
-   },
-   {
-    "titulo": "Câmara faz mutirão de votações antes do recesso",
-    "resumo": "Hugo Motta anunciou um esforço concentrado de votações no plenário até sexta-feira. O Orçamento de 2027 deve ser votado em 17 de dezembro, e o recesso começa no dia 23.",
-    "fonte": "Jovem Pan",
-    "link": "https://jovempan.com.br/politica/camara-fara-esforco-concentrado-nas-proximas-semanas-para-votar-materias/"
-   }
-  ],
-  "tecnologia": [
-   {
-    "titulo": "ChatGPT libera assistentes pessoais Dots para assinantes",
-    "resumo": "A OpenAI liberou no mundo todo os Dots, assistentes que agem por conta própria, para quem assina o ChatGPT a partir do plano Plus. Nos Estados Unidos, eles já podem fazer compras com aprovação do usuário.",
-    "fonte": "ECO",
-    "link": "https://eco.sapo.pt/2026/12/02/chatgpt-lanca-dots-em-portugal-ja-pode-criar-o-seu-proprio-agente-pessoal-de-ia/"
-   },
-   {
-    "titulo": "Claro vai acabar com a TV por satélite",
-    "resumo": "A Claro avisou que vai encerrar o serviço de TV via antena parabólica e orienta os clientes a trocar pela TV pela internet. A mudança pode atingir cerca de 1,2 milhão de assinaturas.",
-    "fonte": "O Universo da TV",
-    "link": "https://ouniversodatv.com/2026/12/claro-vai-encerrar-servico-de-tv-via.html"
-   },
-   {
-    "titulo": "Mistral lança IA aberta para achar fotos e vídeos",
-    "resumo": "A empresa francesa lançou um modelo gratuito e aberto que encontra imagens e vídeos a partir de uma descrição em texto. Ele não cria imagens; serve de base para desenvolvedores.",
-    "fonte": "SempreUpdate",
-    "link": "https://sempreupdate.com.br/mistral-lanca-inteligencia-artificial-aberta-fotos-videos/"
-   },
-   {
-    "titulo": "HP traz ao Brasil notebooks com IA e bateria longa",
-    "resumo": "HP e Qualcomm anunciaram notebooks EliteBook com chips Snapdragon que rodam inteligência artificial no próprio aparelho. Um modelo chega agora e o outro só no início de 2027.",
-    "fonte": "Brasil Inovador",
-    "link": "https://brasilinovador.com.br/hp-e-qualcomm-lancam-computadores-com-processamento-local-de-inteligencia-artificial-e-bateria-de-ate-33-horas/"
-   },
-   {
-    "titulo": "Amazon diz que dados vão decidir a corrida da IA",
-    "resumo": "No evento re:Invent, a AWS afirmou que a próxima fase da inteligência artificial depende de como as empresas organizam seus dados. A empresa admitiu que muitos agentes de IA ainda não saem da fase de teste.",
-    "fonte": "Investing.com Brasil",
-    "link": "https://br.investing.com/news/transcripts/aws-no-reinvent-2026-dados-se-tornam-o-campo-de-batalha-da-ia-93CH-2143431"
-   }
-  ],
-  "ciencia": [
-   {
-    "titulo": "Leite materno ajuda bebê a se manter aquecido",
-    "resumo": "Pesquisadores da Unicamp acharam no leite materno uma substância que ajuda o recém-nascido a gerar calor. A equipe agora planeja um estudo clínico.",
-    "fonte": "Só Notícia Boa",
-    "link": "https://www.sonoticiaboa.com.br/2026/12/02/leite-materno-protege-recem-nascidos-hipotermia"
-   },
-   {
-    "titulo": "Asteroide Bennu tem compostos ligados à química da vida",
-    "resumo": "Amostras trazidas do asteroide Bennu mostraram compostos de fósforo que podem se formar sem seres vivos. O estudo não indica que houve vida lá.",
-    "fonte": "Aventuras na História",
-    "link": "https://aventurasnahistoria.com.br/noticias/historia-hoje/asteroide-bennu-revela-como-componentes-essenciais-a-vida-podem-ter-surgido-no-espaco.phtml"
-   },
-   {
-    "titulo": "Batatas crescem bem em solo que imita o da Lua",
-    "resumo": "Cientistas americanos plantaram batatas em um solo que imita o lunar, misturado com húmus de minhoca. Elas cresceram tão bem quanto na terra comum.",
-    "fonte": "CartaCapital",
-    "link": "https://www.cartacapital.com.br/cartalab/batatas-cultivadas-em-solo-lunar-simulado-avancam-estudos-sobre-alimentacao-no-espaco/"
-   },
-   {
-    "titulo": "Réptil de 156 milhões de anos com chifres é descoberto",
-    "resumo": "Fósseis achados nos Estados Unidos revelaram uma nova espécie de réptil de uns 45 centímetros, com duas pontas atrás da cabeça. É o mais antigo do seu grupo na América do Norte.",
-    "fonte": "Estado de Minas",
-    "link": "https://www.em.com.br/ciencia/2026/12/7547953-nova-especie-de-reptil-de-156-milhoes-de-anos-e-descoberta-nos-estados-unidos.html"
-   },
-   {
-    "titulo": "Estrada de tijolos no fundo do mar é rocha vulcânica",
-    "resumo": "Uma formação perto do Havaí que parece uma estrada de tijolos é, na verdade, rocha vulcânica. As rachaduras retas vêm do aquecimento e resfriamento em várias erupções.",
-    "fonte": "Aventuras na História",
-    "link": "https://aventurasnahistoria.com.br/noticias/historia-hoje/formacao-submarina-que-lembra-estrada-de-tijolos-amarelos-intriga-cientistas-no-pacifico.phtml"
-   }
-  ],
-  "astronomia": [
-   {
-    "titulo": "Satélite Gaia acha o buraco negro mais próximo da Terra",
-    "resumo": "A agência espacial europeia divulgou novos dados do Gaia com 23 buracos negros e milhares de possíveis planetas. O mais próximo fica a cerca de 650 anos-luz.",
-    "fonte": "Mix Vale",
-    "link": "https://www.mixvale.com.br/2026/12/02/telescopio-gaia-da-agencia-espacial-europeia-esa-revela-23-buracos-negros-na-via-lactea-e-exoplanetas/"
-   },
-   {
-    "titulo": "Sonda rumo a Júpiter passa pela Terra nesta quinta",
-    "resumo": "A sonda Europa Clipper passa perto da Terra no dia 3 para ganhar impulso a caminho de Júpiter. A passagem não pode ser vista a olho nu.",
-    "fonte": "NASA",
-    "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
-   },
-   {
-    "titulo": "Dezembro terá Geminídeas, solstício e superlua",
-    "resumo": "O pico da chuva de meteoros Geminídeas é na noite de 13 para 14, o solstício de verão no dia 21 e a superlua no dia 23. No Brasil, o solstício marca o dia mais longo do ano.",
-    "fonte": "NASA",
-    "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
-   },
-   {
-    "titulo": "Sonda Hera mostra asteroide marcado pelo impacto da DART",
-    "resumo": "Uma nova imagem da sonda europeia Hera mostra os asteroides Didymos e Dimorphos anos depois do teste de desvio da NASA. Dimorphos ganhou uma área achatada do tamanho de um estádio.",
-    "fonte": "NASA",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
-   }
-  ],
-  "filosofia": [
-   {
-    "titulo": "Thomas Nagel diz que IA não tem consciência",
-    "resumo": "Em entrevista após ganhar o prêmio Berggruen, o filósofo de 89 anos afirmou que modelos de linguagem não são conscientes por não serem seres vivos. Ele também disse que não quer ter a mente copiada para um computador.",
-    "fonte": "Harvard Gazette",
-    "link": "https://news.harvard.edu/gazette/story/2026/12/what-is-it-like-to-be-thomas-nagel"
-   },
-   {
-    "titulo": "Morre o lógico Karel Lambert, pioneiro da lógica livre",
-    "resumo": "O professor emérito da Universidade da Califórnia em Irvine foi um dos criadores da chamada lógica livre. Ele também escreveu obras importantes sobre o filósofo Meinong.",
-    "fonte": "Leiter Reports",
-    "link": "https://leiterreports.com/2026/12/02/in-memoriam-joseph-karel-lambert-1928-2026/"
-   },
-   {
-    "titulo": "Filósofos devem ajudar a treinar IA em filosofia?",
-    "resumo": "Um doutor em filosofia recebeu oferta para treinar IA em raciocínio filosófico e levou a dúvida ao debate público. Uns temem prejuízo aos filósofos jovens; outros não veem dano claro.",
-    "fonte": "Leiter Reports",
-    "link": "https://leiterreports.com/2026/12/02/should-philosophers-help-train-ai-to-do-philosophy/"
-   },
-   {
-    "titulo": "IA ameaça o anonimato na revisão de artigos",
-    "resumo": "Pesquisadores da Universidade de Maryland mostraram que a IA consegue adivinhar o autor de um texto anônimo. Isso põe em dúvida a revisão cega usada em revistas acadêmicas.",
-    "fonte": "Leiter Reports",
-    "link": "https://leiterreports.com/2026/12/02/will-anonymous-review-survive-ai/"
-   }
-  ],
-  "livros": [
-   {
-    "titulo": "New York Times escolhe os 10 melhores livros de 2026",
-    "resumo": "A lista traz cinco obras de ficção e cinco de não ficção, com nomes como Colson Whitehead e Tayari Jones. Nenhum dos dez livros saiu ainda no Brasil.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/02/melhores-livros-2026-new-york-times/"
-   },
-   {
-    "titulo": "Preço fixo de livros divide países da Europa",
-    "resumo": "A Hungria aprovou o fim do limite de desconto em livros novos. Já a Polônia discute adotar preço fixo a partir de 2028, com oposição das editoras.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/02/preco-fixo-de-livros-europa/"
-   },
-   {
-    "titulo": "Editoras protestam contra desconto obrigatório na Itália",
-    "resumo": "Associações de editoras pedem que a Itália desista de uma lei que obriga desconto de 50% em livros didáticos digitais. O texto já passou no Senado italiano.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/02/protesto-lei-desconto/"
-   },
-   {
-    "titulo": "Venezuela tira imposto da produção de livros",
-    "resumo": "O governo venezuelano anunciou o fim do imposto sobre a produção nacional de livros e um plano de crédito para editoras. Também acabou uma exigência para importar livros.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/02/venezuela-imposto-livro/"
-   },
-   {
-    "titulo": "Ingram vai distribuir livros latino-americanos pelo mundo",
-    "resumo": "A distribuidora americana fechou parceria com empresas do México, Colômbia e Chile, com impressão sob demanda. Já são mais de 2 mil títulos de 70 editoras.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/02/ingram-firma-parceria-com-distribuidoras-latino-americanas/"
-   }
-  ]
- }
+  "gerado": "2026-12-03T22:50:54-03:00",
+  "assuntos": {
+    "cana": [
+      {
+        "titulo": "Raízen concentra etanol de segunda geração em uma única usina",
+        "resumo": "A Raízen vai produzir etanol de segunda geração só na usina Univalem, em Valparaíso, São Paulo, e deixar as outras três plantas paradas. Entre abril e setembro, essa produção caiu 25%, para 49 milhões de litros.",
+        "fonte": "Terra (Reuters)",
+        "link": "https://www.terra.com.br/economia/raizen-revisa-negocio-de-e2g-e-concentra-producao-em-uma-unidade,1364aa5531f036a6f096f085ad9e034aoze0agdf.html"
+      },
+      {
+        "titulo": "Açúcar cai lá fora, mas cristal sobe em São Paulo",
+        "resumo": "Na quarta-feira, o açúcar bruto caiu para 18,12 centavos de dólar por libra-peso em Nova York. Já em São Paulo, a saca de 50 quilos do cristal subiu para 133 reais e 66 centavos, segundo o Cepea.",
+        "fonte": "Portal do Agronegócio",
+        "link": "https://www.portaldoagronegocio.com.br/agroindustria/setor-sucroalcooleiro/noticias/acucar-cai-em-nova-york-e-londres-mas-cristal-sobe-a-r-133-66-em-sao-paulo"
+      },
+      {
+        "titulo": "Moagem de cana no Centro-Sul cresce no início de novembro",
+        "resumo": "As usinas do Centro-Sul moeram 32,67 milhões de toneladas de cana na primeira quinzena de novembro, 66% a mais que um ano antes. Mesmo assim, no acumulado da safra a produção de açúcar segue quase 11% menor por causa das chuvas.",
+        "fonte": "Safras & Mercado",
+        "link": "https://safras.com.br/moagem-de-cana-cresce-para-3267-mi-t-na-1a-quinzena-de-novembro-mapa"
+      },
+      {
+        "titulo": "3tentos adia usina de etanol de milho no Pará",
+        "resumo": "A 3tentos adiou para 2028 o início das obras da usina de etanol de milho em Redenção, no Pará, um investimento de 1,15 bilhão de reais. A operação ficou para 2029 ou 2030.",
+        "fonte": "novaCana",
+        "link": "https://www.novacana.com/noticias/3tentos-adia-construcao-de-usina-de-etanol-de-milho-no-para-para-2028"
+      },
+      {
+        "titulo": "StoneX prevê moagem recorde de cana na safra 2027/28",
+        "resumo": "A consultoria StoneX calcula que o Centro-Sul vai moer o recorde de 662,1 milhões de toneladas de cana na safra 2027/28. O açúcar deve subir quase 14%, e o etanol deve chegar a 39,7 bilhões de litros.",
+        "fonte": "Forbes Agro",
+        "link": "https://forbes.com.br/forbes-agro/2026/12/moagem-de-cana-do-centro-sul-sera-recorde-em-27-28-producao-de-acucar-saltara-diz-stonex"
+      }
+    ],
+    "politica": [
+      {
+        "titulo": "Lula deixa para 2027 a indicação de novo ministro do STF",
+        "resumo": "O presidente do Senado, Davi Alcolumbre, disse que convenceu Lula a adiar a escolha do substituto de Luís Roberto Barroso, porque não haveria tempo para a sabatina antes do recesso. Segundo ele, o presidente concordou.",
+        "fonte": "O Tempo",
+        "link": "https://www.otempo.com.br/politica/congresso/2026/12/2/alcolumbre-nega-ser-contra-mulher-no-stf-e-diz-que-convenceu-lula-a-deixar-indicacao-para-2027"
+      },
+      {
+        "titulo": "Congresso promulga PEC da Segurança Pública",
+        "resumo": "A PEC virou a Emenda Constitucional 142, que põe o Sistema Único de Segurança Pública na Constituição e permite que municípios criem polícias. No mesmo dia, Lula criou o Ministério da Segurança Pública, que será comandado por Geraldo Alckmin.",
+        "fonte": "O Tempo",
+        "link": "https://www.otempo.com.br/politica/congresso/2026/12/3/pec-da-seguranca-publica-e-promulgada-veja-o-que-muda-e-o-que-depende-de-regulamentacao"
+      },
+      {
+        "titulo": "Governo e Congresso propõem código único para emendas parlamentares",
+        "resumo": "Para atender ao ministro Flávio Dino, do STF, Executivo e Legislativo apresentaram um identificador para cada emenda, ligando autor, beneficiário e valores. A implantação seria gradual, de janeiro de 2027 até 2028.",
+        "fonte": "O Tempo",
+        "link": "https://www.otempo.com.br/politica/judiciario/2026/12/3/governo-lula-e-congresso-atendem-a-dino-e-entregam-proposta-de-identificador-unico-para-emendas"
+      },
+      {
+        "titulo": "Câmara aprova regras de concorrência para as big techs",
+        "resumo": "Por 311 votos a 160, os deputados aprovaram o projeto que cria no Cade uma área para fiscalizar os mercados digitais e impor obrigações às grandes plataformas. O texto segue para o Senado.",
+        "fonte": "Agência Brasil",
+        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais"
+      },
+      {
+        "titulo": "Comissão aprova relatórios setoriais do Orçamento de 2027",
+        "resumo": "A Comissão Mista de Orçamento aprovou os 16 relatórios por área, e a Saúde recebeu o maior reforço de emendas, de 26,3 bilhões de reais. O relator-geral, senador Eduardo Braga, ainda vai apresentar o parecer final.",
+        "fonte": "Agência Senado",
+        "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/cmo-aprova-16-relatorios-setoriais-do-orcamento-de-2027"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Big techs pedem pressa na criptografia pós-quântica",
+        "resumo": "Google, OpenAI, Anthropic, Microsoft e Apple pediram que as organizações adotem logo uma criptografia mais resistente. O apelo veio depois de um alerta da agência americana NSA.",
+        "fonte": "Reuters (via Yahoo Finance)",
+        "link": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
+      },
+      {
+        "titulo": "Operação 404 bloqueia mais de 2,7 mil sites piratas",
+        "resumo": "A nova fase da operação contra a pirataria digital, liderada pelo Brasil com mais dez países, derrubou 2.715 sites, 17 aplicativos e mais de 4 mil canais no Telegram.",
+        "fonte": "Ministério da Justiça (gov.br)",
+        "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-mjsp-mobiliza-11-paises-e-bloqueia-mais-de-2-7-mil-sites-de-pirataria-digital"
+      },
+      {
+        "titulo": "Claro vai desligar TV via satélite em 2027",
+        "resumo": "A Claro confirmou o fim da TV por satélite no primeiro trimestre de 2027, o que afeta cerca de 1,2 milhão de assinantes. Eles terão de migrar para a TV pela internet.",
+        "fonte": "Canaltech",
+        "link": "https://canaltech.com.br/telecom/claro-confirma-fim-da-tv-via-satelite-12-milhao-de-assinantes-terao-que-migrar/"
+      },
+      {
+        "titulo": "Função Tarefas do Gemini fica gratuita no Brasil",
+        "resumo": "O Google liberou de graça um recurso do Gemini em que a IA faz tarefas sozinha, como comparar preços e organizar compromissos. Antes de qualquer pagamento, o assistente pede aprovação do usuário.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/google-libera-funcao-tarefas-do-gemini-de-graca-no-brasil"
+      }
+    ],
+    "ciencia": [
+      {
+        "titulo": "Nova fruta parente da jabuticaba é descoberta em Minas",
+        "resumo": "Pesquisadores da UFMG e da Unimontes descreveram a Eugenia bonita, planta de frutos laranjas e doces do norte de Minas Gerais. A espécie já nasce ameaçada, principalmente pelas queimadas.",
+        "fonte": "Metrópoles",
+        "link": "https://www.metropoles.com/minas-gerais/parente-da-jabuticaba-nova-fruta-e-descoberta-em-mg-e-ja-corre-riscos"
+      },
+      {
+        "titulo": "Leite materno ajuda recém-nascidos a se aquecer",
+        "resumo": "Cientistas da Unicamp mostraram que uma molécula do leite materno ativa a gordura marrom do bebê, que produz calor. A descoberta pode levar a um tratamento barato contra a hipotermia em recém-nascidos.",
+        "fonte": "Agência FAPESP",
+        "link": "https://agencia.fapesp.br/leite-materno-ativa-producao-de-calor-em-recem-nascidos-e-protege-contra-hipotermia/59730"
+      },
+      {
+        "titulo": "Soro contra veneno de abelhas africanizadas entra na fase final",
+        "resumo": "O soro criado pela Unesp com parceiros brasileiros vai para a última etapa de testes em humanos. Se a Anvisa aprovar, poderá ser oferecido pelo SUS a vítimas de ataques de abelhas.",
+        "fonte": "Agência FAPESP",
+        "link": "https://agencia.fapesp.br/primeiro-soro-do-mundo-contra-veneno-de-abelhas-africanizadas-chega-a-fase-final-de-testes/59719"
+      },
+      {
+        "titulo": "Brasileira identifica novo pterossauro em fóssil antigo de museu",
+        "resumo": "A paleontóloga Rubi Pêgas estudou um crânio guardado há 150 anos num museu inglês e descobriu uma nova espécie de pterossauro sem dentes. O achado sugere que o grupo pode ter surgido na Europa.",
+        "fonte": "BBC News Brasil (via A Gazeta)",
+        "link": "https://www.agazeta.com.br/mundo/a-nova-especie-de-pterossauro-identificada-por-brasileira-a-partir-de-fossil-guardado-ha-150-anos-1226"
+      },
+      {
+        "titulo": "Réptil de 156 milhões de anos é descoberto nos Estados Unidos",
+        "resumo": "Cientistas descreveram uma nova espécie de réptil antigo, encontrada no estado de Wyoming. O estudo saiu na revista Royal Society Open Science.",
+        "fonte": "Estado de Minas",
+        "link": "https://www.em.com.br/ciencia/2026/12/7547953-nova-especie-de-reptil-de-156-milhoes-de-anos-e-descoberta-nos-estados-unidos.html"
+      }
+    ],
+    "astronomia": [
+      {
+        "titulo": "Sonda Europa Clipper passa pela Terra rumo a Júpiter",
+        "resumo": "A sonda da NASA passou a cerca de 3.200 quilômetros da Terra nesta quinta e usou a gravidade do planeta para ganhar velocidade. Ela deve chegar à lua Europa, de Júpiter, em 2030.",
+        "fonte": "NASA Science",
+        "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+      },
+      {
+        "titulo": "Dezembro tem Geminídeas, solstício e superlua no céu",
+        "resumo": "A chuva de meteoros Geminídeas tem pico na noite de 13 para 14, melhor vista de madrugada e longe das luzes. O verão começa no dia 21, e no dia 23 tem superlua.",
+        "fonte": "Diário do Pará",
+        "link": "https://diariodopara.com.br/cotidiano/dezembro-tera-chuva-de-meteoros-e-superlua-veja-o-que-observar-no-ceu-do-brasil/"
+      },
+      {
+        "titulo": "Asteroide Bennu dá pistas sobre a origem da vida",
+        "resumo": "Cientistas acharam compostos de fósforo, essencial para o DNA, nas amostras do asteroide Bennu trazidas pela NASA. O estudo mostra que eles se formam sem seres vivos.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/02/ciencia-e-espaco/asteroide-bennu-ajuda-a-explicar-como-a-vida-pode-ter-surgido-na-terra"
+      },
+      {
+        "titulo": "Rússia planeja voltar à Lua em 2028",
+        "resumo": "A agência espacial russa quer mandar a sonda Luna-26 para a órbita da Lua em 2028, para mapear os polos e procurar gelo. É a primeira tentativa desde a queda da Luna-25, em 2023.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/02/ciencia-e-espaco/russia-prepara-retorno-a-lua-em-2028-apos-fracasso-de-missao-anterior"
+      }
+    ],
+    "filosofia": [
+      {
+        "titulo": "Luciano Floridi diz que apocalipse da IA é exagero",
+        "resumo": "O filósofo italiano, de Yale, afirma que os sistemas atuais impressionam, mas não são inteligentes de verdade. Para ele, o discurso do fim do mundo desvia a atenção dos problemas reais.",
+        "fonte": "IHU Unisinos (via Combate Racismo Ambiental)",
+        "link": "https://racismoambiental.net.br/2026/12/03/a-teoria-do-apocalipse-da-ia-e-a-soma-de-desinformacao-propaganda-interesses-e-ganancia-entrevista-com-luciano-floridi/"
+      },
+      {
+        "titulo": "Filósofos debatem se devem treinar IA para filosofar",
+        "resumo": "Um filósofo recebeu oferta para treinar IAs em raciocínio filosófico e perguntou aos colegas se a profissão deveria recusar. Uns temem pelo emprego dos jovens pesquisadores, outros acham a resistência inútil.",
+        "fonte": "Leiter Reports",
+        "link": "https://leiterreports.com/2026/12/02/should-philosophers-help-train-ai-to-do-philosophy/"
+      },
+      {
+        "titulo": "Ferramenta mostra os filósofos mais citados na Enciclopédia de Stanford",
+        "resumo": "Um estudante da Universidade de Illinois criou gráficos interativos com os filósofos e obras mais citados na Enciclopédia de Filosofia de Stanford.",
+        "fonte": "Daily Nous",
+        "link": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/"
+      },
+      {
+        "titulo": "Comissão aprova carga mínima de filosofia no ensino médio",
+        "resumo": "A Comissão de Educação da Câmara aprovou projeto que garante ao menos duas horas semanais de filosofia e sociologia no ensino médio. O texto ainda vai ao plenário.",
+        "fonte": "CNN Brasil",
+        "link": "https://www.cnnbrasil.com.br/politica/comissao-aprova-carga-minima-de-filosofia-e-sociologia-no-ensino-medio/"
+      }
+    ],
+    "livros": [
+      {
+        "titulo": "Festa do Livro da USP termina com vendas em alta",
+        "resumo": "A feira recebeu cerca de 50 mil visitantes em cinco dias. Editoras como Edusp, Autêntica, Editora 34 e Ubu disseram ter vendido mais que no ano passado.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/03/balanco-festa-do-livro-da-usp/"
+      },
+      {
+        "titulo": "Audible muda pagamento a autores de audiolivros",
+        "resumo": "A Audible deu prazo até 31 de dezembro para autores e editoras, inclusive no Brasil, aceitarem um novo modelo de royalties. Quem não aceitar terá os títulos retirados em janeiro.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/03/audible-novo-modelo-royalties/"
+      },
+      {
+        "titulo": "Maior distribuidora de livros dos EUA pode ser vendida",
+        "resumo": "A família Ingram confirmou que estuda vender a Ingram Content Group. O negócio só deve ser fechado no segundo semestre de 2027.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/03/ingram-content-group-a-venda/"
+      },
+      {
+        "titulo": "Troféu HQMIX anuncia vencedores dos quadrinhos de 2026",
+        "resumo": "O principal prêmio de quadrinhos do país divulgou os vencedores da 38ª edição, com a Pipoca & Nanquim como editora do ano. A cerimônia será em 9 de dezembro, em São Paulo.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/02/vencedores-trofeu-hqmix/"
+      },
+      {
+        "titulo": "New York Times escolhe os dez melhores livros do ano",
+        "resumo": "A lista do jornal americano traz nomes como Colson Whitehead, Marlon James e Tayari Jones. Nenhum dos livros tem edição brasileira por enquanto.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/02/melhores-livros-2026-new-york-times/"
+      }
+    ]
+  }
 }
