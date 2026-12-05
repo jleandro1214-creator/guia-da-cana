@@ -1,210 +1,204 @@
 {
-  "gerado": "2026-12-03T22:50:54-03:00",
+  "gerado": "2026-12-04T22:51:28-03:00",
   "assuntos": {
     "cana": [
       {
-        "titulo": "Raízen concentra etanol de segunda geração em uma única usina",
-        "resumo": "A Raízen vai produzir etanol de segunda geração só na usina Univalem, em Valparaíso, São Paulo, e deixar as outras três plantas paradas. Entre abril e setembro, essa produção caiu 25%, para 49 milhões de litros.",
-        "fonte": "Terra (Reuters)",
-        "link": "https://www.terra.com.br/economia/raizen-revisa-negocio-de-e2g-e-concentra-producao-em-uma-unidade,1364aa5531f036a6f096f085ad9e034aoze0agdf.html"
+        "titulo": "Órgão marítimo da ONU reconhece etanol de cana como combustível limpo",
+        "resumo": "A Organização Marítima Internacional aprovou um fator de emissão para o etanol de cana cerca de 80% menor que o do combustível fóssil de navios. Segundo a Copersucar, navios já abastecem com etanol de cana no Porto de Santos.",
+        "fonte": "novaCana (Copersucar)",
+        "link": "https://www.novacana.com/noticias/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana"
       },
       {
-        "titulo": "Açúcar cai lá fora, mas cristal sobe em São Paulo",
-        "resumo": "Na quarta-feira, o açúcar bruto caiu para 18,12 centavos de dólar por libra-peso em Nova York. Já em São Paulo, a saca de 50 quilos do cristal subiu para 133 reais e 66 centavos, segundo o Cepea.",
+        "titulo": "Brasil recebe primeira carga de etanol importado dos EUA",
+        "resumo": "Um navio com cerca de 22 milhões de litros de etanol anidro chegou a Suape, em Pernambuco, para reforçar os estoques baixos. A consultoria Argus prevê mais cargas até março de 2027.",
+        "fonte": "Investing.com (Reuters)",
+        "link": "https://br.investing.com/news/commodities-news/brasil-recebe-a-primeira-de-varias-cargas-de-etanol-importado-para-lidar-com-estoques-baixos-diz-argus-2145849"
+      },
+      {
+        "titulo": "Exportação de açúcar programada sobe 7% na semana",
+        "resumo": "Os portos brasileiros têm 2,63 milhões de toneladas de açúcar programadas para embarque, e Santos concentra três quartos desse volume. A moagem no Centro-Sul segue firme no início de novembro.",
         "fonte": "Portal do Agronegócio",
-        "link": "https://www.portaldoagronegocio.com.br/agroindustria/setor-sucroalcooleiro/noticias/acucar-cai-em-nova-york-e-londres-mas-cristal-sobe-a-r-133-66-em-sao-paulo"
+        "link": "https://portaldoagronegocio.com.br/agroindustria/setor-sucroalcooleiro/noticias/exportacao-de-acucar-tem-2-63-milhoes-de-toneladas-programadas-e-santos-concentra-75-do-volume"
       },
       {
-        "titulo": "Moagem de cana no Centro-Sul cresce no início de novembro",
-        "resumo": "As usinas do Centro-Sul moeram 32,67 milhões de toneladas de cana na primeira quinzena de novembro, 66% a mais que um ano antes. Mesmo assim, no acumulado da safra a produção de açúcar segue quase 11% menor por causa das chuvas.",
-        "fonte": "Safras & Mercado",
-        "link": "https://safras.com.br/moagem-de-cana-cresce-para-3267-mi-t-na-1a-quinzena-de-novembro-mapa"
+        "titulo": "El Niño pode derrubar safra de cana em Pernambuco",
+        "resumo": "A associação dos fornecedores de cana de Pernambuco projeta uma quebra de 17,5% na safra por causa do tempo seco e quente. A Mata Norte deve sofrer mais que a Mata Sul.",
+        "fonte": "novaCana (AFCP)",
+        "link": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp"
       },
       {
-        "titulo": "3tentos adia usina de etanol de milho no Pará",
-        "resumo": "A 3tentos adiou para 2028 o início das obras da usina de etanol de milho em Redenção, no Pará, um investimento de 1,15 bilhão de reais. A operação ficou para 2029 ou 2030.",
-        "fonte": "novaCana",
-        "link": "https://www.novacana.com/noticias/3tentos-adia-construcao-de-usina-de-etanol-de-milho-no-para-para-2028"
-      },
-      {
-        "titulo": "StoneX prevê moagem recorde de cana na safra 2027/28",
-        "resumo": "A consultoria StoneX calcula que o Centro-Sul vai moer o recorde de 662,1 milhões de toneladas de cana na safra 2027/28. O açúcar deve subir quase 14%, e o etanol deve chegar a 39,7 bilhões de litros.",
-        "fonte": "Forbes Agro",
-        "link": "https://forbes.com.br/forbes-agro/2026/12/moagem-de-cana-do-centro-sul-sera-recorde-em-27-28-producao-de-acucar-saltara-diz-stonex"
+        "titulo": "Açúcar bruto para de cair na bolsa de Nova York",
+        "resumo": "Depois de três quedas seguidas, o contrato de março do açúcar bruto subiu levemente e fechou em 18,15 centavos de dólar por libra-peso. O mercado espera produção menor no Centro-Sul nesta safra.",
+        "fonte": "novaCana (Reuters)",
+        "link": "https://www.novacana.com/noticias/preco-do-acucar-bruto-se-estabiliza-na-ice-apos-tres-sessoes-de-retracao"
       }
     ],
     "politica": [
       {
-        "titulo": "Lula deixa para 2027 a indicação de novo ministro do STF",
-        "resumo": "O presidente do Senado, Davi Alcolumbre, disse que convenceu Lula a adiar a escolha do substituto de Luís Roberto Barroso, porque não haveria tempo para a sabatina antes do recesso. Segundo ele, o presidente concordou.",
-        "fonte": "O Tempo",
-        "link": "https://www.otempo.com.br/politica/congresso/2026/12/2/alcolumbre-nega-ser-contra-mulher-no-stf-e-diz-que-convenceu-lula-a-deixar-indicacao-para-2027"
+        "titulo": "STF começa a julgar a Lei da Dosimetria",
+        "resumo": "O Supremo iniciou no plenário virtual o julgamento da lei que muda o cálculo de penas dos condenados pelo 8 de janeiro e pela trama golpista. A decisão pode afetar a pena de Jair Bolsonaro.",
+        "fonte": "TV Brasil",
+        "link": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/reporter-brasil-tarde-de-4-de-dezembro-de-2026-assista-na-integra"
       },
       {
-        "titulo": "Congresso promulga PEC da Segurança Pública",
-        "resumo": "A PEC virou a Emenda Constitucional 142, que põe o Sistema Único de Segurança Pública na Constituição e permite que municípios criem polícias. No mesmo dia, Lula criou o Ministério da Segurança Pública, que será comandado por Geraldo Alckmin.",
-        "fonte": "O Tempo",
-        "link": "https://www.otempo.com.br/politica/congresso/2026/12/3/pec-da-seguranca-publica-e-promulgada-veja-o-que-muda-e-o-que-depende-de-regulamentacao"
+        "titulo": "STF analisa pedido de segundo turno no Rio de Janeiro",
+        "resumo": "O PSD pede que o Supremo suspenda a decisão do TSE que anulou os votos de Anthony Garotinho e deu a vitória a Douglas Ruas no primeiro turno. O relator, Cristiano Zanin, negou o pedido, e o plenário virtual decide até o dia 15.",
+        "fonte": "Metrópoles",
+        "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-comeca-a-julgar-acao-do-psd-que-pede-2o-turno-para-governador-do-rj"
       },
       {
-        "titulo": "Governo e Congresso propõem código único para emendas parlamentares",
-        "resumo": "Para atender ao ministro Flávio Dino, do STF, Executivo e Legislativo apresentaram um identificador para cada emenda, ligando autor, beneficiário e valores. A implantação seria gradual, de janeiro de 2027 até 2028.",
-        "fonte": "O Tempo",
-        "link": "https://www.otempo.com.br/politica/judiciario/2026/12/3/governo-lula-e-congresso-atendem-a-dino-e-entregam-proposta-de-identificador-unico-para-emendas"
+        "titulo": "Lula escolhe Rui Costa para o Ministério de Minas e Energia",
+        "resumo": "O senador eleito Rui Costa, ex-chefe da Casa Civil, foi escolhido para comandar Minas e Energia. O atual ministro, Alexandre Silveira, ainda não tem destino definido.",
+        "fonte": "novaCana (Estadão)",
+        "link": "https://www.novacana.com/noticias/lula-escolhe-rui-costa-para-comandar-ministerio-de-minas-e-energia"
       },
       {
-        "titulo": "Câmara aprova regras de concorrência para as big techs",
-        "resumo": "Por 311 votos a 160, os deputados aprovaram o projeto que cria no Cade uma área para fiscalizar os mercados digitais e impor obrigações às grandes plataformas. O texto segue para o Senado.",
-        "fonte": "Agência Brasil",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais"
-      },
-      {
-        "titulo": "Comissão aprova relatórios setoriais do Orçamento de 2027",
-        "resumo": "A Comissão Mista de Orçamento aprovou os 16 relatórios por área, e a Saúde recebeu o maior reforço de emendas, de 26,3 bilhões de reais. O relator-geral, senador Eduardo Braga, ainda vai apresentar o parecer final.",
-        "fonte": "Agência Senado",
-        "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/cmo-aprova-16-relatorios-setoriais-do-orcamento-de-2027"
+        "titulo": "Lula alerta para divisão de interesses no Mercosul",
+        "resumo": "Na cúpula do Mercosul em Montevidéu, no Uruguai, Lula falou sobre o risco de os países do bloco seguirem caminhos separados.",
+        "fonte": "Planalto (gov.br)",
+        "link": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/em-montevideu-lula-alerta-para-riscos-de-fragmentacao-de-interesses-do-mercosul"
       }
     ],
     "tecnologia": [
       {
-        "titulo": "Big techs pedem pressa na criptografia pós-quântica",
-        "resumo": "Google, OpenAI, Anthropic, Microsoft e Apple pediram que as organizações adotem logo uma criptografia mais resistente. O apelo veio depois de um alerta da agência americana NSA.",
-        "fonte": "Reuters (via Yahoo Finance)",
-        "link": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
-      },
-      {
-        "titulo": "Operação 404 bloqueia mais de 2,7 mil sites piratas",
-        "resumo": "A nova fase da operação contra a pirataria digital, liderada pelo Brasil com mais dez países, derrubou 2.715 sites, 17 aplicativos e mais de 4 mil canais no Telegram.",
-        "fonte": "Ministério da Justiça (gov.br)",
-        "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-mjsp-mobiliza-11-paises-e-bloqueia-mais-de-2-7-mil-sites-de-pirataria-digital"
-      },
-      {
-        "titulo": "Claro vai desligar TV via satélite em 2027",
-        "resumo": "A Claro confirmou o fim da TV por satélite no primeiro trimestre de 2027, o que afeta cerca de 1,2 milhão de assinantes. Eles terão de migrar para a TV pela internet.",
-        "fonte": "Canaltech",
-        "link": "https://canaltech.com.br/telecom/claro-confirma-fim-da-tv-via-satelite-12-milhao-de-assinantes-terao-que-migrar/"
-      },
-      {
-        "titulo": "Função Tarefas do Gemini fica gratuita no Brasil",
-        "resumo": "O Google liberou de graça um recurso do Gemini em que a IA faz tarefas sozinha, como comparar preços e organizar compromissos. Antes de qualquer pagamento, o assistente pede aprovação do usuário.",
+        "titulo": "Meta lança no Brasil o Muse, seu agente pessoal de IA",
+        "resumo": "O assistente funciona em português no WhatsApp, em aplicativos e na web, e pede autorização antes de ações sensíveis, como compras. Ele é gratuito para usos do dia a dia e tem planos pagos.",
         "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/google-libera-funcao-tarefas-do-gemini-de-graca-no-brasil"
+        "link": "https://olhardigital.com.br/2026/12/03/inteligencia-artificial/meta-lanca-no-brasil-o-muse-seu-novo-agente-pessoal-de-ia/"
+      },
+      {
+        "titulo": "Justiça libera transmissões ao vivo do Discord no Brasil",
+        "resumo": "Depois de quatro meses de suspensão, as lives do Discord voltam, mas só para adultos com idade verificada. A empresa pode pagar multas altas se houver crimes contra crianças nas transmissões.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/03/internet-e-redes-sociais/justica-libera-lives-do-discord-para-adultos-no-brasil-apos-quatro-meses-de-suspensao/"
+      },
+      {
+        "titulo": "Tesla e SpaceX avançam em conversa sobre fusão",
+        "resumo": "A presidente do conselho da Tesla disse que as negociações com a SpaceX progridem, mas ainda não há acordo. A empresa unida poderia valer cerca de 3,5 trilhões de dólares.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/03/pro/tesla-e-spacex-avancam-em-negociacoes-de-fusao-mas-ainda-nao-tem-acordo/"
+      },
+      {
+        "titulo": "IA da Amazon passa a comprar em outras lojas nos EUA",
+        "resumo": "O programa da Amazon mostra produtos de outros sites na busca e, em alguns casos, um agente de IA faz a compra pelo cliente. Alguns lojistas reclamaram de terem sido incluídos sem aviso.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/04/com-ia-amazon-passa-a-mostrar-e-a-comprar-produtos-de-outras-lojas-nos-eua/"
+      },
+      {
+        "titulo": "Taiwan vota pela volta da energia nuclear",
+        "resumo": "Em referendo, cerca de 62% dos eleitores apoiaram rever a política sem usinas nucleares. O debate cresce porque as fábricas de chips para IA consomem cada vez mais energia.",
+        "fonte": "Xataka Brasil",
+        "link": "https://www.xataka.com.br/diversos/taiwan-vota-pelo-retorno-da-energia-nuclear-no-momento-em-que-a-ia-dispara-consumo-eletrico-suas-fabricas-chips"
       }
     ],
     "ciencia": [
       {
-        "titulo": "Nova fruta parente da jabuticaba é descoberta em Minas",
-        "resumo": "Pesquisadores da UFMG e da Unimontes descreveram a Eugenia bonita, planta de frutos laranjas e doces do norte de Minas Gerais. A espécie já nasce ameaçada, principalmente pelas queimadas.",
-        "fonte": "Metrópoles",
-        "link": "https://www.metropoles.com/minas-gerais/parente-da-jabuticaba-nova-fruta-e-descoberta-em-mg-e-ja-corre-riscos"
+        "titulo": "Unesp cria liga metálica mais barata para implantes",
+        "resumo": "Pesquisadores desenvolveram uma liga de titânio e outros metais para implantes dentários e ortopédicos, com boa resistência e sem toxicidade em testes com células. Ainda faltam testes em animais e em pessoas.",
+        "fonte": "Estado de Minas (Agência FAPESP)",
+        "link": "https://www.em.com.br/bem-viver/2026/12/7549021-pesquisadores-criam-liga-metalica-mais-barata-para-implantes-dentarios.html"
       },
       {
-        "titulo": "Leite materno ajuda recém-nascidos a se aquecer",
-        "resumo": "Cientistas da Unicamp mostraram que uma molécula do leite materno ativa a gordura marrom do bebê, que produz calor. A descoberta pode levar a um tratamento barato contra a hipotermia em recém-nascidos.",
-        "fonte": "Agência FAPESP",
-        "link": "https://agencia.fapesp.br/leite-materno-ativa-producao-de-calor-em-recem-nascidos-e-protege-contra-hipotermia/59730"
+        "titulo": "Inseto novo do Cerrado ganha nome de músico do Kiss",
+        "resumo": "Cientistas da UFSCar e do Inpa descreveram uma nova espécie de inseto encontrada num córrego do campus em São Carlos. O nome homenageia Gene Simmons por causa das manchas escuras em volta dos olhos.",
+        "fonte": "Revista Planeta",
+        "link": "https://revistaplaneta.com.br/novo-inseto-cerrado-gene-simmons-kiss-ufscar"
       },
       {
-        "titulo": "Soro contra veneno de abelhas africanizadas entra na fase final",
-        "resumo": "O soro criado pela Unesp com parceiros brasileiros vai para a última etapa de testes em humanos. Se a Anvisa aprovar, poderá ser oferecido pelo SUS a vítimas de ataques de abelhas.",
-        "fonte": "Agência FAPESP",
-        "link": "https://agencia.fapesp.br/primeiro-soro-do-mundo-contra-veneno-de-abelhas-africanizadas-chega-a-fase-final-de-testes/59719"
+        "titulo": "Morcego da Mata Atlântica é reconhecido como espécie própria",
+        "resumo": "Um estudo liderado pela Universidade Federal de Lavras analisou 54 exemplares e confirmou que o Molossops olrogi é uma espécie independente. Com isso, o grupo passa a ter quatro espécies.",
+        "fonte": "SpaceMoney",
+        "link": "https://www.spacemoney.com.br/curiosidades/molossops-olrogi-especie-morcego"
       },
       {
-        "titulo": "Brasileira identifica novo pterossauro em fóssil antigo de museu",
-        "resumo": "A paleontóloga Rubi Pêgas estudou um crânio guardado há 150 anos num museu inglês e descobriu uma nova espécie de pterossauro sem dentes. O achado sugere que o grupo pode ter surgido na Europa.",
-        "fonte": "BBC News Brasil (via A Gazeta)",
-        "link": "https://www.agazeta.com.br/mundo/a-nova-especie-de-pterossauro-identificada-por-brasileira-a-partir-de-fossil-guardado-ha-150-anos-1226"
+        "titulo": "Pesquisa da UEPG encontra sinal antes de crises de epilepsia",
+        "resumo": "Os pesquisadores observaram um breve período de silêncio nos neurônios pouco antes de uma crise. Esse sinal pode ajudar a criar terapias para prever e reduzir as crises no futuro.",
+        "fonte": "Em PG é Assim",
+        "link": "https://empgeassim.com.br/descoberta-pesquisadores-uepg-prever-reduzir-crises-epilepsia/"
       },
       {
-        "titulo": "Réptil de 156 milhões de anos é descoberto nos Estados Unidos",
-        "resumo": "Cientistas descreveram uma nova espécie de réptil antigo, encontrada no estado de Wyoming. O estudo saiu na revista Royal Society Open Science.",
-        "fonte": "Estado de Minas",
-        "link": "https://www.em.com.br/ciencia/2026/12/7547953-nova-especie-de-reptil-de-156-milhoes-de-anos-e-descoberta-nos-estados-unidos.html"
+        "titulo": "Sapo de 13 milímetros já nasce para a ciência ameaçado",
+        "resumo": "Pesquisadores da USP descreveram uma nova espécie de sapo que vive num único fragmento de mata no Espírito Santo. Os autores recomendam classificá-lo como criticamente ameaçado.",
+        "fonte": "O Antagonista",
+        "link": "https://oantagonista.com.br/ladooa/entretenimento/sapo-de-13-milimetros-que-vive-num-unico-fragmento-de-mata-no-litoral-capixaba-e-descrito-pela-ciencia-ja-como-criticamente-ameacado/"
       }
     ],
     "astronomia": [
       {
-        "titulo": "Sonda Europa Clipper passa pela Terra rumo a Júpiter",
-        "resumo": "A sonda da NASA passou a cerca de 3.200 quilômetros da Terra nesta quinta e usou a gravidade do planeta para ganhar velocidade. Ela deve chegar à lua Europa, de Júpiter, em 2030.",
-        "fonte": "NASA Science",
-        "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+        "titulo": "Lua e Vênus juntas na madrugada deste sábado",
+        "resumo": "Antes do amanhecer de sábado, a Lua minguante aparece bem perto de Vênus no céu do leste. Em dezembro ainda tem a chuva de meteoros Geminídeas, na noite de 13 para 14, e a superlua de Natal no dia 23.",
+        "fonte": "GCMais",
+        "link": "https://gcmais.com.br/noticias/2026/12/04/dezembro-tera-chuva-de-meteoros-e-superlua-veja-o-que-observar-no-ceu-do-ceara"
       },
       {
-        "titulo": "Dezembro tem Geminídeas, solstício e superlua no céu",
-        "resumo": "A chuva de meteoros Geminídeas tem pico na noite de 13 para 14, melhor vista de madrugada e longe das luzes. O verão começa no dia 21, e no dia 23 tem superlua.",
-        "fonte": "Diário do Pará",
-        "link": "https://diariodopara.com.br/cotidiano/dezembro-tera-chuva-de-meteoros-e-superlua-veja-o-que-observar-no-ceu-do-brasil/"
-      },
-      {
-        "titulo": "Asteroide Bennu dá pistas sobre a origem da vida",
-        "resumo": "Cientistas acharam compostos de fósforo, essencial para o DNA, nas amostras do asteroide Bennu trazidas pela NASA. O estudo mostra que eles se formam sem seres vivos.",
+        "titulo": "James Webb vê objeto que pode ser buraco negro primitivo",
+        "resumo": "O telescópio encontrou um objeto vermelho e compacto de quando o universo tinha cerca de 450 milhões de anos. Ele pode guardar um dos primeiros buracos negros, mas isso ainda não está confirmado.",
         "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/02/ciencia-e-espaco/asteroide-bennu-ajuda-a-explicar-como-a-vida-pode-ter-surgido-na-terra"
+        "link": "https://olhardigital.com.br/2026/12/04/ciencia-e-espaco/objeto-misterioso-pode-abrigar-um-dos-primeiros-buracos-negros-do-universo/"
       },
       {
-        "titulo": "Rússia planeja voltar à Lua em 2028",
-        "resumo": "A agência espacial russa quer mandar a sonda Luna-26 para a órbita da Lua em 2028, para mapear os polos e procurar gelo. É a primeira tentativa desde a queda da Luna-25, em 2023.",
+        "titulo": "Amazon contrata 120 lançamentos de foguetes da Blue Origin",
+        "resumo": "O acordo vai colocar em órbita mais de 5 mil satélites de internet da Amazon a partir de 2029. O valor do contrato não foi divulgado.",
         "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/02/ciencia-e-espaco/russia-prepara-retorno-a-lua-em-2028-apos-fracasso-de-missao-anterior"
+        "link": "https://olhardigital.com.br/2026/12/03/ciencia-e-espaco/amazon-fecha-contrato-bilionario-para-colocar-milhares-de-satelites-no-espaco/"
+      },
+      {
+        "titulo": "Estrela gigante engole companheira na galáxia de Andrômeda",
+        "resumo": "Astrônomos acompanharam uma estrela gigante vermelha absorvendo a estrela menor que girava ao seu redor. O evento foi notado primeiro por um astrônomo amador japonês.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/03/ciencia-e-espaco/estrela-gigante-engole-sua-companheira-em-evento-observado-por-astronomos/"
+      },
+      {
+        "titulo": "Ex-prestador da NASA tentou vender roda de rover lunar",
+        "resumo": "Um homem confessou ter furtado uma roda do rover lunar VIPER e tentou vendê-la por 2 mil dólares no Facebook. Ele pode pegar até dez anos de prisão.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/04/ciencia-e-espaco/ex-prestador-da-nasa-tentou-vender-roda-de-rover-lunar-no-facebook/"
       }
     ],
     "filosofia": [
       {
-        "titulo": "Luciano Floridi diz que apocalipse da IA é exagero",
-        "resumo": "O filósofo italiano, de Yale, afirma que os sistemas atuais impressionam, mas não são inteligentes de verdade. Para ele, o discurso do fim do mundo desvia a atenção dos problemas reais.",
-        "fonte": "IHU Unisinos (via Combate Racismo Ambiental)",
-        "link": "https://racismoambiental.net.br/2026/12/03/a-teoria-do-apocalipse-da-ia-e-a-soma-de-desinformacao-propaganda-interesses-e-ganancia-entrevista-com-luciano-floridi/"
+        "titulo": "Deputadas querem Filosofia obrigatória em todo o ensino médio",
+        "resumo": "Um projeto aprovado na Comissão de Educação da Câmara torna Filosofia e Sociologia obrigatórias em todas as séries, com pelo menos duas aulas por semana. O texto agora vai para a CCJ.",
+        "fonte": "Brasil 247",
+        "link": "https://www.brasil247.com/brasil/deputadas-do-pt-articulam-retorno-obrigatorio-de-filosofia-e-sociologia-ao-ensino-medio"
       },
       {
-        "titulo": "Filósofos debatem se devem treinar IA para filosofar",
-        "resumo": "Um filósofo recebeu oferta para treinar IAs em raciocínio filosófico e perguntou aos colegas se a profissão deveria recusar. Uns temem pelo emprego dos jovens pesquisadores, outros acham a resistência inútil.",
-        "fonte": "Leiter Reports",
-        "link": "https://leiterreports.com/2026/12/02/should-philosophers-help-train-ai-to-do-philosophy/"
-      },
-      {
-        "titulo": "Ferramenta mostra os filósofos mais citados na Enciclopédia de Stanford",
-        "resumo": "Um estudante da Universidade de Illinois criou gráficos interativos com os filósofos e obras mais citados na Enciclopédia de Filosofia de Stanford.",
+        "titulo": "Prêmio de filosofia aceitará ensaios escritos com ajuda de IA",
+        "resumo": "A Fundação Marc Sanders criou para 2027 um prêmio de filosofia da mente em que o uso de inteligência artificial é permitido. Os prêmios passam a valer 20 mil dólares cada.",
         "fonte": "Daily Nous",
-        "link": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/"
+        "link": "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/"
       },
       {
-        "titulo": "Comissão aprova carga mínima de filosofia no ensino médio",
-        "resumo": "A Comissão de Educação da Câmara aprovou projeto que garante ao menos duas horas semanais de filosofia e sociologia no ensino médio. O texto ainda vai ao plenário.",
-        "fonte": "CNN Brasil",
-        "link": "https://www.cnnbrasil.com.br/politica/comissao-aprova-carga-minima-de-filosofia-e-sociologia-no-ensino-medio/"
+        "titulo": "Filósofos ganham verba para formar pesquisadores em ética da IA",
+        "resumo": "A Fundação Sloan deu 580 mil dólares para manter um curso de verão em Boston sobre ética e filosofia da inteligência artificial. O programa atende cerca de dez doutorandos por ano.",
+        "fonte": "Daily Nous",
+        "link": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/"
+      },
+      {
+        "titulo": "Departamento de Pittsburgh proíbe IA para escrever teses",
+        "resumo": "O departamento de história e filosofia da ciência da Universidade de Pittsburgh propôs regras que vetam usar IA para escrever ou revisar artigos e teses. A proposta gerou debate entre filósofos.",
+        "fonte": "Daily Nous",
+        "link": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/"
       }
     ],
     "livros": [
       {
-        "titulo": "Festa do Livro da USP termina com vendas em alta",
-        "resumo": "A feira recebeu cerca de 50 mil visitantes em cinco dias. Editoras como Edusp, Autêntica, Editora 34 e Ubu disseram ter vendido mais que no ano passado.",
+        "titulo": "Cortez lança selo jovem com romance sobre Gaza",
+        "resumo": "A editora estreia sua linha para jovens adultos com um livro de Marcia Camargos sobre uma menina em Gaza. O lançamento é neste sábado, em São Paulo.",
         "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/03/balanco-festa-do-livro-da-usp/"
+        "link": "https://www.publishnews.com.br/materias/2026/12/04/cortez-jovem-gaza/"
       },
       {
-        "titulo": "Audible muda pagamento a autores de audiolivros",
-        "resumo": "A Audible deu prazo até 31 de dezembro para autores e editoras, inclusive no Brasil, aceitarem um novo modelo de royalties. Quem não aceitar terá os títulos retirados em janeiro.",
+        "titulo": "Editoras levam descontos e novidades à CCXP",
+        "resumo": "Na feira de cultura pop em São Paulo, editoras montaram estandes temáticos e oferecem descontos. A HarperCollins vai anunciar um novo selo de mangás para 2027.",
         "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/03/audible-novo-modelo-royalties/"
+        "link": "https://www.publishnews.com.br/materias/2026/12/03/ccxp-desconto-imersao/"
       },
       {
-        "titulo": "Maior distribuidora de livros dos EUA pode ser vendida",
-        "resumo": "A família Ingram confirmou que estuda vender a Ingram Content Group. O negócio só deve ser fechado no segundo semestre de 2027.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/03/ingram-content-group-a-venda/"
-      },
-      {
-        "titulo": "Troféu HQMIX anuncia vencedores dos quadrinhos de 2026",
-        "resumo": "O principal prêmio de quadrinhos do país divulgou os vencedores da 38ª edição, com a Pipoca & Nanquim como editora do ano. A cerimônia será em 9 de dezembro, em São Paulo.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/02/vencedores-trofeu-hqmix/"
-      },
-      {
-        "titulo": "New York Times escolhe os dez melhores livros do ano",
-        "resumo": "A lista do jornal americano traz nomes como Colson Whitehead, Marlon James e Tayari Jones. Nenhum dos livros tem edição brasileira por enquanto.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/02/melhores-livros-2026-new-york-times/"
+        "titulo": "Leitores do Goodreads escolhem os melhores livros de 2026",
+        "resumo": "O prêmio votado pelos leitores teve o romance Yesteryear, de Caro Claire Burke, como vencedor em ficção. Outras categorias premiaram Kathryn Stockett, Sally Hepworth e Abby Jimenez.",
+        "fonte": "Thunderwave",
+        "link": "https://thunderwave.com.br/2026/12/03/melhores-livros-2026-goodreads"
       }
     ]
   }
