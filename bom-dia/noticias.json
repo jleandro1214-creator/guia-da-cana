@@ -1,205 +1,47 @@
-{
-  "gerado": "2026-12-04T22:51:28-03:00",
-  "assuntos": {
-    "cana": [
-      {
-        "titulo": "Órgão marítimo da ONU reconhece etanol de cana como combustível limpo",
-        "resumo": "A Organização Marítima Internacional aprovou um fator de emissão para o etanol de cana cerca de 80% menor que o do combustível fóssil de navios. Segundo a Copersucar, navios já abastecem com etanol de cana no Porto de Santos.",
-        "fonte": "novaCana (Copersucar)",
-        "link": "https://www.novacana.com/noticias/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana"
-      },
-      {
-        "titulo": "Brasil recebe primeira carga de etanol importado dos EUA",
-        "resumo": "Um navio com cerca de 22 milhões de litros de etanol anidro chegou a Suape, em Pernambuco, para reforçar os estoques baixos. A consultoria Argus prevê mais cargas até março de 2027.",
-        "fonte": "Investing.com (Reuters)",
-        "link": "https://br.investing.com/news/commodities-news/brasil-recebe-a-primeira-de-varias-cargas-de-etanol-importado-para-lidar-com-estoques-baixos-diz-argus-2145849"
-      },
-      {
-        "titulo": "Exportação de açúcar programada sobe 7% na semana",
-        "resumo": "Os portos brasileiros têm 2,63 milhões de toneladas de açúcar programadas para embarque, e Santos concentra três quartos desse volume. A moagem no Centro-Sul segue firme no início de novembro.",
-        "fonte": "Portal do Agronegócio",
-        "link": "https://portaldoagronegocio.com.br/agroindustria/setor-sucroalcooleiro/noticias/exportacao-de-acucar-tem-2-63-milhoes-de-toneladas-programadas-e-santos-concentra-75-do-volume"
-      },
-      {
-        "titulo": "El Niño pode derrubar safra de cana em Pernambuco",
-        "resumo": "A associação dos fornecedores de cana de Pernambuco projeta uma quebra de 17,5% na safra por causa do tempo seco e quente. A Mata Norte deve sofrer mais que a Mata Sul.",
-        "fonte": "novaCana (AFCP)",
-        "link": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp"
-      },
-      {
-        "titulo": "Açúcar bruto para de cair na bolsa de Nova York",
-        "resumo": "Depois de três quedas seguidas, o contrato de março do açúcar bruto subiu levemente e fechou em 18,15 centavos de dólar por libra-peso. O mercado espera produção menor no Centro-Sul nesta safra.",
-        "fonte": "novaCana (Reuters)",
-        "link": "https://www.novacana.com/noticias/preco-do-acucar-bruto-se-estabiliza-na-ice-apos-tres-sessoes-de-retracao"
-      }
-    ],
-    "politica": [
-      {
-        "titulo": "STF começa a julgar a Lei da Dosimetria",
-        "resumo": "O Supremo iniciou no plenário virtual o julgamento da lei que muda o cálculo de penas dos condenados pelo 8 de janeiro e pela trama golpista. A decisão pode afetar a pena de Jair Bolsonaro.",
-        "fonte": "TV Brasil",
-        "link": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/reporter-brasil-tarde-de-4-de-dezembro-de-2026-assista-na-integra"
-      },
-      {
-        "titulo": "STF analisa pedido de segundo turno no Rio de Janeiro",
-        "resumo": "O PSD pede que o Supremo suspenda a decisão do TSE que anulou os votos de Anthony Garotinho e deu a vitória a Douglas Ruas no primeiro turno. O relator, Cristiano Zanin, negou o pedido, e o plenário virtual decide até o dia 15.",
-        "fonte": "Metrópoles",
-        "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-comeca-a-julgar-acao-do-psd-que-pede-2o-turno-para-governador-do-rj"
-      },
-      {
-        "titulo": "Lula escolhe Rui Costa para o Ministério de Minas e Energia",
-        "resumo": "O senador eleito Rui Costa, ex-chefe da Casa Civil, foi escolhido para comandar Minas e Energia. O atual ministro, Alexandre Silveira, ainda não tem destino definido.",
-        "fonte": "novaCana (Estadão)",
-        "link": "https://www.novacana.com/noticias/lula-escolhe-rui-costa-para-comandar-ministerio-de-minas-e-energia"
-      },
-      {
-        "titulo": "Lula alerta para divisão de interesses no Mercosul",
-        "resumo": "Na cúpula do Mercosul em Montevidéu, no Uruguai, Lula falou sobre o risco de os países do bloco seguirem caminhos separados.",
-        "fonte": "Planalto (gov.br)",
-        "link": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/em-montevideu-lula-alerta-para-riscos-de-fragmentacao-de-interesses-do-mercosul"
-      }
-    ],
-    "tecnologia": [
-      {
-        "titulo": "Meta lança no Brasil o Muse, seu agente pessoal de IA",
-        "resumo": "O assistente funciona em português no WhatsApp, em aplicativos e na web, e pede autorização antes de ações sensíveis, como compras. Ele é gratuito para usos do dia a dia e tem planos pagos.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/03/inteligencia-artificial/meta-lanca-no-brasil-o-muse-seu-novo-agente-pessoal-de-ia/"
-      },
-      {
-        "titulo": "Justiça libera transmissões ao vivo do Discord no Brasil",
-        "resumo": "Depois de quatro meses de suspensão, as lives do Discord voltam, mas só para adultos com idade verificada. A empresa pode pagar multas altas se houver crimes contra crianças nas transmissões.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/03/internet-e-redes-sociais/justica-libera-lives-do-discord-para-adultos-no-brasil-apos-quatro-meses-de-suspensao/"
-      },
-      {
-        "titulo": "Tesla e SpaceX avançam em conversa sobre fusão",
-        "resumo": "A presidente do conselho da Tesla disse que as negociações com a SpaceX progridem, mas ainda não há acordo. A empresa unida poderia valer cerca de 3,5 trilhões de dólares.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/03/pro/tesla-e-spacex-avancam-em-negociacoes-de-fusao-mas-ainda-nao-tem-acordo/"
-      },
-      {
-        "titulo": "IA da Amazon passa a comprar em outras lojas nos EUA",
-        "resumo": "O programa da Amazon mostra produtos de outros sites na busca e, em alguns casos, um agente de IA faz a compra pelo cliente. Alguns lojistas reclamaram de terem sido incluídos sem aviso.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/04/com-ia-amazon-passa-a-mostrar-e-a-comprar-produtos-de-outras-lojas-nos-eua/"
-      },
-      {
-        "titulo": "Taiwan vota pela volta da energia nuclear",
-        "resumo": "Em referendo, cerca de 62% dos eleitores apoiaram rever a política sem usinas nucleares. O debate cresce porque as fábricas de chips para IA consomem cada vez mais energia.",
-        "fonte": "Xataka Brasil",
-        "link": "https://www.xataka.com.br/diversos/taiwan-vota-pelo-retorno-da-energia-nuclear-no-momento-em-que-a-ia-dispara-consumo-eletrico-suas-fabricas-chips"
-      }
-    ],
-    "ciencia": [
-      {
-        "titulo": "Unesp cria liga metálica mais barata para implantes",
-        "resumo": "Pesquisadores desenvolveram uma liga de titânio e outros metais para implantes dentários e ortopédicos, com boa resistência e sem toxicidade em testes com células. Ainda faltam testes em animais e em pessoas.",
-        "fonte": "Estado de Minas (Agência FAPESP)",
-        "link": "https://www.em.com.br/bem-viver/2026/12/7549021-pesquisadores-criam-liga-metalica-mais-barata-para-implantes-dentarios.html"
-      },
-      {
-        "titulo": "Inseto novo do Cerrado ganha nome de músico do Kiss",
-        "resumo": "Cientistas da UFSCar e do Inpa descreveram uma nova espécie de inseto encontrada num córrego do campus em São Carlos. O nome homenageia Gene Simmons por causa das manchas escuras em volta dos olhos.",
-        "fonte": "Revista Planeta",
-        "link": "https://revistaplaneta.com.br/novo-inseto-cerrado-gene-simmons-kiss-ufscar"
-      },
-      {
-        "titulo": "Morcego da Mata Atlântica é reconhecido como espécie própria",
-        "resumo": "Um estudo liderado pela Universidade Federal de Lavras analisou 54 exemplares e confirmou que o Molossops olrogi é uma espécie independente. Com isso, o grupo passa a ter quatro espécies.",
-        "fonte": "SpaceMoney",
-        "link": "https://www.spacemoney.com.br/curiosidades/molossops-olrogi-especie-morcego"
-      },
-      {
-        "titulo": "Pesquisa da UEPG encontra sinal antes de crises de epilepsia",
-        "resumo": "Os pesquisadores observaram um breve período de silêncio nos neurônios pouco antes de uma crise. Esse sinal pode ajudar a criar terapias para prever e reduzir as crises no futuro.",
-        "fonte": "Em PG é Assim",
-        "link": "https://empgeassim.com.br/descoberta-pesquisadores-uepg-prever-reduzir-crises-epilepsia/"
-      },
-      {
-        "titulo": "Sapo de 13 milímetros já nasce para a ciência ameaçado",
-        "resumo": "Pesquisadores da USP descreveram uma nova espécie de sapo que vive num único fragmento de mata no Espírito Santo. Os autores recomendam classificá-lo como criticamente ameaçado.",
-        "fonte": "O Antagonista",
-        "link": "https://oantagonista.com.br/ladooa/entretenimento/sapo-de-13-milimetros-que-vive-num-unico-fragmento-de-mata-no-litoral-capixaba-e-descrito-pela-ciencia-ja-como-criticamente-ameacado/"
-      }
-    ],
-    "astronomia": [
-      {
-        "titulo": "Lua e Vênus juntas na madrugada deste sábado",
-        "resumo": "Antes do amanhecer de sábado, a Lua minguante aparece bem perto de Vênus no céu do leste. Em dezembro ainda tem a chuva de meteoros Geminídeas, na noite de 13 para 14, e a superlua de Natal no dia 23.",
-        "fonte": "GCMais",
-        "link": "https://gcmais.com.br/noticias/2026/12/04/dezembro-tera-chuva-de-meteoros-e-superlua-veja-o-que-observar-no-ceu-do-ceara"
-      },
-      {
-        "titulo": "James Webb vê objeto que pode ser buraco negro primitivo",
-        "resumo": "O telescópio encontrou um objeto vermelho e compacto de quando o universo tinha cerca de 450 milhões de anos. Ele pode guardar um dos primeiros buracos negros, mas isso ainda não está confirmado.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/04/ciencia-e-espaco/objeto-misterioso-pode-abrigar-um-dos-primeiros-buracos-negros-do-universo/"
-      },
-      {
-        "titulo": "Amazon contrata 120 lançamentos de foguetes da Blue Origin",
-        "resumo": "O acordo vai colocar em órbita mais de 5 mil satélites de internet da Amazon a partir de 2029. O valor do contrato não foi divulgado.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/03/ciencia-e-espaco/amazon-fecha-contrato-bilionario-para-colocar-milhares-de-satelites-no-espaco/"
-      },
-      {
-        "titulo": "Estrela gigante engole companheira na galáxia de Andrômeda",
-        "resumo": "Astrônomos acompanharam uma estrela gigante vermelha absorvendo a estrela menor que girava ao seu redor. O evento foi notado primeiro por um astrônomo amador japonês.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/03/ciencia-e-espaco/estrela-gigante-engole-sua-companheira-em-evento-observado-por-astronomos/"
-      },
-      {
-        "titulo": "Ex-prestador da NASA tentou vender roda de rover lunar",
-        "resumo": "Um homem confessou ter furtado uma roda do rover lunar VIPER e tentou vendê-la por 2 mil dólares no Facebook. Ele pode pegar até dez anos de prisão.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/04/ciencia-e-espaco/ex-prestador-da-nasa-tentou-vender-roda-de-rover-lunar-no-facebook/"
-      }
-    ],
-    "filosofia": [
-      {
-        "titulo": "Deputadas querem Filosofia obrigatória em todo o ensino médio",
-        "resumo": "Um projeto aprovado na Comissão de Educação da Câmara torna Filosofia e Sociologia obrigatórias em todas as séries, com pelo menos duas aulas por semana. O texto agora vai para a CCJ.",
-        "fonte": "Brasil 247",
-        "link": "https://www.brasil247.com/brasil/deputadas-do-pt-articulam-retorno-obrigatorio-de-filosofia-e-sociologia-ao-ensino-medio"
-      },
-      {
-        "titulo": "Prêmio de filosofia aceitará ensaios escritos com ajuda de IA",
-        "resumo": "A Fundação Marc Sanders criou para 2027 um prêmio de filosofia da mente em que o uso de inteligência artificial é permitido. Os prêmios passam a valer 20 mil dólares cada.",
-        "fonte": "Daily Nous",
-        "link": "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/"
-      },
-      {
-        "titulo": "Filósofos ganham verba para formar pesquisadores em ética da IA",
-        "resumo": "A Fundação Sloan deu 580 mil dólares para manter um curso de verão em Boston sobre ética e filosofia da inteligência artificial. O programa atende cerca de dez doutorandos por ano.",
-        "fonte": "Daily Nous",
-        "link": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/"
-      },
-      {
-        "titulo": "Departamento de Pittsburgh proíbe IA para escrever teses",
-        "resumo": "O departamento de história e filosofia da ciência da Universidade de Pittsburgh propôs regras que vetam usar IA para escrever ou revisar artigos e teses. A proposta gerou debate entre filósofos.",
-        "fonte": "Daily Nous",
-        "link": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/"
-      }
-    ],
-    "livros": [
-      {
-        "titulo": "Cortez lança selo jovem com romance sobre Gaza",
-        "resumo": "A editora estreia sua linha para jovens adultos com um livro de Marcia Camargos sobre uma menina em Gaza. O lançamento é neste sábado, em São Paulo.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/04/cortez-jovem-gaza/"
-      },
-      {
-        "titulo": "Editoras levam descontos e novidades à CCXP",
-        "resumo": "Na feira de cultura pop em São Paulo, editoras montaram estandes temáticos e oferecem descontos. A HarperCollins vai anunciar um novo selo de mangás para 2027.",
-        "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/03/ccxp-desconto-imersao/"
-      },
-      {
-        "titulo": "Leitores do Goodreads escolhem os melhores livros de 2026",
-        "resumo": "O prêmio votado pelos leitores teve o romance Yesteryear, de Caro Claire Burke, como vencedor em ficção. Outras categorias premiaram Kathryn Stockett, Sally Hepworth e Abby Jimenez.",
-        "fonte": "Thunderwave",
-        "link": "https://thunderwave.com.br/2026/12/03/melhores-livros-2026-goodreads"
-      }
-    ]
-  }
-}
+{"gerado": "2026-12-05T22:55:00-03:00", "assuntos": {
+"cana": [
+{"titulo": "Etanol de cana ganha aval da IMO para abastecer navios", "resumo": "A Organização Marítima Internacional aprovou um fator de emissão para o etanol de cana, abrindo caminho para seu uso como combustível de navios. A Unica comemorou, e as regras devem valer de forma obrigatória a partir de 2030.", "fonte": "Canal Rural", "link": "https://www.canalrural.com.br/agricultura/etanol-brasileiro-obtem-reconhecimento-internacional-para-abastecer-navios/"},
+{"titulo": "Chuva atrasa colheita e eleva preços de etanol e açúcar em SP", "resumo": "O excesso de chuvas atrasou a colheita de cana e reduziu a oferta, fazendo subir os preços do etanol e do açúcar em São Paulo. Segundo o Cepea, os compradores resistem aos valores pedidos pelas usinas.", "fonte": "Expressão Rondônia (com g1 e Cepea)", "link": "https://expressaorondonia.com.br/precos-do-etanol-e-acucar-sobem-em-sp-com-atraso-na-colheita-de-cana/"},
+{"titulo": "ANP quer regras para etanol em navios até março de 2027", "resumo": "A ANP pretende publicar até março de 2027 uma resolução sobre o uso de etanol no transporte marítimo e fluvial. Uma consulta pública sobre o tema deve começar ainda em dezembro.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/anp-pretende-regulamentar-uso-maritimo-do-etanol-ate-marco-de-2027"},
+{"titulo": "Hedgepoint prevê moagem de 660 milhões de toneladas em 2027/28", "resumo": "A consultoria Hedgepoint projeta alta de 5,5% na moagem de cana do Centro-Sul na safra 2027/28. A produção de etanol deve chegar a cerca de 40,8 bilhões de litros, puxada pelo etanol de milho.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/hedgepoint-projeta-moagem-de-660-mi-t-de-cana-de-acucar-no-centro-sul-em-2027-28"},
+{"titulo": "Raízen encerra escolha de opções de pagamento a credores", "resumo": "A Raízen informou que terminou o prazo para credores escolherem as formas de pagamento do seu plano de recuperação extrajudicial. O plano havia sido homologado pela Justiça em julho.", "fonte": "NovaCana (Agência Estado)", "link": "https://www.novacana.com/noticias/raizen-encerra-periodo-de-eleicao-de-opcoes-de-pagamento-do-plano-de-recuperacao"}
+],
+"politica": [
+{"titulo": "Lula autoriza PEC da segunda etapa do ajuste fiscal", "resumo": "O presidente aprovou uma proposta de emenda à Constituição para conter gastos, que deve chegar ao Senado na segunda-feira. O texto prevê, entre outros pontos, redução de emendas parlamentares e controle de despesas obrigatórias.", "fonte": "O Liberal", "link": "https://www.oliberal.com/brasil/lula-aprova-pec-de-ajuste-fiscal-que-sera-apresentada-na-segunda-feira-7-1.1201718"},
+{"titulo": "STF tem cinco votos para validar a Lei da Dosimetria", "resumo": "No plenário virtual, cinco ministros votaram para manter a lei que muda o cálculo de penas, incluindo casos do 8 de Janeiro. O julgamento vai até 15 de dezembro, e a validação não reduz penas de forma automática.", "fonte": "O Povo (Agência Estado)", "link": "https://opovo.com.br/noticias/politica/2026/12/05/stf-tem-cinco-votos-para-validar-lei-da-dosimetria-que-beneficia-jair-bolsonaro.html"},
+{"titulo": "Lula passa por dois procedimentos médicos em São Paulo", "resumo": "O presidente retirou uma lesão de pele no braço e fez uma cirurgia nas pálpebras no Hospital Sírio-Libanês. Segundo o boletim, tudo correu bem e ele deve retomar a agenda na segunda-feira.", "fonte": "Agência Brasil", "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp"},
+{"titulo": "Congresso tem 17 propostas pendentes antes do recesso", "resumo": "Antes da pausa que começa em 22 de dezembro, deputados e senadores ainda precisam votar o Orçamento de 2027 e outras pautas. Seis medidas provisórias perdem a validade neste mês.", "fonte": "TV Sim Brasil", "link": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/05/congresso-tem-17-pendencias-antes-recesso-dezembro"},
+{"titulo": "Delegados pedem autonomia de investigação em sessão no Senado", "resumo": "Em sessão especial pelo Dia do Delegado, representantes da categoria defenderam mais autonomia para conduzir investigações. A sessão lembrou a aprovação no Senado de uma PEC sobre o tema, que agora segue para a Câmara.", "fonte": "Agência Senado", "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar"}
+],
+"tecnologia": [
+{"titulo": "TSMC anuncia mais 100 bilhões de dólares em fábricas nos EUA", "resumo": "A maior fabricante de chips do mundo ampliou seus investimentos no Arizona ao iniciar as obras de sua quinta fábrica no estado. O total previsto no país chega a 365 bilhões de dólares.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/04/pro/tsmc-anuncia-mais-r-569-bilhoes-para-fabricar-chips-nos-eua/"},
+{"titulo": "Nvidia reconhece falhas de gestão em canal de denúncias", "resumo": "Em documento a investidores, a Nvidia admitiu problemas de supervisão interna, incluindo denúncias que não foram encaminhadas. O caso atrasou a entrega de um relatório financeiro obrigatório.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/04/pro/nvidia-admite-falhas-de-gestao-e-revela-problemas-em-canal-interno-de-denuncias/"},
+{"titulo": "IA pode ter ajudado em invasões a sistemas da CIA e do FBI", "resumo": "Segundo o New York Times, grupos ligados à China teriam usado uma ferramenta de inteligência artificial para invadir sistemas do governo americano. A China nega as acusações.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/04/inteligencia-artificial/ia-teria-ajudado-hackers-chineses-a-invadir-sistemas-da-cia-e-do-fbi/"},
+{"titulo": "Alertas de falhas de segurança disparam com uso de IA", "resumo": "Um levantamento da BugHunt mostra que os alertas de vulnerabilidade cresceram mais de quatro vezes, em parte por relatórios gerados com IA. Mas as falhas realmente confirmadas subiram só cerca de 5%.", "fonte": "SpaceMoney", "link": "https://www.spacemoney.com.br/tecnologia/alertas-vulnerabilidade-ia-2026/"},
+{"titulo": "GTA VI lidera indicações do The Game Awards", "resumo": "O jogo recebeu oito indicações, incluindo jogo do ano, apenas três semanas após o lançamento. A cerimônia será em 10 de dezembro, e o brasileiro Cellbit também concorre como criador de conteúdo.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/curiosidades/2026/12/05/gta-vi-chega-ao-the-game-awards-como-o-jogo-mais-indicado-da-edicao-com-8-categorias-tres-semanas-depois-de-chegar-as-lojas/"}
+],
+"ciencia": [
+{"titulo": "Proteína de iguana freia o vírus da dengue em laboratório", "resumo": "Cientistas da Universidade de Utah acharam no DNA da iguana-verde uma proteína que reduziu muito a multiplicação do vírus da dengue em células humanas. É pesquisa inicial, ainda sem tratamento disponível.", "fonte": "TV Sim Brasil", "link": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/05/proteina-iguana-reduz-replicacao-dengue-10-mil-vezes"},
+{"titulo": "Nova fruta do Cerrado já nasce ameaçada de extinção", "resumo": "Pesquisadores mineiros descreveram a Eugenia bonita, parente da cagaita, encontrada só na região do Rio Pandeiros. Por isso, ela já foi classificada como espécie em perigo.", "fonte": "Floresta Notícias (Canal Rural)", "link": "https://www.florestanoticias.com/2026/12/05/cientistas-descobrem-nova-especie-de-fruta-do-cerrado-que-ja-esta-ameacada-de-extincao/"},
+{"titulo": "Implante cerebral traz resposta positiva contra depressão grave", "resumo": "Na China, seis pacientes com depressão que não respondia a remédios melhoraram com um implante no cérebro, e cinco entraram em remissão. O grupo é pequeno e novos estudos são necessários.", "fonte": "Exame", "link": "https://exame.com/ciencia/implante-no-cerebro-para-depressao-severa-tem-resposta-positiva-em-pacientes-na-china/"},
+{"titulo": "IA ajuda a achar novos coronavírus em morcegos de museu", "resumo": "Cientistas usaram inteligência artificial para escolher amostras de morcegos guardadas num museu de Chicago e acharam material genético de vírus novos. Não havia vírus vivos, e não se sabe se eles infectam pessoas.", "fonte": "Exame", "link": "https://exame.com/ciencia/modelos-de-ia-descobrem-novos-coronavirus-em-amostras-de-morcegos/"},
+{"titulo": "Olho da África é 30 milhões de anos mais velho", "resumo": "Um estudo australiano estima que a famosa formação no deserto da Mauritânia tem cerca de 131 milhões de anos. A idade coincide com o início da abertura do Oceano Atlântico Sul.", "fonte": "Metrópoles", "link": "https://www.metropoles.com/ciencia/olho-da-africa-se-formou-mais-de-30-milhoes-de-anos-antes-do-que-se-achava"}
+],
+"astronomia": [
+{"titulo": "Sondas da BepiColombo se separam em Mercúrio dia 9", "resumo": "A Agência Espacial Europeia confirmou que os dois orbitadores da missão, um europeu e um japonês, vão se separar entre 9 e 10 de dezembro. Depois disso, cada um seguirá estudando Mercúrio de sua própria órbita.", "fonte": "Behind The Black (com ESA)", "link": "https://behindtheblack.com/behind-the-black/points-of-information/esa-confirms-bepicolombos-two-orbiters-will-separate-on-december-9th-as-scheduled/"},
+{"titulo": "Chuva de meteoros Geminídeas tem pico em 13 e 14 de dezembro", "resumo": "A chuva de meteoros mais intensa do ano poderá ser vista do Brasil na madrugada de 13 para 14. A Lua estará quase nova, o que ajuda a observação a olho nu.", "fonte": "GC Mais", "link": "https://gcmais.com.br/noticias/2026/12/04/dezembro-tera-chuva-de-meteoros-e-superlua-veja-o-que-observar-no-ceu-do-ceara"},
+{"titulo": "Lua nova chega em 8 de dezembro; superlua no Natal", "resumo": "Neste sábado a Lua está minguante, com pouca parte iluminada. A Lua nova será em 8 de dezembro à noite, e a Lua cheia, uma superlua, em 23 de dezembro.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/05/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-sabado-5-12-2026"},
+{"titulo": "Cargueiro Cygnus chega à Estação Espacial com suprimentos", "resumo": "O braço robótico da estação capturou a nave Cygnus, que levou cerca de cinco toneladas de carga e novos experimentos. A semana teve ainda testes da base da Starship na Flórida.", "fonte": "Starlust", "link": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"}
+],
+"filosofia": [
+{"titulo": "Thomas Nagel vence o Prêmio Berggruen de Filosofia", "resumo": "O filósofo americano de 89 anos, conhecido por estudar a consciência e a justiça, recebeu o prêmio de um milhão de dólares.", "fonte": "Brasil em Folhas", "link": "https://brasilemfolhas.com.br/2026/12/filosofo-thomas-nagel-vence-premio-berggruen/"},
+{"titulo": "Roger-Pol Droit defende o valor do tédio", "resumo": "O filósofo francês diz que a filosofia não precisa ser difícil e que o tédio pode ser a hora em que nascem ideias novas. Inspirado em Epicteto, lembra que controlamos nossas reações, não tudo o que acontece.", "fonte": "Correio do Estado", "link": "https://correiodoestado.com.br/extra/2026/12/05/roger-pol-droit-o-tedio-pode-ser-bom-pois-e-nesse-momento-que-surgem-novas-ideias.html"},
+{"titulo": "A criança que se afoga: o dilema de Peter Singer", "resumo": "Reportagem da BBC explica o famoso experimento mental criado por Peter Singer em 1971 sobre o dever de ajudar quem precisa. A ideia inspirou o movimento do altruísmo eficaz.", "fonte": "A Gazeta (BBC News Brasil)", "link": "https://www.agazeta.com.br/mundo/o-que-e-a-crianca-que-se-afoga-um-dos-experimentos-mentais-mais-influentes-da-filosofia-contemporanea-1226"}
+],
+"livros": [
+{"titulo": "Cortez lança selo jovem com romance sobre Gaza", "resumo": "A Cortez Editora estreia seu selo para jovens adultos com um livro de Marcia Camargos inspirado na história real de uma menina em Gaza. O lançamento foi em São Paulo neste sábado.", "fonte": "PublishNews", "link": "https://www.publishnews.com.br/materias/2026/12/04/cortez-jovem-gaza/"},
+{"titulo": "Maior distribuidora de livros dos EUA está à venda", "resumo": "A Ingram confirmou que estuda vender sua divisão de distribuição de livros, a maior dos Estados Unidos. O processo deve terminar no segundo semestre de 2027.", "fonte": "PublishNews", "link": "https://www.publishnews.com.br/materias/2026/12/03/ingram-content-group-a-venda/"},
+{"titulo": "Festa do Livro da USP cresce em público e vendas", "resumo": "A feira recebeu cerca de 50 mil visitantes em cinco dias, com 245 expositores. A editora da USP vendeu cerca de 11% mais livros que no ano passado.", "fonte": "PublishNews", "link": "https://www.publishnews.com.br/materias/2026/12/03/balanco-festa-do-livro-da-usp/"},
+{"titulo": "Academia Mineira de Letras faz lançamento coletivo de livros", "resumo": "Escritores de Juiz de Fora participam neste fim de semana do lançamento coletivo da Academia Mineira de Letras, em Belo Horizonte. Na cidade, também sai uma antologia com 41 poetas.", "fonte": "Tribuna de Minas", "link": "https://tribunademinas.com.br/colunas/cesar-romero/04-12-2026/coluna-cesar-romero-4-e-5-de-dezembro-de-2026.html"}
+]
+}}
