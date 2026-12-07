@@ -1,47 +1,205 @@
-{"gerado": "2026-12-05T22:55:00-03:00", "assuntos": {
-"cana": [
-{"titulo": "Etanol de cana ganha aval da IMO para abastecer navios", "resumo": "A Organização Marítima Internacional aprovou um fator de emissão para o etanol de cana, abrindo caminho para seu uso como combustível de navios. A Unica comemorou, e as regras devem valer de forma obrigatória a partir de 2030.", "fonte": "Canal Rural", "link": "https://www.canalrural.com.br/agricultura/etanol-brasileiro-obtem-reconhecimento-internacional-para-abastecer-navios/"},
-{"titulo": "Chuva atrasa colheita e eleva preços de etanol e açúcar em SP", "resumo": "O excesso de chuvas atrasou a colheita de cana e reduziu a oferta, fazendo subir os preços do etanol e do açúcar em São Paulo. Segundo o Cepea, os compradores resistem aos valores pedidos pelas usinas.", "fonte": "Expressão Rondônia (com g1 e Cepea)", "link": "https://expressaorondonia.com.br/precos-do-etanol-e-acucar-sobem-em-sp-com-atraso-na-colheita-de-cana/"},
-{"titulo": "ANP quer regras para etanol em navios até março de 2027", "resumo": "A ANP pretende publicar até março de 2027 uma resolução sobre o uso de etanol no transporte marítimo e fluvial. Uma consulta pública sobre o tema deve começar ainda em dezembro.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/anp-pretende-regulamentar-uso-maritimo-do-etanol-ate-marco-de-2027"},
-{"titulo": "Hedgepoint prevê moagem de 660 milhões de toneladas em 2027/28", "resumo": "A consultoria Hedgepoint projeta alta de 5,5% na moagem de cana do Centro-Sul na safra 2027/28. A produção de etanol deve chegar a cerca de 40,8 bilhões de litros, puxada pelo etanol de milho.", "fonte": "NovaCana", "link": "https://www.novacana.com/noticias/hedgepoint-projeta-moagem-de-660-mi-t-de-cana-de-acucar-no-centro-sul-em-2027-28"},
-{"titulo": "Raízen encerra escolha de opções de pagamento a credores", "resumo": "A Raízen informou que terminou o prazo para credores escolherem as formas de pagamento do seu plano de recuperação extrajudicial. O plano havia sido homologado pela Justiça em julho.", "fonte": "NovaCana (Agência Estado)", "link": "https://www.novacana.com/noticias/raizen-encerra-periodo-de-eleicao-de-opcoes-de-pagamento-do-plano-de-recuperacao"}
-],
-"politica": [
-{"titulo": "Lula autoriza PEC da segunda etapa do ajuste fiscal", "resumo": "O presidente aprovou uma proposta de emenda à Constituição para conter gastos, que deve chegar ao Senado na segunda-feira. O texto prevê, entre outros pontos, redução de emendas parlamentares e controle de despesas obrigatórias.", "fonte": "O Liberal", "link": "https://www.oliberal.com/brasil/lula-aprova-pec-de-ajuste-fiscal-que-sera-apresentada-na-segunda-feira-7-1.1201718"},
-{"titulo": "STF tem cinco votos para validar a Lei da Dosimetria", "resumo": "No plenário virtual, cinco ministros votaram para manter a lei que muda o cálculo de penas, incluindo casos do 8 de Janeiro. O julgamento vai até 15 de dezembro, e a validação não reduz penas de forma automática.", "fonte": "O Povo (Agência Estado)", "link": "https://opovo.com.br/noticias/politica/2026/12/05/stf-tem-cinco-votos-para-validar-lei-da-dosimetria-que-beneficia-jair-bolsonaro.html"},
-{"titulo": "Lula passa por dois procedimentos médicos em São Paulo", "resumo": "O presidente retirou uma lesão de pele no braço e fez uma cirurgia nas pálpebras no Hospital Sírio-Libanês. Segundo o boletim, tudo correu bem e ele deve retomar a agenda na segunda-feira.", "fonte": "Agência Brasil", "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp"},
-{"titulo": "Congresso tem 17 propostas pendentes antes do recesso", "resumo": "Antes da pausa que começa em 22 de dezembro, deputados e senadores ainda precisam votar o Orçamento de 2027 e outras pautas. Seis medidas provisórias perdem a validade neste mês.", "fonte": "TV Sim Brasil", "link": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/05/congresso-tem-17-pendencias-antes-recesso-dezembro"},
-{"titulo": "Delegados pedem autonomia de investigação em sessão no Senado", "resumo": "Em sessão especial pelo Dia do Delegado, representantes da categoria defenderam mais autonomia para conduzir investigações. A sessão lembrou a aprovação no Senado de uma PEC sobre o tema, que agora segue para a Câmara.", "fonte": "Agência Senado", "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar"}
-],
-"tecnologia": [
-{"titulo": "TSMC anuncia mais 100 bilhões de dólares em fábricas nos EUA", "resumo": "A maior fabricante de chips do mundo ampliou seus investimentos no Arizona ao iniciar as obras de sua quinta fábrica no estado. O total previsto no país chega a 365 bilhões de dólares.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/04/pro/tsmc-anuncia-mais-r-569-bilhoes-para-fabricar-chips-nos-eua/"},
-{"titulo": "Nvidia reconhece falhas de gestão em canal de denúncias", "resumo": "Em documento a investidores, a Nvidia admitiu problemas de supervisão interna, incluindo denúncias que não foram encaminhadas. O caso atrasou a entrega de um relatório financeiro obrigatório.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/04/pro/nvidia-admite-falhas-de-gestao-e-revela-problemas-em-canal-interno-de-denuncias/"},
-{"titulo": "IA pode ter ajudado em invasões a sistemas da CIA e do FBI", "resumo": "Segundo o New York Times, grupos ligados à China teriam usado uma ferramenta de inteligência artificial para invadir sistemas do governo americano. A China nega as acusações.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/04/inteligencia-artificial/ia-teria-ajudado-hackers-chineses-a-invadir-sistemas-da-cia-e-do-fbi/"},
-{"titulo": "Alertas de falhas de segurança disparam com uso de IA", "resumo": "Um levantamento da BugHunt mostra que os alertas de vulnerabilidade cresceram mais de quatro vezes, em parte por relatórios gerados com IA. Mas as falhas realmente confirmadas subiram só cerca de 5%.", "fonte": "SpaceMoney", "link": "https://www.spacemoney.com.br/tecnologia/alertas-vulnerabilidade-ia-2026/"},
-{"titulo": "GTA VI lidera indicações do The Game Awards", "resumo": "O jogo recebeu oito indicações, incluindo jogo do ano, apenas três semanas após o lançamento. A cerimônia será em 10 de dezembro, e o brasileiro Cellbit também concorre como criador de conteúdo.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/curiosidades/2026/12/05/gta-vi-chega-ao-the-game-awards-como-o-jogo-mais-indicado-da-edicao-com-8-categorias-tres-semanas-depois-de-chegar-as-lojas/"}
-],
-"ciencia": [
-{"titulo": "Proteína de iguana freia o vírus da dengue em laboratório", "resumo": "Cientistas da Universidade de Utah acharam no DNA da iguana-verde uma proteína que reduziu muito a multiplicação do vírus da dengue em células humanas. É pesquisa inicial, ainda sem tratamento disponível.", "fonte": "TV Sim Brasil", "link": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/05/proteina-iguana-reduz-replicacao-dengue-10-mil-vezes"},
-{"titulo": "Nova fruta do Cerrado já nasce ameaçada de extinção", "resumo": "Pesquisadores mineiros descreveram a Eugenia bonita, parente da cagaita, encontrada só na região do Rio Pandeiros. Por isso, ela já foi classificada como espécie em perigo.", "fonte": "Floresta Notícias (Canal Rural)", "link": "https://www.florestanoticias.com/2026/12/05/cientistas-descobrem-nova-especie-de-fruta-do-cerrado-que-ja-esta-ameacada-de-extincao/"},
-{"titulo": "Implante cerebral traz resposta positiva contra depressão grave", "resumo": "Na China, seis pacientes com depressão que não respondia a remédios melhoraram com um implante no cérebro, e cinco entraram em remissão. O grupo é pequeno e novos estudos são necessários.", "fonte": "Exame", "link": "https://exame.com/ciencia/implante-no-cerebro-para-depressao-severa-tem-resposta-positiva-em-pacientes-na-china/"},
-{"titulo": "IA ajuda a achar novos coronavírus em morcegos de museu", "resumo": "Cientistas usaram inteligência artificial para escolher amostras de morcegos guardadas num museu de Chicago e acharam material genético de vírus novos. Não havia vírus vivos, e não se sabe se eles infectam pessoas.", "fonte": "Exame", "link": "https://exame.com/ciencia/modelos-de-ia-descobrem-novos-coronavirus-em-amostras-de-morcegos/"},
-{"titulo": "Olho da África é 30 milhões de anos mais velho", "resumo": "Um estudo australiano estima que a famosa formação no deserto da Mauritânia tem cerca de 131 milhões de anos. A idade coincide com o início da abertura do Oceano Atlântico Sul.", "fonte": "Metrópoles", "link": "https://www.metropoles.com/ciencia/olho-da-africa-se-formou-mais-de-30-milhoes-de-anos-antes-do-que-se-achava"}
-],
-"astronomia": [
-{"titulo": "Sondas da BepiColombo se separam em Mercúrio dia 9", "resumo": "A Agência Espacial Europeia confirmou que os dois orbitadores da missão, um europeu e um japonês, vão se separar entre 9 e 10 de dezembro. Depois disso, cada um seguirá estudando Mercúrio de sua própria órbita.", "fonte": "Behind The Black (com ESA)", "link": "https://behindtheblack.com/behind-the-black/points-of-information/esa-confirms-bepicolombos-two-orbiters-will-separate-on-december-9th-as-scheduled/"},
-{"titulo": "Chuva de meteoros Geminídeas tem pico em 13 e 14 de dezembro", "resumo": "A chuva de meteoros mais intensa do ano poderá ser vista do Brasil na madrugada de 13 para 14. A Lua estará quase nova, o que ajuda a observação a olho nu.", "fonte": "GC Mais", "link": "https://gcmais.com.br/noticias/2026/12/04/dezembro-tera-chuva-de-meteoros-e-superlua-veja-o-que-observar-no-ceu-do-ceara"},
-{"titulo": "Lua nova chega em 8 de dezembro; superlua no Natal", "resumo": "Neste sábado a Lua está minguante, com pouca parte iluminada. A Lua nova será em 8 de dezembro à noite, e a Lua cheia, uma superlua, em 23 de dezembro.", "fonte": "Olhar Digital", "link": "https://olhardigital.com.br/2026/12/05/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-sabado-5-12-2026"},
-{"titulo": "Cargueiro Cygnus chega à Estação Espacial com suprimentos", "resumo": "O braço robótico da estação capturou a nave Cygnus, que levou cerca de cinco toneladas de carga e novos experimentos. A semana teve ainda testes da base da Starship na Flórida.", "fonte": "Starlust", "link": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"}
-],
-"filosofia": [
-{"titulo": "Thomas Nagel vence o Prêmio Berggruen de Filosofia", "resumo": "O filósofo americano de 89 anos, conhecido por estudar a consciência e a justiça, recebeu o prêmio de um milhão de dólares.", "fonte": "Brasil em Folhas", "link": "https://brasilemfolhas.com.br/2026/12/filosofo-thomas-nagel-vence-premio-berggruen/"},
-{"titulo": "Roger-Pol Droit defende o valor do tédio", "resumo": "O filósofo francês diz que a filosofia não precisa ser difícil e que o tédio pode ser a hora em que nascem ideias novas. Inspirado em Epicteto, lembra que controlamos nossas reações, não tudo o que acontece.", "fonte": "Correio do Estado", "link": "https://correiodoestado.com.br/extra/2026/12/05/roger-pol-droit-o-tedio-pode-ser-bom-pois-e-nesse-momento-que-surgem-novas-ideias.html"},
-{"titulo": "A criança que se afoga: o dilema de Peter Singer", "resumo": "Reportagem da BBC explica o famoso experimento mental criado por Peter Singer em 1971 sobre o dever de ajudar quem precisa. A ideia inspirou o movimento do altruísmo eficaz.", "fonte": "A Gazeta (BBC News Brasil)", "link": "https://www.agazeta.com.br/mundo/o-que-e-a-crianca-que-se-afoga-um-dos-experimentos-mentais-mais-influentes-da-filosofia-contemporanea-1226"}
-],
-"livros": [
-{"titulo": "Cortez lança selo jovem com romance sobre Gaza", "resumo": "A Cortez Editora estreia seu selo para jovens adultos com um livro de Marcia Camargos inspirado na história real de uma menina em Gaza. O lançamento foi em São Paulo neste sábado.", "fonte": "PublishNews", "link": "https://www.publishnews.com.br/materias/2026/12/04/cortez-jovem-gaza/"},
-{"titulo": "Maior distribuidora de livros dos EUA está à venda", "resumo": "A Ingram confirmou que estuda vender sua divisão de distribuição de livros, a maior dos Estados Unidos. O processo deve terminar no segundo semestre de 2027.", "fonte": "PublishNews", "link": "https://www.publishnews.com.br/materias/2026/12/03/ingram-content-group-a-venda/"},
-{"titulo": "Festa do Livro da USP cresce em público e vendas", "resumo": "A feira recebeu cerca de 50 mil visitantes em cinco dias, com 245 expositores. A editora da USP vendeu cerca de 11% mais livros que no ano passado.", "fonte": "PublishNews", "link": "https://www.publishnews.com.br/materias/2026/12/03/balanco-festa-do-livro-da-usp/"},
-{"titulo": "Academia Mineira de Letras faz lançamento coletivo de livros", "resumo": "Escritores de Juiz de Fora participam neste fim de semana do lançamento coletivo da Academia Mineira de Letras, em Belo Horizonte. Na cidade, também sai uma antologia com 41 poetas.", "fonte": "Tribuna de Minas", "link": "https://tribunademinas.com.br/colunas/cesar-romero/04-12-2026/coluna-cesar-romero-4-e-5-de-dezembro-de-2026.html"}
-]
-}}
+{
+ "gerado": "2026-12-06T22:52:25-03:00",
+ "assuntos": {
+  "cana": [
+   {
+    "titulo": "Etanol sobe para R$ 4,35 por litro na média do país",
+    "resumo": "O preço médio do etanol nos postos subiu 0,69% na semana encerrada em 5 de dezembro, segundo a ANP. A gasolina ficou parada em 6 reais e 47 centavos.",
+    "fonte": "ANP",
+    "link": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos/arq-sintese-semanal/2026/sintese-precos-49.pdf"
+   },
+   {
+    "titulo": "Chuva em São Paulo e Minas pode atrasar corte da cana",
+    "resumo": "A previsão de chuva em dezembro complica o fim da colheita no Sudeste. Levantamento do Pecege mostra que 62% das usinas consultadas esperavam terminar a moagem só neste mês.",
+    "fonte": "Meteored",
+    "link": "https://www.meteored.com.br/noticias/previsao/cana-do-sudeste-colher-agora-ou-deixar-a-cana-para-a-proxima-safra-saiba-o-que-fazer.html"
+   },
+   {
+    "titulo": "El Niño pode derrubar safra de cana em Pernambuco",
+    "resumo": "A associação dos fornecedores de cana do estado estima perda de 17,5% na safra por causa do tempo seco e quente. Na Mata Norte, a queda pode chegar a 20%.",
+    "fonte": "NovaCana (AFCP)",
+    "link": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp"
+   },
+   {
+    "titulo": "Portos têm 63 navios na fila para carregar açúcar",
+    "resumo": "Os embarques agendados somavam cerca de 2,6 milhões de toneladas de açúcar na semana encerrada em 2 de dezembro.",
+    "fonte": "Safras & Mercado",
+    "link": "https://safras.com.br/line-up-aponta-exportacao-de-26-mi-t-de-acucar"
+   },
+   {
+    "titulo": "Embrapa e UnB mapeiam 18 modelos de usinas de cana",
+    "resumo": "O estudo analisou 244 usinas certificadas no RenovaBio. Cerca de 62% delas vendem quatro ou cinco produtos e coprodutos diferentes.",
+    "fonte": "NovaCana (Embrapa)",
+    "link": "https://www.novacana.com/noticias/embrapa-e-unb-mapeiam-diferentes-configuracoes-produtivas-de-usinas-de-cana-no-brasil"
+   }
+  ],
+  "politica": [
+   {
+    "titulo": "Lula diz que começa a anunciar ministros nesta semana",
+    "resumo": "O presidente afirmou no domingo que vai divulgar os nomes do quarto mandato depois de conversar com partidos aliados. Até agora foram anunciados Luiz Carlos Trabuco, na Fazenda, e Geraldo Alckmin, na Segurança Pública.",
+    "fonte": "TV Sim Brasil",
+    "link": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/06/lula-vai-anunciar-novos-ministros-4-mandato-proxima-semana"
+   },
+   {
+    "titulo": "Bolsonaro recebe alta de hospital em Brasília",
+    "resumo": "O ex-presidente estava internado desde 20 de novembro e tratou uma obstrução intestinal e uma pneumonia. Ele segue com acompanhamento médico em casa.",
+    "fonte": "TNH1",
+    "link": "https://www.tnh1.com.br/noticia/nid/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia/"
+   },
+   {
+    "titulo": "Sete cidades escolhem novos prefeitos em eleição suplementar",
+    "resumo": "Eleitores de municípios de São Paulo, Minas Gerais, Maranhão e Rio Grande do Norte votaram no domingo. As novas eleições ocorreram após a anulação de resultados ou a cassação de mandatos.",
+    "fonte": "ND Mais",
+    "link": "https://ndmais.com.br/politica/apos-cassacao-de-chapas-e-anulacao-de-resultados-sete-cidades-de-quatro-estados-elegem-novos-prefeitos-em-eleicoes-suplementares/"
+   },
+   {
+    "titulo": "Lula afirma que governo quer zerar apostas on-line",
+    "resumo": "O presidente disse que a Polícia Federal atua para barrar sites que surgiram depois da proibição das bets. A medida provisória sobre o tema vale até 5 de março se não for votada pelo Congresso.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line"
+   },
+   {
+    "titulo": "Moraes suspende julgamento sobre escolas cívico-militares paulistas",
+    "resumo": "O ministro pediu mais tempo para analisar a ação do PSOL contra a lei de São Paulo. O processo questiona a atuação de policiais militares da reserva em escolas estaduais.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "IAs encontram fraquezas na criptografia que protege a internet",
+    "resumo": "OpenAI e Anthropic confirmaram que testes com modelos ainda não lançados acharam pontos fracos em parte da criptografia usada na rede. As empresas anteciparam para o primeiro semestre de 2027 a troca por sistemas mais resistentes.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/"
+   },
+   {
+    "titulo": "Meta bloqueia 1,5 milhão de contas de adolescentes na Austrália",
+    "resumo": "São perfis de Facebook e Instagram de menores de 16 anos, bloqueados desde que a lei do país entrou em vigor. O governo australiano ainda considera insuficiente o esforço das empresas.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/06/internet-e-redes-sociais/meta-remove-1-5-milhao-de-contas-de-adolescentes-na-australia-apos-proibicao"
+   },
+   {
+    "titulo": "Golpe do pacote retido volta no fim de ano",
+    "resumo": "Mensagens falsas em nome dos Correios cobram uma taxa por Pix para liberar encomendas que não existem. Os Correios não mandam link de pagamento por SMS ou WhatsApp, e quem pagou deve procurar o banco.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/curiosidades/2026/12/06/golpe-do-pacote-retido-volta-no-fim-de-ano-mensagens-falsas-em-nome-dos-correios-cobram-taxa-via-pix-para-liberar-encomendas-que-nunca-existiram"
+   },
+   {
+    "titulo": "Bitcoin cai cerca de 35% em um mês",
+    "resumo": "A queda é atribuída ao receio de que a inteligência artificial e a computação quântica ameacem a segurança da moeda. Não há evidência pública de que a rede tenha sido comprometida.",
+    "fonte": "Diário do Grande ABC",
+    "link": "https://dgabc.com.br/Noticia/4372682/temor-sobre-ia-e-computacao-quantica-pressiona-bitcoin-que-cai-35-em-um-mes"
+   },
+   {
+    "titulo": "Feira Gitex começa em Dubai com foco em cibersegurança",
+    "resumo": "O evento de tecnologia vai de 7 a 11 de dezembro e terá mais de 200 expositores de segurança digital. O tema ganhou força com o avanço da inteligência artificial e dos ataques virtuais.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/06/seguranca/a-corrida-pela-ia-deu-origem-a-outra-corrida-a-da-ciberseguranca-gitex-2026"
+   }
+  ],
+  "ciencia": [
+   {
+    "titulo": "Arqueólogos acham duas tumbas reais maias intactas na Guatemala",
+    "resumo": "As tumbas têm cerca de 1.700 anos e guardam objetos que indicam ligação com Teotihuacán, no México. Em outro sítio, foi achada uma fossa ritual com restos de pelo menos 90 pessoas.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/tumbas-reais-maias-intactas-revelam-conexoes-com-antiga-cidade-do-mexico/"
+   },
+   {
+    "titulo": "Duas novas espécies de tardígrado são descobertas no Atlântico",
+    "resumo": "Os minúsculos animais, famosos pela resistência, foram achados em uma montanha submarina perto de Cabo Verde. A descoberta reforça a ideia de que esses lugares podem ser refúgios de vida no mar.",
+    "fonte": "Exame",
+    "link": "https://exame.com/ciencia/cientistas-descobrem-duas-novas-especies-do-animal-mais-resistente-do-mundo/"
+   },
+   {
+    "titulo": "Estímulo elétrico no cérebro acelera aprendizado em teste chinês",
+    "resumo": "Com eletrodos na testa, voluntários saudáveis aprenderam tarefas cerca de 10% mais rápido. O efeito só durou enquanto a corrente estava ligada, e os testes foram feitos em laboratório.",
+    "fonte": "Correio do Estado",
+    "link": "https://correiodoestado.com.br/extra/2026/12/06/ficcao-de-daniel-keyes-em-flores-para-algernon-se-aproxima-da-realidade-cientistas-criam-tecnologia-que-estimula-o-cerebro-e-acelera-o-aprendizado.html"
+   },
+   {
+    "titulo": "Unesp cria liga metálica mais barata para implantes",
+    "resumo": "O material resistiu à corrosão e ao desgaste tão bem quanto os metais usados hoje em ossos e dentes. Os testes foram feitos só com células, ainda sem animais ou pessoas.",
+    "fonte": "Agência FAPESP",
+    "link": "https://agencia.fapesp.br/liga-metalica-mais-barata-pode-ser-alternativa-para-implantes-ortopedicos-e-odontologicos/59747"
+   },
+   {
+    "titulo": "Universitários extrovertidos tendem a ter vida mais saudável",
+    "resumo": "Um estudo com mais de 2 mil estudantes brasileiros encontrou relação entre personalidade e hábitos de saúde. Os autores sugerem atividades em grupo para proteger a saúde mental na faculdade.",
+    "fonte": "Agência FAPESP",
+    "link": "https://agencia.fapesp.br/jovens-extrovertidos-tendem-a-manter-estilo-de-vida-mais-saudavel-na-universidade/59746"
+   }
+  ],
+  "astronomia": [
+   {
+    "titulo": "NASA mostra hoje primeiras imagens do telescópio Roman",
+    "resumo": "A transmissão será nesta segunda-feira, às 17h30 de Brasília. O novo telescópio espacial tem campo de visão pelo menos 100 vezes maior que o do Hubble.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/nasa-revela-primeiras-imagens-de-novo-telescopio-espacial-nesta-segunda-feira-7/"
+   },
+   {
+    "titulo": "Geminídeas: melhor horário no Brasil é depois da meia-noite",
+    "resumo": "A chuva de meteoros tem pico na noite de 13 para 14 de dezembro, com a Lua se pondo cedo. Para ver melhor, procure um lugar escuro e espere uns 30 minutos até os olhos se acostumarem.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/curiosidades/2026/12/06/geminideas-a-chuva-de-meteoros-mais-intensa-de-dezembro-tem-pico-na-noite-de-13-para-14-com-lua-fina-e-ceu-favoravel-no-brasil-depois-da-meia-noite/"
+   },
+   {
+    "titulo": "Por que a Lua parece gigante perto do horizonte",
+    "resumo": "É uma ilusão: a Lua tem o mesmo tamanho ali e no alto do céu, e a ciência ainda não tem consenso sobre a causa. Na superlua de 23 de dezembro há um aumento real, mas difícil de notar a olho nu.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/curiosidades/2026/12/06/por-que-a-lua-parece-gigante-quando-nasce-no-horizonte-e-encolhe-horas-depois-mesmo-sem-mudar-de-tamanho-a-ilusao-que-vai-enganar-quem-olhar-a-superlua-de-dezembro/"
+   },
+   {
+    "titulo": "Astronauta encara maratona dentro da Estação Espacial",
+    "resumo": "Anil Menon, da NASA, usou uma esteira para o desafio de 42 quilômetros no sábado, em apoio a um hospital infantil. É a terceira maratona oficial no espaço.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/05/ciencia-e-espaco/astronauta-da-nasa-corre-maratona-no-espaco/"
+   },
+   {
+    "titulo": "SpaceX lança satélites de inteligência dos Estados Unidos",
+    "resumo": "Um foguete Falcon 9 partiu da Califórnia no sábado com satélites da agência americana de reconhecimento. Foi a quinta missão do ano para essa constelação.",
+    "fonte": "Spaceflight Now",
+    "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+   }
+  ],
+  "filosofia": [
+   {
+    "titulo": "Livro sobre Derrida será lançado na UFRJ nesta terça",
+    "resumo": "Rafael Haddock-Lobo lança As Línguas de Derrida no dia 8, às 14 horas, no Instituto de Filosofia e Ciências Sociais, no Rio de Janeiro.",
+    "fonte": "ANPOF",
+    "link": "https://anpof.org.br/agenda/lancamentos-de-livros/as-linguas-de-derrida"
+   },
+   {
+    "titulo": "Epicteto: decida quem quer ser e depois aja",
+    "resumo": "Uma coluna retoma o conselho do filósofo estoico de definir primeiro que pessoa queremos ser e agir de acordo com isso. O texto liga a ideia à diferença entre o que controlamos e o que não controlamos.",
+    "fonte": "Correio do Estado",
+    "link": "https://correiodoestado.com.br/extra/2026/12/06/a-reflexao-de-epicteto-ha-quase-dois-mil-anos-primeiro-diga-a-si-mesmo-o-que-voce-quer-ser-depois-faca-o-que-precisa-ser-feito.html"
+   }
+  ],
+  "livros": [
+   {
+    "titulo": "MEC oferece cerca de 26 mil livros digitais de graça",
+    "resumo": "A biblioteca MEC Livros reúne obras em domínio público, que podem ser lidas pelo site ou por aplicativo no celular.",
+    "fonte": "Conecta Professores",
+    "link": "https://conectaprofessores.com/2026/12/06/mec-oferece-acesso-gratuito-a-26-mil-livros-por-meio-de-biblioteca-digital/"
+   },
+   {
+    "titulo": "Prêmio Sesc lança livros vencedores no dia 11",
+    "resumo": "Os vencedores de romance, conto e poesia serão lançados no Sesc Copacabana, no Rio, em cerimônia conduzida por Itamar Vieira Junior. A edição teve recorde de 2.969 obras inscritas.",
+    "fonte": "Sesc",
+    "link": "https://www.sesc.com.br/cultura/literatura/premio-sesc-de-literatura-lanca-livros-vencedores-de-2026/"
+   },
+   {
+    "titulo": "Editoras do Norte e Nordeste quase não aparecem em prêmios",
+    "resumo": "Uma coluna analisou três grandes prêmios literários de 2022 a 2026. Editoras do Sudeste ficaram com quase 86% dos reconhecimentos, e as do Norte e Nordeste somaram cerca de 3%.",
+    "fonte": "PublishNews",
+    "link": "https://publishnews.com.br/materias/2026/12/04/grandes-premios-literarios-brasileiros"
+   },
+   {
+    "titulo": "Amazon usa IA para comprar em outras lojas",
+    "resumo": "Nos Estados Unidos, a Amazon passou a mostrar produtos de outros sites e, em alguns casos, um agente de IA conclui a compra. Lojistas reclamam de terem sido incluídos sem aviso.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/12/04/com-ia-amazon-passa-a-mostrar-e-a-comprar-produtos-de-outras-lojas-nos-eua/"
+   }
+  ]
+ }
+}
