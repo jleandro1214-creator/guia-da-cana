@@ -1,0 +1,286 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Lente Lúcifer — Universo Literário</title><style>body{background:#0b141e;color:#f0e7d9;margin:0;font:19px/1.85 Georgia,serif}main{max-width:750px;margin:auto;padding:25px 22px 90px}header{background:#152434;padding:18px 22px;font:15px Arial,sans-serif}a{color:#e7be79}h1{font-size:clamp(32px,6vw,50px);line-height:1.2;color:#e7be79;margin:40px 0 10px}p{margin:0 0 1.35em}small{font:13px Arial;color:#b8c5cc}.tools{position:sticky;top:0;background:#152434;padding:10px;display:flex;gap:8px;justify-content:flex-end}.tools button{background:#d9b472;color:#14202b;border:0;border-radius:7px;padding:8px 14px}#story{font-size:1em}@media(max-width:500px){body{font-size:18px}}</style><style>
+.readmode{display:flex;gap:8px;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:10;background:#152434;padding:12px;border-radius:10px;box-shadow:0 6px 20px #0005;font:14px Arial,sans-serif}.readmode button{cursor:pointer;border:1px solid #aa8b58;background:#23384a;color:#f7e7c7;border-radius:8px;padding:10px 12px}.readmode button[aria-pressed=true]{background:#d9b472;color:#14202b}.readmode .grow{flex:1}.bookstage{display:none;perspective:1400px;min-height:55vh;margin-top:20px}.bookstage.active{display:block}.paper{background:#f5eddf;color:#30271f;min-height:58vh;padding:clamp(18px,5vw,42px);border-radius:5px 14px 14px 5px;box-shadow:inset 9px 0 20px #6c58421b,6px 12px 30px #0006;transform-origin:left center;backface-visibility:hidden}.paper p{margin:0 0 1.1em}.paper.turn-next{animation:turnNext .5s ease both}.paper.turn-prev{animation:turnPrev .5s ease both}@keyframes turnNext{0%{transform:rotateY(-65deg);opacity:.4}100%{transform:rotateY(0);opacity:1}}@keyframes turnPrev{0%{transform:rotateY(65deg);opacity:.4}100%{transform:rotateY(0);opacity:1}}.pagecontrols{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 50px;font:14px Arial}.pagecontrols button{background:#d9b472;color:#172331;border:0;padding:12px 15px;border-radius:8px}.pagecontrols button:disabled{opacity:.35}.pagecontrols span{font-variant-numeric:tabular-nums}body.bookmode #story{display:none}body.bookmode .bookstage{display:block}body.bookmode{overflow-x:hidden}@media(prefers-reduced-motion:reduce){.paper.turn-next,.paper.turn-prev{animation:none}}@media(max-width:520px){.paper{min-height:60vh}.readmode{top:0}}
+</style><style>
+body{--page-bg:#f5eddf;--page-ink:#30271f;--page-edge:#c6b69b}body[data-paper="white"]{--page-bg:#fff;--page-ink:#242424;--page-edge:#d8d8d8}body[data-paper="yellow"]{--page-bg:#f5e7b5;--page-ink:#3c301d;--page-edge:#c9b478}body[data-paper="black"]{--page-bg:#15191f;--page-ink:#f0eee8;--page-edge:#39404a}.paper{background:var(--page-bg);color:var(--page-ink);border:1px solid var(--page-edge);position:relative;transform:none!important;animation:none!important;overflow:hidden}.paper:before{content:"";position:absolute;inset:0 auto 0 0;width:15px;background:linear-gradient(90deg,#0002,transparent);pointer-events:none}.paper-turner{position:absolute;inset:0;z-index:4;transform-style:preserve-3d;transform-origin:left center;pointer-events:none}.paper-turner.reverse{transform-origin:right center}.paper-turner .face{position:absolute;inset:0;padding:clamp(18px,5vw,42px);box-sizing:border-box;overflow:hidden;background:var(--page-bg);color:var(--page-ink);border:1px solid var(--page-edge);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:inset -18px 0 24px #0002}.paper-turner .back{transform:rotateY(180deg);background:linear-gradient(90deg,var(--page-edge),var(--page-bg) 15%,var(--page-bg) 85%,var(--page-edge));box-shadow:inset 14px 0 28px #0002}.paper-turner.turn-forward{animation:physicalForward .85s cubic-bezier(.45,.03,.28,1) forwards}.paper-turner.turn-backward{animation:physicalBackward .85s cubic-bezier(.45,.03,.28,1) forwards}@keyframes physicalForward{from{transform:rotateY(0deg)}to{transform:rotateY(-180deg)}}@keyframes physicalBackward{from{transform:rotateY(0deg)}to{transform:rotateY(180deg)}}.paper-selector{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font:13px Arial,sans-serif;color:#e7d6b7;padding:10px 2px}.paper-selector button{border:2px solid transparent;border-radius:999px;width:31px;height:31px;cursor:pointer}.paper-selector button[aria-pressed="true"]{outline:2px solid #d9b472;outline-offset:2px}.paper-selector .white{background:#fff}.paper-selector .yellow{background:#f5e7b5}.paper-selector .black{background:#15191f;border-color:#697482}.paper-selector button:focus-visible{outline:3px solid #e8bf72}.bookstage{isolation:isolate}.paper{min-height:58vh}@media(prefers-reduced-motion:reduce){.paper-turner.turn-forward,.paper-turner.turn-backward{animation-duration:.01ms}}
+</style><style id="layout-revisado">
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+main{width:100%;max-width:760px;padding:28px clamp(16px,4vw,32px) 72px}
+h1{text-wrap:balance;overflow-wrap:anywhere}#story,.paper{line-height:1.75;overflow-wrap:anywhere;hyphens:auto;text-align:left}
+#story{margin-top:28px}#story p,.paper p{margin:0 0 1.15em}
+#story h2,.paper h2{font:700 1.3em/1.35 Georgia,serif;margin:1.8em 0 .85em;color:inherit;break-after:avoid}
+#story .story-credit,.paper .story-credit{font:italic .85em/1.6 Georgia,serif;opacity:.8;margin-bottom:2em}
+.scene-break{text-align:center!important;margin:1.6em 0!important;letter-spacing:.3em}
+.story-end{text-align:center;margin-top:2em!important}
+.readmode{gap:8px;padding:10px;top:env(safe-area-inset-top,0px)}
+.readmode button,.pagecontrols button{min-height:44px;touch-action:manipulation}
+.paper-selector button{width:44px;height:44px}.paper-selector{gap:10px;padding:14px 2px}
+.paper{min-height:0;padding:clamp(18px,4vw,36px);border-radius:6px 12px 12px 6px}
+.paper-turner .face{padding:clamp(18px,4vw,36px)}
+.pagecontrols{flex-wrap:wrap;row-gap:12px}.pagecontrols span{text-align:center;flex:1}
+button:focus-visible,a:focus-visible{outline:3px solid #e4b968;outline-offset:3px}
+@media(max-width:380px){.readmode{gap:5px;padding:8px}.readmode button{padding:10px 8px}.pagecontrols button{padding:12px 9px}}
+@media print{header,.readmode,.paper-selector,.bookstage,main>p:last-child{display:none!important}body.bookmode #story{display:block!important}body{background:white;color:black;font-size:12pt}main{max-width:none;padding:0}main>img{max-height:220px;width:auto!important}h1{color:black}#story p{orphans:3;widows:3}}
+</style><style id="scroll-paper-theme">
+#story{background:var(--page-bg);color:var(--page-ink);border:1px solid var(--page-edge);border-radius:6px 12px 12px 6px;padding:clamp(18px,4vw,36px);box-shadow:0 8px 24px #0002}
+#story h2,#story a{color:inherit}
+@media print{#story{background:white!important;color:black!important;border:0;box-shadow:none;padding:0}}
+</style><style id="standard-book-pages">
+.bookstage{width:100%;max-width:560px;margin-left:auto;margin-right:auto}
+.bookstage>.paper{width:100%;height:var(--book-page-height);min-height:var(--book-page-height);max-height:var(--book-page-height);overflow:hidden}
+.paper-turner,.paper-turner .face{height:100%;min-height:100%}
+</style><style id="author-reader-chrome">body{background:#281016;color:#f4e6d2}header{background:#42171d;border-bottom:1px solid #a3824c}header a,main>p>a{color:#edce91}main>h1{color:#edce91;font-family:Baskerville,Georgia,serif}main>small{color:#d9c2a8}.readmode{background:#42171d}.readmode button{background:#321117;color:#f7e7c7;border-color:#a98956}.readmode button[aria-pressed=true],.pagecontrols button{background:#d2ad69;color:#2d1117}.paper-selector{color:#ead6b8}</style></head><body><header><a href="../">← Voltar à biblioteca</a></header><main><small>JOSÉ LEANDRO LUCAS · CONTO ORIGINAL</small><h1>A Lente Lúcifer</h1><img src="../capas/a-lente-lucifer.webp" alt="Capa original de A Lente Lúcifer" style="display:block;max-width:100%;width:320px;height:auto;margin:24px auto 32px;border-radius:8px"><nav class="readmode" aria-label="Modo de leitura"><button id="scrollMode" aria-pressed="true">↕ Rolagem</button><button id="bookMode" aria-pressed="false">📖 Livro</button><span class="grow"></span><button id="minusFont" aria-label="Diminuir fonte">A−</button><button id="plusFont" aria-label="Aumentar fonte">A+</button></nav><div class="paper-selector" role="group" aria-label="Cor das páginas"><span>Cor das páginas:</span><button class="white" data-theme="white" aria-label="Páginas brancas" title="Brancas" aria-pressed="false"></button><button class="yellow" data-theme="yellow" aria-label="Páginas amarelas" title="Amarelas" aria-pressed="false"></button><button class="black" data-theme="black" aria-label="Páginas pretas" title="Pretas" aria-pressed="false"></button></div><section id="bookstage" class="bookstage" aria-label="Páginas do conto"><div id="paper" class="paper"></div><div class="pagecontrols"><button id="prevPage">← Anterior</button><span id="pageCount" aria-live="polite"></span><button id="nextPage">Próxima →</button></div></section><article id="story">
+<p class="story-credit">A Lente Lúcifer — um conto de José Leandro Lucas</p>
+<h2>1. A Chegada</h2>
+<p>Cheguei ao Monte Graham numa terça-feira de outubro, com uma mala, um diploma de astronomia e a sensação de que tinha tirado a sorte grande. Um observatório particular no Arizona, mantido por padres, contratando um brasileiro recém-formado do interior de São Paulo... Na hora, achei que fosse milagre. Hoje sei que foi escolha.</p>
+<p>Eu não acreditava em nada que não pudesse medir. Minha avó rezava por mim toda noite, e eu, no quarto ao lado, lia os livros do Carl Sagan. Para mim, o céu era física, e só física.</p>
+<p>O padre Anselmo me esperava no fim da estrada de terra. Alto e magro, tinha mãos de quem nunca pegou numa enxada e um sorriso que não chegava aos olhos.</p>
+<p>— Bem-vindo, Tiago. Fez boa viagem?</p>
+<p>— Longa, padre. Mas valeu a pena.</p>
+<p>— Vai valer — ele disse. — Mais do que você imagina.</p>
+<p>O observatório ficava no topo, cercado de pinheiros, com a cúpula branca brilhando sob o sol frio. Lá dentro havia cinco padres, todos jesuítas e todos astrônomos. Fui apresentado a cada um e esqueci os nomes na mesma hora. Só gravei o mais velho, o padre Ignácio, que não disse uma palavra. Ficou me olhando como quem confere uma encomenda.</p>
+<p>À noite, Anselmo me levou até o telescópio principal. No suporte da câmera havia uma placa de metal gasta, com letras gravadas à mão: <strong>L.U.C.I.F.E.R.</strong></p>
+<p>— É uma sigla — ele explicou, antes que eu perguntasse. — O nome técnico da lente. Os jornalistas adoram.</p>
+<p>— E significa o quê?</p>
+<p>— Portador da luz. — Ele passou o dedo sobre a placa. — Antes de virar o nome do diabo, Lúcifer era a estrela da manhã. Vênus, aparecendo antes do sol. Quem anuncia que algo está chegando.</p>
+<p>Minha função era simples: calibrar os equipamentos, organizar os dados e não fazer perguntas. A última parte ninguém disse em voz alta, mas ficou entendida.</p>
+<p>Na terceira noite, perdi o sono. Desci até a cozinha para beber água e ouvi vozes no corredor do observatório. Era latim, mas não o latim das missas a que minha avó me levava quando eu era criança. Era mais áspero, mais antigo, quase um canto. A porta da sala de controle estava entreaberta. Os cinco padres estavam ajoelhados diante da tela principal.</p>
+<p>Na tela não aparecia estrela nenhuma, só um ponto escuro, mais escuro que o próprio céu, como um buraco recortado no meio das estrelas.</p>
+<p>Recuei sem fazer barulho. Ao passar pela mesa do padre Anselmo, vi um calendário de papel, desses antigos, aberto num mês que ainda não tinha chegado. Um dos dias estava circulado em vermelho, e embaixo havia uma única palavra, escrita com a letra firme de quem não tem dúvida:</p>
+<p><em>Adventus.</em></p>
+<p>A chegada.</p>
+<h2>2. O Ponto que Não Obedece</h2>
+<p>Passei o dia seguinte fingindo normalidade. Calibrei os espelhos, organizei arquivos e almocei em silêncio com os padres. Ninguém comentou a noite anterior. O padre Ignácio, porém, me serviu a sopa e ficou um segundo a mais com a concha no ar, me olhando.</p>
+<p>Esperei todos se recolherem. Às duas da manhã, abri o sistema de dados do observatório. Minha senha dava acesso a quase tudo, menos a uma pasta chamada <em>Hesperus</em>. Mas quem faz backup sabe que nada some de verdade. Os arquivos brutos das câmeras continuavam lá, sem nome, só com datas.</p>
+<p>Comecei pelas imagens daquela noite. O ponto escuro não emitia luz nenhuma. Só dava para vê-lo porque apagava as estrelas que ficavam atrás dele, como uma mão passando na frente de uma lanterna. Medi quantas estrelas sumiam e em que ordem. Assim dava para calcular o tamanho e a trajetória.</p>
+<p>Fiz a conta três vezes, porque na primeira achei que tinha errado.</p>
+<p>Qualquer corpo no espaço obedece à gravidade. Um cometa, um asteroide ou um planeta, todos fazem curvas previsíveis em volta do Sol. Aquele ponto, não. Ele avançava em linha reta, depois parava. Ficava dias imóvel, como se esperasse alguma coisa, e voltava a andar. Sempre na nossa direção.</p>
+<p>E ele crescia. Os arquivos iam até onze anos atrás, quando o ponto era menor que um grão de areia nas imagens. Agora ocupava o espaço de uma lua pequena.</p>
+<p>Lembrei de uma coisa que tinha lido na faculdade, meio rindo: Nibiru, o planeta escondido que ia destruir a Terra em 2012. Abri o navegador e entrei nos fóruns mais estranhos da internet. Fotos tremidas do Sol com uma mancha ao lado, vídeos de gente gritando sobre o fim do mundo, datas que passaram e não deram em nada.</p>
+<p>No meio daquela bagunça, achei um post antigo, de 2009, assinado só com uma letra: <em>M</em>. Dizia:</p>
+<p><em>"Vocês estão procurando um planeta. Não é um planeta. Planetas não escolhem o caminho. Perguntem aos homens de batina no Monte Graham por que eles rezam para o escuro."</em></p>
+<p>O post tinha só uma resposta, de outro usuário, dias depois:</p>
+<p><em>"Alguém sabe o que aconteceu com o M? Ele parou de postar."</em></p>
+<p>Meu coração disparou. Ouvi um estalo no corredor e fechei o notebook de uma vez.</p>
+<p>A porta da sala se abriu devagar. Era o padre Anselmo, de roupão, com uma xícara de chá nas mãos.</p>
+<p>— Sem sono, Tiago?</p>
+<p>— Estava conferindo a calibração, padre.</p>
+<p>Ele olhou para o notebook fechado, depois para mim. Sorriu daquele jeito que não chegava aos olhos.</p>
+<p>— A curiosidade é uma virtude — disse, colocando a xícara na mesa ao meu lado. — Até o momento em que deixa de ser.</p>
+<p>Saiu sem fechar a porta.</p>
+<p>O chá ainda fumegava. Eu não bebi.</p>
+<h2>3. O Caderno de M.</h2>
+<p>Dormi pouco e mal. Sonhei que o céu tinha um buraco e que alguém me chamava lá de dentro, pelo nome.</p>
+<p>De manhã, o padre Anselmo agiu como se nada tivesse acontecido. Elogiou meu trabalho na calibração e me pediu para organizar a biblioteca do andar de baixo, <em>"um serviço tranquilo, para você descansar a cabeça"</em>. Entendi o recado: queria me ver longe da sala de controle.</p>
+<p>Mas ele errou de lugar.</p>
+<p>A biblioteca era uma sala comprida, com cheiro de papel velho e poeira. Havia livros de astronomia, teologia, mapas do céu do século 18 e, numa prateleira mais baixa, os registros de pessoal, em pastas grossas, uma por década.</p>
+<p>Abri a dos anos 2000. Padres chegando e saindo, um ou outro técnico. Até que, em 2007, apareceu uma ficha diferente, com foto 3x4 de um rapaz magro, de óculos, mais ou menos da minha idade:</p>
+<p><em>Mateus Ferreira Lins. Astrônomo assistente, leigo. Natural de Belo Horizonte, Brasil.</em></p>
+<p>Era brasileiro, como eu, e leigo, como eu.</p>
+<p>No campo de saída, alguém tinha escrito à mão, com tinta mais escura que o resto: <em>Vocatus. 2009.</em> Chamado.</p>
+<p>O mesmo ano do post no fórum.</p>
+<p>Procurei por todo lado algo mais sobre ele, mas não havia carta, relatório nem contato da família. Era como se o Mateus tivesse existido só naquela folha. Quando já ia desistir, lembrei de uma coisa que todo técnico de observatório sabe: os painéis da sala de equipamentos antigos têm parafusos que ninguém confere.</p>
+<p>Esperei a hora da missa, quando os cinco padres ficavam juntos na capela por quarenta minutos. Desci até a sala velha, onde ficavam os computadores dos anos 2000, cobertos de lona. Atrás do terceiro painel, preso com fita adesiva amarelada, estava um caderno de capa preta.</p>
+<p>Na primeira página, com letra miúda e apressada:</p>
+<p><em>"Se você está lendo isto, eles trouxeram outro de nós."</em></p>
+<p>Sentei no chão frio e li o mais rápido que pude.</p>
+<p>O Mateus tinha descoberto o mesmo que eu: o ponto escuro, as paradas, a direção. Mas ele foi mais longe. Ao comparar os registros antigos do observatório, de séculos atrás, notou que os padres sempre tinham acompanhado aquilo. Não com telescópios, mas com cálculos, profecias e mapas desenhados à mão. Havia gerações esperando.</p>
+<p>Na última página escrita, a letra estava tremida:</p>
+<p><em>"Não é coincidência eles contratarem estrangeiros, leigos e jovens. Ninguém vem procurar a gente. A chegada precisa de uma testemunha que não seja da Ordem. Alguém de fora, que veja e que aceite. Eu me recusei a aceitar. Ignácio diz que não tem importância, que sempre haverá outro. Hoje à noite vão me levar para a cúpula. Se eu não voltar, quem achar isto: não olhe pela lente na noite marcada."</em></p>
+<p>Embaixo, uma data. Era o mesmo dia circulado em vermelho no calendário do padre Anselmo, mas de dezessete anos atrás.</p>
+<p>Fechei o caderno. Lá em cima, os sinos da capela tocaram, anunciando o fim da missa.</p>
+<p>Ao subir a escada, dei de cara com o padre Ignácio parado no corredor, como se estivesse me esperando. Era a primeira vez que eu ouvia a voz dele, rouca e calma:</p>
+<p>— O Mateus também gostava da biblioteca.</p>
+<h2>4. Hesperus</h2>
+<p>Eu podia ter corrido. Mas olhei para o padre Ignácio e entendi que fugir era exatamente o que ele esperava. Quem foge não pergunta, e eu tinha perguntas demais.</p>
+<p>— O Mateus tinha bom gosto para livros, padre — respondi, com a voz mais firme que consegui. — Uma pena que não deixou nenhum.</p>
+<p>Ele inclinou a cabeça, como quem reavalia uma peça no tabuleiro, e saiu sem dizer mais nada.</p>
+<p>Naquela noite, mudei de tática. Passei a ser o funcionário perfeito: pontual, calado, sorridente. Ajudava na missa, elogiava a comida e perguntava ao padre Anselmo sobre a história do observatório com o interesse de um aluno. Ele foi se soltando aos poucos. Pessoas que guardam segredos por muito tempo têm vontade de ser ouvidas.</p>
+<p>— Hesperus — ele comentou, numa dessas conversas, olhando o céu do terraço. — Os gregos achavam que a estrela da tarde e a estrela da manhã eram duas estrelas diferentes. Chamavam uma de Hesperus e a outra de Phosphorus. Depois descobriram que era a mesma, Vênus, que aparece dos dois lados da noite.</p>
+<p>— E a pasta no computador tem esse nome por isso?</p>
+<p>Ele parou e me olhou. Eu tinha arriscado demais. Mas ele riu, baixinho.</p>
+<p>— Você é bom, Tiago. Melhor que o outro.</p>
+<p>Depois ficou um tempo calado, olhando para o horizonte. Murmurou alguma coisa em espanhol, baixinho, que entendi só pela metade: algo sobre as laranjeiras de Granada e uma mãe esperando no portão. Quando percebeu que eu ouvia, o sorriso voltou ao rosto, inteiro e vazio.</p>
+<p>Duas noites depois, tentei a senha da pasta. Não funcionaram <em>Lucifer</em>, <em>Vesper</em> nem <em>Phosphorus</em>. Na quarta tentativa, digitei a palavra do calendário: <em>Adventus</em>.</p>
+<p>A pasta se abriu.</p>
+<p>Lá dentro havia três coisas.</p>
+<p>A primeira era uma planilha com uma contagem regressiva. Faltavam nove dias.</p>
+<p>A segunda era uma lista de nomes, com datas, que começava em 1582, o mesmo ano em que a Igreja reformou o calendário. Eram dezenas de nomes, todos com a mesma palavra ao lado: <em>Testis</em>, testemunha. Havia portugueses, italianos, um mexicano, dois poloneses. Em 2009, <em>Mateus Ferreira Lins</em>, e ao lado não estava escrito <em>Testis</em>. Estava escrito <em>Recusavit</em>: recusou.</p>
+<p>A última linha da lista estava preenchida com antecedência:</p>
+<p><em>Tiago Alves de Souza. 2026.</em></p>
+<p>A terceira coisa era um vídeo, gravado na cúpula na noite marcada de 2009.</p>
+<p>Apertei o play com as mãos suando. O Mateus aparecia sentado diante da lente, cercado pelos padres. Ele tremia. O padre Anselmo lia em latim, enquanto um Ignácio mais novo mantinha os olhos no chão. Era um trecho que reconheci depois, porque minha avó tinha uma Bíblia velha em casa:</p>
+<p><em>"Como caíste desde o céu, ó estrela da manhã, filha da alva!"</em></p>
+<p>O Mateus se recusava a olhar. Fechava os olhos com força e balançava a cabeça. Então, a imagem da tela ao fundo mudou. O ponto escuro, que eu conhecia tão bem, se abriu como um olho.</p>
+<p>A gravação travou nesse quadro. Os padres estavam todos virados para a tela, menos um, que olhava direto para a câmera, como se soubesse que um dia alguém assistiria.</p>
+<p>Era o padre Anselmo, e ele estava sorrindo.</p>
+<p>Fechei tudo e apaguei o histórico. Fiquei um tempo sentado no escuro, ouvindo o vento nos pinheiros.</p>
+<p>Nove dias.</p>
+<p>Eles não precisavam me prender, nem me ameaçar. Só precisavam que eu estivesse ali, de olhos abertos, na noite marcada. E, pela primeira vez, uma parte de mim queria ver.</p>
+<h2>5. Belo Horizonte</h2>
+<p>Na manhã seguinte, pedi ao padre Anselmo para usar o carro do observatório e comprar remédio para dor de cabeça na cidade lá embaixo. Ele me entregou a chave sem hesitar, o que me assustou mais do que se tivesse negado. Quem tem certeza de que você vai voltar não precisa prender ninguém.</p>
+<p>Estacionei na frente de uma lanchonete na beira da estrada, com wi-fi e um café ruim, longe da rede do observatório. Digitei o nome completo: <em>Mateus Ferreira Lins</em>.</p>
+<p>Não apareceu notícia de desaparecimento nem matéria de jornal. Só um perfil antigo numa rede social abandonada, com a última foto em 2008: ele sorrindo na frente da cúpula, com a legenda <em>"Sonho realizado"</em>.</p>
+<p>Nos comentários, uma moça tinha escrito em 2010: <em>"Volta pra gente, irmão."</em></p>
+<p>O nome dela era Débora Lins. O perfil estava ativo e mostrava uma professora de Belo Horizonte, com fotos de alunos e de um cachorro. Escrevi e apaguei a mensagem várias vezes, até mandar só isto:</p>
+<p><em>"Oi, Débora. Meu nome é Tiago. Trabalho no mesmo observatório onde o Mateus trabalhou. Achei algo que ele deixou. Preciso falar com você."</em></p>
+<p>Ela leu em menos de um minuto. Ficou digitando, parou, digitou de novo. Vinte minutos depois, chegou a resposta:</p>
+<p><em>"Ele está vivo."</em></p>
+<p>Meu café esfriou enquanto ela contava.</p>
+<p>Em 2009, a família recebeu uma ligação do observatório dizendo que o Mateus tinha sofrido um "colapso nervoso". Uma semana depois, ele desembarcou em Confins acompanhado de um padre, que entregou o rapaz aos pais, deixou um envelope com dinheiro e foi embora no mesmo voo.</p>
+<p>Desde então, o Mateus não falava. Morava numa clínica nos arredores de Belo Horizonte. Passava os dias desenhando, e sempre a mesma coisa: um círculo preto, pintado até rasgar o papel.</p>
+<p><em>"Os médicos dizem que é trauma"</em>, ela escreveu. <em>"Mas tem uma coisa que eu nunca contei pra ninguém, porque iam achar que eu também enlouqueci."</em></p>
+<p><em>"Pode contar."</em></p>
+<p><em>"Há duas semanas, ele voltou a falar. Uma palavra só, repetida o dia inteiro. A enfermeira anotou achando que era o nome de algum parente. Tiago."</em></p>
+<p>Senti o chão da lanchonete inclinar.</p>
+<p><em>"Eu nunca falei com você antes"</em>, ela continuou. <em>"Como ele sabia?"</em></p>
+<p>Antes que eu respondesse, chegou um áudio. Ela explicou que tinha gravado na visita de ontem, sem saber por quê.</p>
+<p>Coloquei o fone e apertei o play. Primeiro, barulho de corredor de hospital, passos, uma televisão ligada. Depois, uma voz rouca, de alguém que esqueceu como se fala:</p>
+<p><em>"Diga ao Tiago... que eu menti no caderno."</em></p>
+<p>Uma pausa longa. Uma respiração.</p>
+<p><em>"Eu não recusei. Eu olhei."</em></p>
+<p>O áudio terminava ali.</p>
+<p>Fiquei parado, com o fone no ouvido, olhando pela janela da lanchonete. Lá no alto, entre os pinheiros, a cúpula branca brilhava ao sol do meio-dia.</p>
+<p>Pela primeira vez, entendi o que me dava mais medo. Não era o ponto escuro, nem os padres, nem a noite marcada. Era não saber se o caderno do Mateus tinha sido escrito para me salvar ou para me levar até ali.</p>
+<h2>6. O Que o Mateus Viu</h2>
+<p>Contei aos padres que minha mãe tinha sido internada às pressas em São Paulo. Era mentira, e eu menti mal. O padre Anselmo me ouviu em silêncio, pôs a mão no meu ombro e disse:</p>
+<p>— Vá cuidar da família, Tiago. Família é sagrada. — Ele apertou meu ombro de leve. — Você volta a tempo.</p>
+<p>Não era uma pergunta.</p>
+<p>Dois voos e quase um dia inteiro depois, desembarquei em Belo Horizonte. A Débora me esperava no aeroporto: uns quarenta anos, cabelo preso, olhos cansados de quem dormiu pouco nos últimos dezessete anos. Ela me abraçou como se me conhecesse.</p>
+<p>— Ele está agitado desde ontem — disse, no carro. — Os enfermeiros falam que ele passou a noite olhando para a porta.</p>
+<p>A clínica ficava num sítio na saída da cidade, com muro branco e jardim bem cuidado. O Mateus estava numa sala com janela para o pomar, sentado diante de uma mesa coberta de folhas pretas. Tinha quarenta e poucos anos, mas parecia mais velho. O cabelo estava grisalho, e os óculos eram os mesmos da foto da ficha, remendados com fita.</p>
+<p>Quando entrei, ele largou o lápis.</p>
+<p>— Tiago.</p>
+<p>A Débora levou a mão à boca. Era a primeira vez que ele dizia um nome olhando para alguém.</p>
+<p>Sentei na frente dele. Tinha ensaiado mil perguntas no avião e, na hora, só consegui fazer uma:</p>
+<p>— O que é aquilo, Mateus?</p>
+<p>Ele demorou a responder, como quem procura palavras numa língua esquecida.</p>
+<p>— Não é um planeta. Não é um anjo. Não é um demônio. — Ele bateu o dedo devagar no círculo preto da folha. — É uma fome.</p>
+<p>— Fome de quê?</p>
+<p>— De ser visto. — Os olhos dele se encheram de água. — Lá fora, ele quase não existe. Precisa que alguém daqui olhe e aceite. Aí ele passa a existir aqui também.</p>
+<p>Lembrei na hora de um livro do Carl Sagan, o do dragão invisível na garagem, mas ao contrário: uma coisa que só se torna real quando alguém acredita.</p>
+<p>— Por que um leigo? Por que não um dos padres?</p>
+<p>Ele deu um sorriso triste.</p>
+<p>— Porque eles já acreditam. Fé de quem já acredita não abre a porta. Tem que ser alguém de fora. Alguém que duvida e, mesmo assim, olha.</p>
+<p>Senti um frio na espinha. Era exatamente o que eu era.</p>
+<p>— E você olhou.</p>
+<p>— Olhei. — A voz dele falhou. — Mas não aceitei. Ele entrou só pela metade. A outra metade ficou presa do lado de lá, e eu fiquei preso no meio. Dezessete anos segurando a porta, Tiago. — Ele apertou minha mão com uma força que não combinava com o corpo magro. — Agora ele vem inteiro. E a porta é você.</p>
+<p>— Como eu impeço?</p>
+<p>Ele puxou uma folha do fundo da pilha. Não era um círculo. Era um desenho a lápis, firme e detalhado, da planta do observatório. Embaixo da cúpula, havia uma sala que eu nunca tinha visto, ligada por uma escada em espiral. No meio dela, ele tinha desenhado uma segunda lente, menor, apontada para baixo.</p>
+<p>— A lente Lúcifer tem um par — sussurrou. — Os padres acham que ela serve para guiar ele até aqui. Não é. Ela serve para fechar. O Ignácio sabe. O Anselmo, não.</p>
+<p>— Então os padres não estão todos do mesmo lado?</p>
+<p>Ele não respondeu. Soltou minha mão, voltou a pegar o lápis e recomeçou a pintar um círculo preto, como se eu já não estivesse ali.</p>
+<p>Na saída, a Débora me acompanhou até o portão sem dizer nada. Eu ia agradecer quando meu celular vibrou. Era uma mensagem de um número dos Estados Unidos, sem nome:</p>
+<p><em>"Espero que sua mãe melhore. Mande lembranças ao Mateus. — A."</em></p>
+<p>Faltavam seis dias.</p>
+<h2>7. A Segunda Lente</h2>
+<p>Voltei ao Monte Graham numa tarde de vento forte. O padre Anselmo me recebeu no estacionamento, com o mesmo sorriso de sempre.</p>
+<p>— E sua mãe, Tiago?</p>
+<p>— Melhorou, padre. Obrigado pela mensagem.</p>
+<p>Ele sustentou meu olhar por um segundo a mais e riu baixinho, como quem aprova um aluno esperto.</p>
+<p>— Família é sagrada — repetiu, e voltou para dentro.</p>
+<p>Naquela noite, estudei a planta que o Mateus desenhou. A escada em espiral começava atrás do altar da capela. Eu tinha ajudado na missa várias vezes e nunca tinha reparado em nada ali, a não ser uma tapeçaria velha com a imagem de uma estrela caindo do céu.</p>
+<p>Esperei todos dormirem. Às três da manhã, entrei na capela com a lanterna do celular. Atrás da tapeçaria havia uma porta de madeira escura, sem maçaneta, só com um buraco de fechadura em forma de estrela.</p>
+<p>— Ela não abre com força.</p>
+<p>Quase deixei o celular cair. O padre Ignácio estava sentado no último banco, no escuro, como se estivesse ali desde sempre. Tirou do bolso uma chave de ferro, comprida, com a ponta em forma de estrela.</p>
+<p>— O Mateus mandou lembranças — eu disse, tentando parecer calmo.</p>
+<p>— Eu sei. — Ele se levantou devagar, apoiado no banco. — Ele me escreve todo ano, no dia do meu aniversário. Um círculo preto, sem palavra nenhuma. É o jeito dele de dizer que ainda está segurando a porta.</p>
+<p>Ele abriu a porta, e descemos. A escada de pedra rodava para baixo, úmida e fria. Contei cento e doze degraus. Lá embaixo, havia uma sala redonda, cavada na rocha do monte, exatamente embaixo da cúpula.</p>
+<p>No centro, apontada para o chão, estava a segunda lente. Era menor que a Lúcifer, de vidro escuro, quase preto. Na base de bronze, uma inscrição gasta: <strong>PHOSPHORUS</strong>.</p>
+<p>— Hesperus e Phosphorus — murmurei. — A estrela da tarde e a da manhã. A mesma coisa dos dois lados da noite.</p>
+<p>— Duas portas para a mesma passagem — disse o Ignácio. — Lá em cima, a Lúcifer mostra o caminho para ele chegar. Aqui embaixo, a Phosphorus mostra o caminho para ele voltar.</p>
+<p>— Então o senhor está do meu lado.</p>
+<p>Ele demorou a responder. Na luz da lanterna, parecia muito velho e muito cansado.</p>
+<p>— Esta Ordem se dividiu há quatrocentos anos, Tiago. Metade acredita que aquilo é a luz prometida, a salvação que vem do céu. A outra metade acredita que é a fome mais antiga que existe. O Anselmo é da primeira metade. Eu fui criado na segunda.</p>
+<p>— Foi criado?</p>
+<p>— Fui. — Ele passou a mão na base da lente. — Mas, depois de cinquenta anos olhando para o escuro, já não tenho certeza de qual metade está certa.</p>
+<p>Senti o estômago gelar.</p>
+<p>— Como funciona a lente?</p>
+<p>— Na noite marcada, ele atravessa por inteiro, pela Lúcifer. Por um instante, existe dos dois lados ao mesmo tempo. Nesse instante, a testemunha olha por esta lente aqui embaixo, e ele é empurrado de volta. Mas a testemunha vai junto, para o outro lado.</p>
+<p>— Foi isso que aconteceu com o Mateus?</p>
+<p>— O Mateus olhou pela Lúcifer e hesitou. Não aceitou, mas também não desceu até aqui. Ficou no meio do caminho. — Ele baixou os olhos. — E eu também hesitei, Tiago. Tinha esta chave no bolso naquela noite e não desci com ele. Pago por isso há dezessete anos. — Então me encarou. — Você vai ter que escolher, Tiago. Para qual das duas lentes olhar. E nenhum de nós vai poder dizer qual é a certa.</p>
+<p>Subimos em silêncio. Na porta da capela, ele trancou tudo e me entregou a chave de ferro.</p>
+<p>— Guarde. O Anselmo não sabe que ela existe.</p>
+<p>Voltei para o quarto com a chave apertada na mão. Em cima do meu travesseiro, alguém tinha deixado uma folha de papel com um círculo preto pintado até rasgar.</p>
+<p>Embaixo, com uma letra que eu não conhecia, estava escrito:</p>
+<p><em>"Faltam três dias. Ele se apressou desde que você voltou."</em></p>
+<h2>8. A Zeladora</h2>
+<p>Não dormi. Fiquei sentado na cama com a folha nas mãos, comparando a letra com tudo o que eu conhecia: a assinatura do Anselmo nas planilhas, as anotações do Ignácio nos livros da biblioteca, as fichas dos outros três padres. Não batia com nenhuma.</p>
+<p>De manhã, prestei atenção em quem eu nunca prestava: as pessoas que limpavam, cozinhavam e consertavam. No observatório, só havia uma.</p>
+<p>Elena tinha uns sessenta anos, cabelo grisalho trançado e mãos fortes. Subia o monte todo dia às seis numa caminhonete velha e descia às quatro. Varria, lavava, cozinhava a sopa que o padre Ignácio servia. Em três semanas, eu nunca tinha ouvido a voz dela. Os padres falavam na frente dela como se ela fosse um móvel.</p>
+<p>Encontrei a Elena nos fundos, estendendo roupa. Mostrei a folha sem dizer nada.</p>
+<p>Ela olhou para os lados, pegou o cesto vazio e fez sinal para eu segui-la até a caminhonete.</p>
+<p>— Você foi ver o rapaz de Minas — disse, num inglês arrastado, misturado com espanhol. — Eu vi pela janela da cozinha, no dia em que você voltou. O céu mudou.</p>
+<p>— Mudou como?</p>
+<p>— O escuro chegou mais perto. Quando uma testemunha procura a outra, ele sente. Vocês dois juntos são uma porta maior.</p>
+<p>Senti culpa como um soco no estômago. Eu tinha ido buscar respostas e acabei apressando tudo.</p>
+<p>— Quem é você, Elena?</p>
+<p>Ela olhou para o topo do monte, onde a cúpula brilhava.</p>
+<p>— Meu povo é apache, de San Carlos, do outro lado do vale. Este monte é sagrado para nós desde antes de qualquer padre chegar. A gente chama de <em>Dził Nchaa Si'an</em>, a Montanha Grande Sentada. Quando construíram os telescópios aqui, meu povo protestou. Disseram que era só religião de índio, sem importância.</p>
+<p>Ela abriu o porta-luvas e tirou um saquinho de couro, amarrado com uma tira.</p>
+<p>— Minha avó contava que, de tempos em tempos, vem uma fome do céu. Uma coisa que quer ser vista. O monte foi posto aqui para ficar no caminho, como uma tampa. Os padres acham que o monte é o lugar para observar. Não é. É o lugar para segurar.</p>
+<p>— E por que a senhora trabalha para eles?</p>
+<p>— Para vigiar quem vigia. — Ela deu um sorriso curto. — Trinta e um anos varrendo o chão. Ninguém presta atenção em quem varre.</p>
+<p>Ela me entregou o saquinho. Dentro havia pó de pedra, amarelo, com um cheiro de terra molhada.</p>
+<p>— Pólen e pedra do monte. Na noite marcada, passe nos olhos antes de subir.</p>
+<p>— Para quê?</p>
+<p>— Para ver sem ser visto. Ele precisa que você aceite. Mas também precisa enxergar você.</p>
+<p>Eu ia agradecer quando ela segurou meu braço com força, olhando por cima do meu ombro para a janela da sala do padre Anselmo.</p>
+<p>— Mais uma coisa, menino. Você leu a lista. A lista das testemunhas.</p>
+<p>— Li.</p>
+<p>— Olhe o ano de 1983.</p>
+<p>Naquela noite, abri de novo a pasta Hesperus. Desci a lista até os anos 80. Em 1983, havia um nome que eu tinha lido sem prestar atenção, porque não significava nada para mim na época:</p>
+<p><em>Anselmo Ruiz Varela. Leigo. Natural de Granada, Espanha. Testis.</em></p>
+<p>Ele tinha olhado, aceitou, e depois virou padre.</p>
+<p>Lembrei do sorriso dele, que nunca chegava aos olhos. Agora eu entendia. Talvez não houvesse mais ninguém por trás deles para sorrir.</p>
+<p>Faltavam dois dias.</p>
+<h2>9. Adventus</h2>
+<p>O dia da noite marcada amanheceu limpo, sem uma nuvem. Os padres não trabalharam. Passaram a manhã em jejum, na capela, e a tarde em silêncio, cada um no seu quarto. O observatório parecia prender a respiração.</p>
+<p>Elena subiu o monte como sempre, às seis. Às quatro, não desceu. Ficou sentada na caminhonete, de vidros fechados, olhando o céu.</p>
+<p>Às onze da noite, o padre Anselmo bateu na minha porta.</p>
+<p>— Está na hora, Tiago.</p>
+<p>Antes de abrir, passei o pó do saquinho de couro nas pálpebras, como a Elena tinha ensinado. Ardeu por um segundo e depois esfriou, como água de mina.</p>
+<p>Subimos até a cúpula. Os cinco padres estavam lá, de batina preta, em círculo em volta da Lúcifer. O Ignácio estava no fundo, de cabeça baixa. Não olhou para mim. A chave de ferro pesava no meu bolso.</p>
+<p>A cúpula se abriu com um ronco de metal. O céu do Arizona estava cheio de estrelas, mais estrelas do que eu jamais tinha visto. No meio delas, havia um buraco.</p>
+<p>Não era mais um ponto. Era um disco negro, do tamanho da lua cheia, e as estrelas em volta pareciam se curvar na direção dele, como água escorrendo para um ralo.</p>
+<p>— Hoje ele termina a travessia — disse o Anselmo, com uma voz que não parecia mais a dele. — Hoje alguém de fora o vê por inteiro e diz sim. E ele existe aqui, como existe lá.</p>
+<p>Ele me levou até a ocular e pôs a mão na minha nuca, com uma delicadeza horrível.</p>
+<p>— Olhe, Tiago.</p>
+<p>Eu olhei.</p>
+<p>Dentro do escuro, havia mais escuro. Camadas e camadas, como poço dentro de poço. E então o escuro se abriu, devagar, como um olho acordando, igualzinho ao vídeo de 2009.</p>
+<p>Senti a fome dele. Não era raiva nem maldade. Era uma solidão enorme, de algo que existe há tanto tempo sem ser visto que quase deixou de existir. E ele me procurava. Varria o observatório com aquele olho, procurando quem estava olhando.</p>
+<p>Mas não me encontrou.</p>
+<p>O pó ardeu de novo nos meus olhos. Eu via o olho, mas o olho não me via. Ele passou por mim como se eu fosse parte da parede e parou em outra pessoa da sala, alguém que ele já conhecia.</p>
+<p>O Anselmo.</p>
+<p>O padre soltou minha nuca e deu dois passos para trás. Os olhos dele estavam completamente pretos, sem branco nenhum. Ele abriu a boca, e a voz que saiu falava em muitas línguas ao mesmo tempo.</p>
+<p>— Eu já estou aqui. Metade de mim está aqui há quarenta e três anos. Só falta abrir a porta toda.</p>
+<p>Os padres caíram de joelhos. Menos o Ignácio, que me olhou pela primeira vez naquela noite e gritou:</p>
+<p>— Agora, Tiago! Desce!</p>
+<p>Corri. Atravessei a capela, arranquei a tapeçaria e enfiei a chave em forma de estrela na fechadura. Desci os cento e doze degraus quase caindo, com a lanterna do celular tremendo na mão.</p>
+<p>A Phosphorus estava lá embaixo, apontada para o chão, para dentro do monte. Pela primeira vez, ela brilhava. No vidro escuro, eu via o mesmo olho lá do céu, mas do outro lado, como num espelho.</p>
+<p>Quem olhasse ali iria junto. Era a regra.</p>
+<p>Ouvi passos na escada. Não eram passos de gente correndo, eram calmos. O Anselmo desceu os últimos degraus com os olhos pretos e o sorriso de sempre.</p>
+<p>— Você não precisa fazer isso, Tiago. Ninguém precisa ir. Basta dizer sim. Basta me ver.</p>
+<p>Eu me aproximei da lente. Minhas pernas tremiam. Pensei na minha mãe, no interior de São Paulo. Pensei no Mateus pintando círculos por dezessete anos. Pensei que, se eu fosse, pelo menos ninguém mais viria depois de mim.</p>
+<p>Foi aí que vi o rosto do Anselmo mudar.</p>
+<p>Por um segundo, só um, os olhos dele clarearam. Ficaram castanhos, úmidos, assustados. Era o rapaz de Granada, de 1983, que tinha olhado e aceitado e ficou preso lá dentro, quarenta e três anos, vendo tudo sem poder fazer nada.</p>
+<p>— A testemunha... é quem aceitou — ele sussurrou, com a própria voz, fraca. — Não é você, menino. Sou eu. Sempre fui eu.</p>
+<p>Ele me empurrou para o lado e olhou pela Phosphorus.</p>
+<p>Não houve barulho nem luz, só um vento que soprou para dentro do vidro, como se a sala inteira respirasse fundo. O Anselmo ficou parado, olhando, e então simplesmente não estava mais ali. A batina caiu dobrada no chão de pedra.</p>
+<p>Lá em cima, ouvi os padres gritando. Subi correndo. Pela abertura da cúpula, o disco negro encolhia, encolhia, até virar um ponto, e o ponto sumiu. As estrelas voltaram para o lugar, como se nada tivesse acontecido.</p>
+<p>O Ignácio estava sentado no chão, chorando baixinho.</p>
+<p>— Ele foi para casa — disse. — Pela primeira vez em quarenta e três anos, foi para algum lugar por vontade própria.</p>
+<h2>Epílogo</h2>
+<p>Dois meses depois, eu estava de volta ao interior de São Paulo, dando aula de ciências numa escola estadual.</p>
+<p>A Débora me mandou um vídeo. O Mateus, no jardim da clínica, de barba feita, olhando para a câmera:</p>
+<p>— Oi, Tiago. A porta fechou. Obrigado.</p>
+<p>Era a primeira frase inteira dele em dezessete anos.</p>
+<p>Às vezes, em noites limpas, levo meus alunos para olhar o céu no campo de futebol. Eles apontam as estrelas, e eu ensino os nomes. Nunca falo do Monte Graham.</p>
+<p>Mas há uma coisa que não contei a ninguém.</p>
+<p>Desde aquela noite, quando me olho no espelho, bem no canto do olho esquerdo, vejo um pontinho escuro. Pequeno, menor que um grão de areia.</p>
+<p>O oftalmologista diz que não é nada.</p>
+<p>Ele não cresce. Ainda.</p>
+<p><strong>Fim.</strong></p>
+</article><p><a href="../">← Biblioteca</a></p></main><script>
+(()=>{'use strict';const story=document.getElementById('story'),stage=document.getElementById('bookstage'),paper=document.getElementById('paper'),counter=document.getElementById('pageCount');let font=18,pages=[],index=0,mode='scroll',busy=false,paperTheme='yellow';const key='ul-leitura-'+location.pathname;try{const saved=JSON.parse(localStorage.getItem(key)||'{}');if(saved.font>=14&&saved.font<=30)font=saved.font;if(saved.mode==='book')mode='book';if(['white','yellow','black'].includes(saved.paperTheme))paperTheme=saved.paperTheme;index=Number.isInteger(saved.index)?saved.index:0}catch(e){}function persist(){try{localStorage.setItem(key,JSON.stringify({font,mode,index,paperTheme}))}catch(e){}}function fit(){const pageHeight=Math.round(stage.clientWidth*Math.SQRT2);stage.style.setProperty('--book-page-height',pageHeight+'px');const measure=document.createElement('div');measure.className='paper';measure.style.cssText='position:absolute;visibility:hidden;width:'+stage.clientWidth+'px;box-sizing:border-box;font-size:'+font+'px;line-height:1.7;min-height:0;height:auto;max-height:none;';document.body.appendChild(measure);const maxHeight=pageHeight-2;const source=Array.from(story.querySelectorAll('p,h2'));const result=[];let chunks=[];function flush(){if(chunks.length){result.push(chunks.join(''));chunks=[];measure.innerHTML=''}}function add(html){measure.innerHTML=chunks.join('')+html;if(measure.scrollHeight>maxHeight&&chunks.length){flush();measure.innerHTML=html}chunks.push(html)}for(const p of source){if(p.tagName==='H2'||p.classList.contains('story-credit')||p.classList.contains('scene-break')){if(p.tagName==='H2'&&chunks.some(c=>!c.includes('story-credit')))flush();add(p.outerHTML);continue}const words=p.textContent.trim().split(/\s+/);let part=[];for(const word of words){part.push(word);const candidate='<p>'+escapeHTML(part.join(' '))+'</p>';measure.innerHTML=chunks.join('')+candidate;if(measure.scrollHeight>maxHeight&&part.length>1){part.pop();add('<p>'+escapeHTML(part.join(' '))+'</p>');part=[word]}}if(part.length)add('<p>'+escapeHTML(part.join(' '))+'</p>')}flush();measure.remove();pages=result.length?result:['<p>Texto indisponível.</p>'];index=Math.min(Math.max(0,index),pages.length-1)}function escapeHTML(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}function render(dir=0){if(mode!=='book')return;paper.style.fontSize=font+'px';paper.style.lineHeight='1.7';paper.innerHTML=pages[index];counter.textContent='Página '+(index+1)+' de '+pages.length;document.getElementById('prevPage').disabled=index===0;document.getElementById('nextPage').disabled=index===pages.length-1;paper.classList.remove('turn-next','turn-prev');void paper.offsetWidth;if(dir)paper.classList.add(dir>0?'turn-next':'turn-prev');persist()}function setMode(m){mode=m;document.body.classList.toggle('bookmode',m==='book');document.getElementById('scrollMode').setAttribute('aria-pressed',String(m==='scroll'));document.getElementById('bookMode').setAttribute('aria-pressed',String(m==='book'));if(m==='book'){fit();render()}else{story.style.fontSize=font+'px';}persist()}function go(delta){if(busy||mode!=='book')return;const next=index+delta;if(next<0||next>=pages.length)return;busy=true;const previous=pages[index];index=next;render(0);const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;const leaf=document.createElement('div');leaf.className='paper-turner '+(delta>0?'turn-forward':'turn-backward');leaf.innerHTML='<div class="face front"></div><div class="face back"></div>';leaf.querySelector('.front').innerHTML=previous;leaf.querySelector('.back').innerHTML=pages[index];leaf.style.fontSize=font+'px';leaf.style.lineHeight='1.7';paper.appendChild(leaf);const finish=()=>{leaf.remove();busy=false;persist()};if(reduce){finish();return}leaf.addEventListener('animationend',finish,{once:true});setTimeout(()=>{if(busy)finish()},1100)}function setPaperTheme(t){if(!['white','yellow','black'].includes(t))return;paperTheme=t;document.body.dataset.paper=t;document.querySelectorAll('[data-theme]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.theme===t)));persist()}function resizeFont(d){font=Math.min(30,Math.max(14,font+d));story.style.fontSize=font+'px';if(mode==='book'){fit();render()}persist()}document.querySelectorAll('[data-theme]').forEach(b=>b.addEventListener('click',()=>setPaperTheme(b.dataset.theme)));setPaperTheme(paperTheme);document.getElementById('scrollMode').onclick=()=>setMode('scroll');document.getElementById('bookMode').onclick=()=>setMode('book');document.getElementById('prevPage').onclick=()=>go(-1);document.getElementById('nextPage').onclick=()=>go(1);document.getElementById('minusFont').onclick=()=>resizeFont(-1);document.getElementById('plusFont').onclick=()=>resizeFont(1);let x=0,y=0;stage.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});stage.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*1.3)go(dx<0?1:-1)},{passive:true});document.addEventListener('keydown',e=>{if(mode==='book'&&['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();go(e.key==='ArrowRight'?1:-1)}});let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(mode==='book'){fit();render()}},250)});story.style.fontSize=font+'px';setMode(mode);
+})();
+</script></body></html>
