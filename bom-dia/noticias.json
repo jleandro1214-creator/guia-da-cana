@@ -1,210 +1,198 @@
 {
- "gerado": "2026-12-08T22:52:27-03:00",
+ "gerado": "2026-12-09T22:58:00-03:00",
  "assuntos": {
   "cana": [
    {
-    "titulo": "Venda de etanol hidratado é a menor desde julho",
-    "resumo": "Na primeira semana de dezembro, os negócios em São Paulo ficaram lentos por causa da dúvida sobre o PIS e a Cofins do combustível. Já o açúcar cristal subiu 1,35% no mês, com menos oferta e chuva, segundo o Cepea.",
-    "fonte": "Canal Rural",
-    "link": "https://www.canalrural.com.br/etanol-acucar/demanda-por-etanol-cai-em-meio-a-incertezas-sobre-tributacao-enquanto-acucar-tem-alta-no-preco/"
+    "titulo": "Brasil tenta reverter nova taxa dos EUA sobre açúcar",
+    "resumo": "O governo negocia com os Estados Unidos para barrar a proposta de mais tributação sobre o açúcar brasileiro e de 10% a mais sobre aviões. O prazo para enviar comentários vai até 30 de dezembro.",
+    "fonte": "NovaCana",
+    "link": "https://novacana.com/noticias/negociacoes-do-tarifaco-buscam-reverter-taxas-sobre-aeronaves-e-acucar"
    },
    {
-    "titulo": "Açúcar cai de novo na bolsa de Nova York",
-    "resumo": "O contrato para março fechou a terça-feira em 17,58 centavos de dólar por libra-peso, baixa de 0,22%. Pesaram o real mais fraco e a venda de posições por investidores.",
-    "fonte": "Safras & Mercado",
-    "link": "https://safras.com.br/acucar-volta-a-cair-em-ny-com-real-fraco-e-liquidacao-de-posicoes-compradas/"
+    "titulo": "Citi prevê açúcar mais caro em 2027",
+    "resumo": "O banco Citi projeta alta de 38% no preço médio do açúcar no ano que vem. O milho também deve subir, segundo a previsão.",
+    "fonte": "NovaCana",
+    "link": "https://www.novacana.com/noticias/citi-preve-alta-de-38-no-preco-medio-do-acucar-em-2027-milho-tambem-deve-subir"
    },
    {
-    "titulo": "Comissão aprova etanol na frota pública federal",
-    "resumo": "O projeto obriga os veículos do governo federal a usar etanol e outros combustíveis renováveis, menos os das Forças Armadas e da segurança pública. O texto ainda passa por outras quatro comissões da Câmara.",
+    "titulo": "Raízen atrai compradores para usinas de açúcar e etanol",
+    "resumo": "A Raízen deve se dividir em duas empresas em 2027, e até a área de usinas desperta interesse de grandes investidores. A empresa espera moer entre 55 e 57 milhões de toneladas nesta safra, bem abaixo da sua capacidade.",
+    "fonte": "InvestNews",
+    "link": "https://investnews.com.br/negocios/raizen-interesse-negocio-agricola/"
+   },
+   {
+    "titulo": "Chuva atrasa colheita, mas etanol cresce em Mato Grosso do Sul",
+    "resumo": "A produção de etanol no estado subiu 4,9% na safra, enquanto a de açúcar caiu 28%, segundo a Biosul. Choveu bem acima da média, e várias usinas devem continuar moendo depois do fim do ano.",
+    "fonte": "Hoje Cidades",
+    "link": "https://hojecidades.com.br/producao-etanol-ms-cresce-chuva-atrasa-colheita-cana/"
+   },
+   {
+    "titulo": "Usina Pitangueiras espera moagem recorde",
+    "resumo": "A usina, no interior paulista, prevê processar 4,1 milhões de toneladas de cana, o maior volume da sua história.",
     "fonte": "Canaoeste",
-    "link": "https://canaoeste.com.br/noticias/uso-de-etanol-na-frota-publica-federal-avanca-na-camara/"
-   },
-   {
-    "titulo": "Etanol de cana ganha referência mundial para uso em navios",
-    "resumo": "A Organização Marítima Internacional aprovou um valor inicial de emissões para o etanol de cana, numa proposta levada pelo Brasil. As regras para a navegação devem começar a valer em 2029.",
-    "fonte": "Canaoeste",
-    "link": "https://canaoeste.com.br/noticias/imo-abre-caminho-para-expansao-do-etanol-brasileiro-na-navegacao/"
-   },
-   {
-    "titulo": "Embrapa estuda o futuro da cana até 2050",
-    "resumo": "O trabalho aponta dois desafios: a concorrência do etanol de milho e a perda de áreas boas para a cana por causa do clima. Entre as novas fontes de renda estão o biometano e o combustível de avião.",
-    "fonte": "Revista de Agronegócios",
-    "link": "https://revistadeagronegocios.com.br/etanol-milho-clima-lideranca-cana/"
+    "link": "https://canaoeste.com.br/noticias/usina-pitangueiras-preve-moagem-recorde-de-41-milhoes-de-toneladas/"
    }
   ],
   "politica": [
    {
-    "titulo": "Câmara acelera votação do pacote fiscal",
-    "resumo": "A urgência do projeto passou por 318 votos a 153, e a votação do texto está prevista para esta quarta. A proposta aumenta tributos de grandes empresas de tecnologia e de bancos; a oposição critica a alta de impostos.",
-    "fonte": "O Tempo",
-    "link": "https://www.otempo.com.br/politica/congresso/2026/12/8/camara-aprova-urgencia-de-projeto-do-pacote-fiscal-do-governo"
+    "titulo": "Câmara aprova projeto que taxa big techs e bancos",
+    "resumo": "Os deputados aprovaram por 361 votos a 122 o projeto do pacote fiscal que cria uma contribuição sobre serviços digitais. O texto agora vai para o Senado.",
+    "fonte": "Atlas Público",
+    "link": "https://atlaspublico.com.br/camara/noticias/camara-aprova-substitutivo-ao-pl-6-155-2026-sobre-109537"
    },
    {
-    "titulo": "Governo e Congresso fecham acordo sobre emendas",
-    "resumo": "O corte proposto nas emendas parlamentares cairia de 17,2 bilhões para 10,8 bilhões de reais, só nas emendas de bancada. A previsão é que o Senado vote nesta quarta a PEC que trata dos gastos.",
-    "fonte": "Agenda do Poder",
-    "link": "https://agendadopoder.com.br/congresso-e-governo-fecham-acordo-para-reduzir-corte-em-emendas-a-r-108-bi/"
+    "titulo": "Senado tinha na pauta PEC de corte de gastos",
+    "resumo": "A proposta prevê economia de cerca de 78 bilhões de reais em 2027. Um acordo entre governo e Congresso reduziu o corte nas emendas de bancada.",
+    "fonte": "Gazeta do Povo",
+    "link": "https://www.gazetadopovo.com.br/republica/senado-camara-devem-votar-ajuste-fiscal-lula-nesta-quarta-feira/"
    },
    {
-    "titulo": "Comissão aprova maioridade penal aos 16 anos",
-    "resumo": "A proposta passou por 22 votos a 7 em comissão especial da Câmara e prevê que jovens de 16 e 17 anos cumpram pena separados dos adultos. Ainda faltam dois turnos de votação no plenário da Câmara.",
-    "fonte": "Agenda do Poder",
-    "link": "https://agendadopoder.com.br/comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos/"
+    "titulo": "Comissão do Senado acaba com prazo para punir estupro e feminicídio",
+    "resumo": "A Comissão de Constituição e Justiça aprovou por 14 a 0 o projeto que torna esses crimes imprescritíveis. Se não houver recurso, o texto segue para a Câmara.",
+    "fonte": "Rondoniaovivo",
+    "link": "https://www.rondoniaovivo.com/noticia/brasilemundo/2026/12/09/projeto-de-lei-senado-aprova-projeto-que-acaba-com-prazo-para-punir-abuso-e-feminicidio.html"
    },
    {
-    "titulo": "Senado aumenta pena por celular em presídio",
-    "resumo": "Quem facilitar a entrada de celulares nas prisões poderá pegar de 4 a 6 anos de reclusão. O projeto foi aprovado e segue para a sanção do presidente.",
-    "fonte": "NX1, com Agência Senado",
-    "link": "https://nx1.com.br/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios/"
-   },
-   {
-    "titulo": "Centrão pode ter até 11 ministérios em 2027",
-    "resumo": "A divisão ainda está em negociação, segundo apuração da CNN Brasil. Até terça-feira, só dois nomes do novo governo Lula eram oficiais: Luiz Carlos Trabuco, na Fazenda, e Geraldo Alckmin, na Segurança Pública.",
-    "fonte": "InfoMoney",
-    "link": "https://www.infomoney.com.br/politica/lula-enfrenta-pressao-do-pt-mas-centrao-deve-ficar-com-11-ministerios-em-2027/"
+    "titulo": "TSE aprova contas de campanha de Lula e Alckmin",
+    "resumo": "O tribunal aprovou as contas por unanimidade e confirmou o resultado do segundo turno. Lula cancelou um evento para poupar a voz antes da diplomação, marcada para quinta-feira.",
+    "fonte": "TV Sim Brasil",
+    "link": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/09/lula-cancela-agenda-evita-discursos-rouquidao"
    }
   ],
   "tecnologia": [
    {
-    "titulo": "WhatsApp testa inteligência artificial para limpar prints",
-    "resumo": "A ferramenta procura capturas de tela guardadas no celular e ajuda a liberar espaço, mas é a pessoa quem escolhe o que apagar. Ainda não há data de lançamento.",
+    "titulo": "ANPD define regras para checar idade nas redes sociais",
+    "resumo": "A autoridade de dados publicou um guia dizendo que só declarar a idade ou mostrar um documento não basta. As plataformas têm até março de 2027 para se adaptar.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/anpd-define-regras-para-redes-sociais-verificarem-a-idade-de-seus-usuarios"
+   },
+   {
+    "titulo": "ChatGPT testa anúncios com robôs de marcas no Brasil",
+    "resumo": "Usuários adultos das versões gratuitas podem conversar com assistentes de sete empresas, como Magazine Luiza e Volkswagen. A OpenAI diz que as marcas não veem as conversas individuais.",
     "fonte": "Canaltech",
-    "link": "https://canaltech.com.br/apps/whatsapp-testa-ferramenta-com-ia-para-apagar-prints-e-liberar-espaco-no-celular/"
+    "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil"
    },
    {
-    "titulo": "Google lança nova versão do seu criador de imagens",
-    "resumo": "O Nano Banana 3 permite mudar objetos, cores e textos de uma imagem com mais precisão. Também remove o fundo sem mexer no resto da foto.",
+    "titulo": "Assinatura digital do gov.br bate recorde",
+    "resumo": "Foram 300 milhões de documentos assinados em 2026, cerca de 40% a mais que no ano passado. O serviço é gratuito para contas prata ou ouro.",
     "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/google-lanca-nano-banana-3-ia-que-tambem-edita-imagens/"
+    "link": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/assinatura-gov-br-ja-chega-a-300-milhoes-de-documentos-em-2026"
    },
    {
-    "titulo": "Microsoft pede limite a inteligências artificiais perigosas",
-    "resumo": "O presidente da empresa, Brad Smith, sugeriu que os Estados Unidos avaliem proibir empresas privadas de ter os sistemas de maior risco. Parte dessas pesquisas iria para laboratórios do governo.",
+    "titulo": "ChatGPT foi o app mais baixado no iPhone em 2026",
+    "resumo": "A Apple divulgou seu ranking anual nos Estados Unidos, com o ChatGPT à frente do Gemini, do TikTok e do WhatsApp.",
     "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/microsoft-sugere-proibir-empresas-privadas-de-ter-ias-perigosas"
+    "link": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/apple-revela-os-aplicativos-mais-baixados-de-2026-veja-o-ranking"
    },
    {
-    "titulo": "Empresas chinesas hesitam em abrir suas inteligências artificiais",
-    "resumo": "A MiniMax adiou a publicação do seu modelo mais novo por medo de riscos à segurança da internet. A DeepSeek também avalia deixar de abrir os modelos mais avançados.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/empresas-chinesas-recuam-na-abertura-de-modelos-avancados-de-ia"
-   },
-   {
-    "titulo": "Mundo deve ganhar 89 milhões de empregos até 2032",
-    "resumo": "O Fórum Econômico Mundial prevê 217 milhões de vagas criadas e 128 milhões eliminadas. Cerca de 64% dos trabalhadores vão precisar de treinamento.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/08/pro/mercado-de-trabalho-tera-89-milhoes-de-vagas-ate-2032-diz-wef"
+    "titulo": "Xbox permite entrar com conta Apple ou Google",
+    "resumo": "A Microsoft liberou um login mais rápido no Xbox, no computador e nos consoles, usando contas da Apple e do Google.",
+    "fonte": "Canaltech",
+    "link": "https://canaltech.com.br/games/xbox-libera-login-rapido-com-apple-e-google-no-pc-e-consoles/"
    }
   ],
   "ciencia": [
    {
-    "titulo": "Maioria dos casos de demência no Brasil está sem diagnóstico",
-    "resumo": "Um estudo estima que, em 2024, cerca de 84% dos casos em pessoas com 60 anos ou mais não tinham sido identificados. Entre 60 e 64 anos, o índice passa de 93%.",
-    "fonte": "Jornal da USP",
-    "link": "https://jornal.usp.br/atualidades/maioria-dos-casos-de-demencia-no-brasil-nao-possui-diagnostico/"
+    "titulo": "Brasileiros acham maior floresta marinha tropical do mundo",
+    "resumo": "Pesquisadores mapearam mais de 14 mil quilômetros quadrados de algas no Banco dos Abrolhos, na Bahia. O estudo saiu na revista Current Biology.",
+    "fonte": "News Rondônia",
+    "link": "https://newsrondonia.com.br/meio-ambiente/2026/12/07/cientistas-brasileiros-descobrem-maior-floresta-marinha-tropical-do-mundo-em-abrolhos"
    },
    {
-    "titulo": "Minicérebros no espaço dão pistas sobre o Alzheimer",
-    "resumo": "A equipe do brasileiro Alysson Muotri enviou tecidos de laboratório à Estação Espacial e viu mudanças em milhares de genes. Os resultados ainda são preliminares.",
+    "titulo": "Estudo explica por que o coração não se regenera",
+    "resumo": "Cientistas espanhóis viram que reduzir por um tempo a contração do músculo ajuda as células do coração a se dividirem. Um tratamento ainda está distante.",
+    "fonte": "Metrópoles",
+    "link": "https://www.metropoles.com/saude/cientistas-descobrem-por-que-o-coracao-nao-se-regenera-apos-um-infarto"
+   },
+   {
+    "titulo": "Revista Nature destaca físico brasileiro para 2027",
+    "resumo": "O físico José Roque, formado na USP, está entre os nomes que a revista recomenda acompanhar no próximo ano.",
     "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/08/ciencia-e-espaco/brasileiro-envia-minicerebros-ao-espaco-e-descobre-pistas-sobre-o-alzheimer"
+    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/o-fisico-brasileiro-que-a-revista-nature-quer-que-voce-conheca"
    },
    {
-    "titulo": "USP mapeia onde falta comida saudável nas cidades",
-    "resumo": "A pesquisa mede o que dá para alcançar a pé em 15 e 30 minutos nos grandes centros. O objetivo é achar os chamados desertos e pântanos alimentares.",
+    "titulo": "USP estuda como salvar bromélias da Mata Atlântica",
+    "resumo": "Uma pesquisa reuniu os fatores ambientais e as técnicas que ajudam a recuperar essas plantas que vivem sobre as árvores.",
     "fonte": "Jornal da USP",
-    "link": "https://jornal.usp.br/radio-usp/pesquisa-investiga-desertos-e-pantanos-alimentares-nos-grandes-centros-urbanos/"
+    "link": "https://jornal.usp.br/ciencias/estudo-mapeia-os-desafios-para-recuperar-as-bromelias-na-mata-atlantica/"
    },
    {
-    "titulo": "Califórnia inaugura ponte gigante para animais silvestres",
-    "resumo": "A passagem, apontada como a maior do mundo, cruza uma rodovia movimentada perto de Los Angeles. Ela tem mais de 50 mil plantas nativas e deve ajudar a proteger os pumas.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/08/ciencia-e-espaco/maior-ecoponte-do-mundo-e-inaugurada-na-california/"
+    "titulo": "Drones com inteligência artificial ajudam a criar gado",
+    "resumo": "Pesquisa da USP usa drones para acompanhar o crescimento dos bois e indicar o melhor momento do abate.",
+    "fonte": "Jornal da USP",
+    "link": "https://jornal.usp.br/noticias/drones-equipados-com-inteligencia-artificial-podem-otimizar-a-producao-de-carne-bovina/"
    }
   ],
   "astronomia": [
    {
-    "titulo": "Duas sondas devem se separar em Mercúrio nesta quarta",
-    "resumo": "A nave europeia e a japonesa da missão BepiColombo viajaram juntas e agora vão seguir órbitas diferentes. A manobra está prevista para a noite, e a confirmação deve sair na quinta.",
-    "fonte": "Agência Espacial Europeia",
-    "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
-   },
-   {
-    "titulo": "Chuva de meteoros tem pico de domingo para segunda",
-    "resumo": "As Geminídeas poderão ser vistas do Brasil na noite de 13 para 14, melhor depois da meia-noite. A Lua fina ajuda, mas daqui aparecem menos meteoros do que no Hemisfério Norte.",
+    "titulo": "James Webb pode ter achado as primeiras luas fora do Sistema Solar",
+    "resumo": "O telescópio viu três possíveis luas em volta de um planeta jovem na Nebulosa de Órion. Ainda são precisas mais observações para confirmar.",
     "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/curiosidades/2026/12/06/geminideas-a-chuva-de-meteoros-mais-intensa-de-dezembro-tem-pico-na-noite-de-13-para-14-com-lua-fina-e-ceu-favoravel-no-brasil-depois-da-meia-noite/"
+    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/james-webb-pode-ter-encontrado-as-primeiras-tres-luas-fora-do-sistema-solar"
    },
    {
-    "titulo": "Sonda chinesa colhe pedaços de asteroide",
-    "resumo": "A Tianwen-2 conseguiu amostras do pequeno Kamoʻoalewa, de cerca de 18 metros, logo na primeira tentativa. O material deve ser enviado à Terra em 2027.",
+    "titulo": "NASA encerra sonda que estudou Marte por 25 anos",
+    "resumo": "A Mars Odyssey, lançada em 2001, ficou sem combustível depois de mais de 100 mil voltas no planeta vermelho.",
     "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/08/ciencia-e-espaco/sonda-tianwen-2-coleta-fragmentos-de-asteroide-quais-os-proximos-passos"
+    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/nasa-encerra-missao-de-sonda-que-explorou-marte-por-25-anos"
    },
    {
-    "titulo": "Galáxia distante pode ter dois buracos negros se juntando",
-    "resumo": "O telescópio James Webb encontrou sinais de um par gigante na galáxia AzTEC-1, a 12,4 bilhões de anos-luz. A descoberta ainda precisa ser confirmada.",
-    "fonte": "Tribuna do Sertão, com Sputnik Brasil",
-    "link": "https://www.tribunadosertao.com.br/geral/2026/12/07/1038532-galaxia-situada-a-124-bilhoes-de-anos-luz-da-terra-pode-hospedar-2-buracos-negros-se-fundindo-em-1-diz-estudo"
+    "titulo": "Sonda encontra estrutura curiosa na borda do Sistema Solar",
+    "resumo": "A sonda IMAP, da NASA, detectou uma espécie de filamento no limite da bolha criada pelo vento do Sol.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/sonda-da-nasa-encontra-estrutura-misteriosa-na-borda-do-sistema-solar"
    },
    {
-    "titulo": "Excesso de satélites ameaça fotos do céu",
-    "resumo": "Uma simulação indica que até 80% das noites do Observatório Rubin podem ter ao menos um risco de satélite nas imagens. O alerta vem junto com as primeiras fotos do telescópio Roman.",
-    "fonte": "WRAL",
-    "link": "https://www.wral.com/news/local/nasa-unveils-stunning-new-images-of-space-december-2026/"
+    "titulo": "Cientistas tentam barrar um milhão de satélites da SpaceX",
+    "resumo": "O plano aprovado nos Estados Unidos preocupa astrônomos pelo risco de colisões e de mais lixo espacial.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/spacex-cientistas-querem-barrar-plano-de-colocar-um-milhao-de-satelites-no-espaco"
+   },
+   {
+    "titulo": "Novo telescópio da NASA mostra suas primeiras imagens",
+    "resumo": "O telescópio Nancy Grace Roman fez um mosaico do centro da Via Láctea com cerca de 300 milhões de estrelas.",
+    "fonte": "Surgiu",
+    "link": "https://surgiu.com.br/2026/12/08/nasa-revela-sete-imagens-impressionantes-do-universo-feitas-por-novo-telescopio-espacial/"
    }
   ],
   "filosofia": [
    {
-    "titulo": "Jogador Scarpa escreve prefácio para Clóvis de Barros Filho",
-    "resumo": "O meia do Atlético Mineiro contou que foi convidado pelo próprio filósofo para abrir seu novo livro. Em setembro, Clóvis já tinha incentivado o clube de leitura da torcida do Galo.",
-    "fonte": "Brasileirão",
-    "link": "https://www.brasileirao.com.br/scarpa-assina-prefacio-de-filosofo-que-ja-mandou-recado-a-torcida-do-galo"
-   },
-   {
-    "titulo": "Livro sobre Heidegger será lançado sábado em São Paulo",
-    "resumo": "Lucas Teixeira apresenta Heidegger e o mito do Ocidente no dia 12 de dezembro. O evento será na biblioteca do Memorial da América Latina.",
-    "fonte": "Anpof",
-    "link": "https://anpof.org.br/agenda/lancamentos-de-livros/evento-de-lancamento--heidegger-e-o-mito-do-ocidente-ensaios-de-ontoteologia-mitopolitica-um-livro-de-lucas-c-l-teixeira"
-   },
-   {
-    "titulo": "Sergipe recebe encontro de estudantes de filosofia",
-    "resumo": "O encontro nacional vai de 14 a 18 de dezembro, na Universidade Federal de Sergipe. O tema é a ligação da filosofia com outras áreas do conhecimento.",
-    "fonte": "Anpof",
-    "link": "https://anpof.org.br/agenda/eventos/xxxvii-encontro-nacional-de-estudantes-de-filosofia-enefil-2026"
+    "titulo": "Oficina sobre Habermas gera debate em São Carlos",
+    "resumo": "A Câmara Municipal aprovou uma moção contra um treinamento de professores de filosofia sobre o pensador alemão. A oposição votou contra e defendeu o conteúdo.",
+    "fonte": "São Carlos Agora",
+    "link": "https://www.saocarlosagora.com.br/politica/2026/12/09/treinamento-de-filosofia-para-professores-motiva-debate-na-camara.html"
    }
   ],
   "livros": [
    {
-    "titulo": "Morre Frank Miller, mestre dos quadrinhos, aos 69 anos",
-    "resumo": "O autor de O Cavaleiro das Trevas e Sin City morreu no domingo, em Nova York, de doença cardiovascular. Seu livro de memórias saiu no Brasil em novembro.",
+    "titulo": "Falta de verba pode atrasar livros didáticos de 2027",
+    "resumo": "Editoras dizem que o programa nacional do livro didático precisaria de 3 bilhões de reais, mas o orçamento prevê menos. As entregas podem atrasar até meados do ano.",
     "fonte": "PublishNews",
-    "link": "https://publishnews.com.br/materias/2026/12/08/morre-frank-miller"
+    "link": "https://www.publishnews.com.br/materias/2026/12/09/pnld-2027/"
    },
    {
-    "titulo": "Prêmio Sesc lança os três livros vencedores na sexta",
-    "resumo": "Os autores de romance, conto e poesia apresentam as obras no Sesc Copacabana, no Rio, com Itamar Vieira Junior. O prêmio teve recorde de 2.969 inscritos neste ano.",
-    "fonte": "Resenhando",
-    "link": "https://www.resenhando.com/2026/12/premio-sesc-de-literatura-lanca-tres.html"
+    "titulo": "Câmara do Livro cria núcleo contra pirataria digital",
+    "resumo": "A CBL vai receber denúncias e pedir às plataformas que retirem anúncios de livros piratas.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/12/09/direitos-autorais-no-digital/"
    },
    {
-    "titulo": "Plataforma Árvore leva livros de papel às escolas",
-    "resumo": "O programa junta livro físico e leitura digital e já chegou a 48 mil alunos de 236 escolas. Foram comprados mais de 150 mil exemplares desde setembro.",
+    "titulo": "Cinquenta poetas homenageiam Belchior em livro",
+    "resumo": "A antologia celebra os 50 anos do disco Alucinação e terá lançamentos em São Paulo e no Rio ainda este mês.",
     "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/08/arvore-livro-fisico/"
+    "link": "https://www.publishnews.com.br/materias/2026/12/09/50-poetas-antologia/"
    },
    {
-    "titulo": "Concurso de Ribeirão Preto anuncia dez finalistas",
-    "resumo": "A Degustadora Editora recebeu 498 originais, 26% mais que no ano passado. O vencedor será conhecido no domingo, dia 13, no festival literário da editora.",
+    "titulo": "Prêmio Sesc lança vencedores após inscrições recorde",
+    "resumo": "Os três livros premiados serão lançados na sexta-feira no Rio. Esta edição teve quase 3 mil obras inscritas.",
     "fonte": "PublishNews",
-    "link": "https://publishnews.com.br/materias/2026/12/08/degustadora-10-final"
+    "link": "https://www.publishnews.com.br/materias/2026/12/09/premio-sesc-de-literatura-2026/"
    },
    {
-    "titulo": "Mais da metade das famílias compra livro escolar online",
-    "resumo": "Pesquisa da Amazon com mais de 350 famílias brasileiras mostra que 59% já compram pela internet. Quase todas, 94%, comparam os preços antes.",
-    "fonte": "PublishNews",
-    "link": "https://publishnews.com.br/materias/2026/12/08/pesquisa-da-amazon-aponta-que-59-das-familias-ja-compram-livros-escolares-online-no-brasil"
+    "titulo": "Venda de livros cresce 12,6% no ano",
+    "resumo": "Dados do mercado editorial mostram mais de 49 milhões de exemplares vendidos em 2026, com a ficção ganhando espaço.",
+    "fonte": "Acorda Cidade",
+    "link": "https://www.acordacidade.com.br/cultura/mercado-editorial-cresce-126-em-2026-apos-politicas-de-incentivo-a-leitura-e-retomada-de-bibliotecas-no-brasil/"
    }
   ]
  }
