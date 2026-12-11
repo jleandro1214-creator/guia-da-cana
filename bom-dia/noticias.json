@@ -1,198 +1,192 @@
 {
- "gerado": "2026-12-09T22:58:00-03:00",
+ "gerado": "2026-12-10T22:51:23-03:00",
  "assuntos": {
   "cana": [
    {
-    "titulo": "Brasil tenta reverter nova taxa dos EUA sobre açúcar",
-    "resumo": "O governo negocia com os Estados Unidos para barrar a proposta de mais tributação sobre o açúcar brasileiro e de 10% a mais sobre aviões. O prazo para enviar comentários vai até 30 de dezembro.",
-    "fonte": "NovaCana",
-    "link": "https://novacana.com/noticias/negociacoes-do-tarifaco-buscam-reverter-taxas-sobre-aeronaves-e-acucar"
+    "titulo": "Copersucar leva etanol ao porto com caminhões a biometano",
+    "resumo": "A Copersucar começou a transportar etanol do interior paulista até Santos em caminhões movidos a biometano. A empresa calcula que as emissões dessa etapa do transporte fiquem dez vezes menores.",
+    "fonte": "eixos",
+    "link": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/copersucar-projeta-reduzir-em-dez-vezes-as-emissoes-do-transporte-de-etanol-maritimo-com-biometano"
    },
    {
-    "titulo": "Citi prevê açúcar mais caro em 2027",
-    "resumo": "O banco Citi projeta alta de 38% no preço médio do açúcar no ano que vem. O milho também deve subir, segundo a previsão.",
-    "fonte": "NovaCana",
-    "link": "https://www.novacana.com/noticias/citi-preve-alta-de-38-no-preco-medio-do-acucar-em-2027-milho-tambem-deve-subir"
+    "titulo": "Açúcar sobe e etanol cai no começo de dezembro",
+    "resumo": "Segundo o Cepea, a saca de açúcar cristal subiu 1,35% e passou de 134 reais. O etanol hidratado recuou um pouco, para cerca de 2 reais e 97 centavos o litro nas usinas.",
+    "fonte": "CBN Ribeirão",
+    "link": "https://cbnribeirao.com.br/acucar-sobe-e-etanol-recua-no-inicio-de-dezembro-aponta-levantamento-do-cepea/"
    },
    {
-    "titulo": "Raízen atrai compradores para usinas de açúcar e etanol",
-    "resumo": "A Raízen deve se dividir em duas empresas em 2027, e até a área de usinas desperta interesse de grandes investidores. A empresa espera moer entre 55 e 57 milhões de toneladas nesta safra, bem abaixo da sua capacidade.",
-    "fonte": "InvestNews",
-    "link": "https://investnews.com.br/negocios/raizen-interesse-negocio-agricola/"
+    "titulo": "Dúvida sobre impostos freia vendas de etanol em São Paulo",
+    "resumo": "As negociações de etanol na primeira semana de dezembro foram as menores desde julho. A incerteza sobre PIS e Cofins deixou compradores e vendedores mais cautelosos.",
+    "fonte": "Canal Rural",
+    "link": "https://www.canalrural.com.br/etanol-acucar/demanda-por-etanol-cai-em-meio-a-incertezas-sobre-tributacao-enquanto-acucar-tem-alta-no-preco/"
    },
    {
-    "titulo": "Chuva atrasa colheita, mas etanol cresce em Mato Grosso do Sul",
-    "resumo": "A produção de etanol no estado subiu 4,9% na safra, enquanto a de açúcar caiu 28%, segundo a Biosul. Choveu bem acima da média, e várias usinas devem continuar moendo depois do fim do ano.",
-    "fonte": "Hoje Cidades",
-    "link": "https://hojecidades.com.br/producao-etanol-ms-cresce-chuva-atrasa-colheita-cana/"
-   },
-   {
-    "titulo": "Usina Pitangueiras espera moagem recorde",
-    "resumo": "A usina, no interior paulista, prevê processar 4,1 milhões de toneladas de cana, o maior volume da sua história.",
-    "fonte": "Canaoeste",
-    "link": "https://canaoeste.com.br/noticias/usina-pitangueiras-preve-moagem-recorde-de-41-milhoes-de-toneladas/"
+    "titulo": "Embrapa estuda o futuro da cana até 2050",
+    "resumo": "Um estudo da Embrapa Agroenergia aponta o avanço do etanol de milho e o clima como desafios para a cana. Ele também vê chances em novos mercados, como combustível de aviação e biometano.",
+    "fonte": "Revista de Agronegócios",
+    "link": "https://revistadeagronegocios.com.br/etanol-milho-clima-lideranca-cana/"
    }
   ],
   "politica": [
    {
-    "titulo": "Câmara aprova projeto que taxa big techs e bancos",
-    "resumo": "Os deputados aprovaram por 361 votos a 122 o projeto do pacote fiscal que cria uma contribuição sobre serviços digitais. O texto agora vai para o Senado.",
-    "fonte": "Atlas Público",
-    "link": "https://atlaspublico.com.br/camara/noticias/camara-aprova-substitutivo-ao-pl-6-155-2026-sobre-109537"
+    "titulo": "Senado aprova PEC do ajuste fiscal; texto vai à Câmara",
+    "resumo": "O Senado aprovou em dois turnos a proposta que corta gastos quando a dívida pública cresce. O governo estima economia de cerca de 78 bilhões de reais por ano, e agora a Câmara analisa o texto.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara"
    },
    {
-    "titulo": "Senado tinha na pauta PEC de corte de gastos",
-    "resumo": "A proposta prevê economia de cerca de 78 bilhões de reais em 2027. Um acordo entre governo e Congresso reduziu o corte nas emendas de bancada.",
-    "fonte": "Gazeta do Povo",
-    "link": "https://www.gazetadopovo.com.br/republica/senado-camara-devem-votar-ajuste-fiscal-lula-nesta-quarta-feira/"
+    "titulo": "Câmara aprova imposto de 5% sobre grandes empresas digitais",
+    "resumo": "Os deputados aprovaram por 361 a 122 o texto que cria a Cide-Digital e eleva a contribuição dos bancos de 20% para 25%. O projeto seguiu para o Senado.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/09/pro/camara-aprova-imposto-de-5-sobre-receitas-de-big-techs-em-pacote-fiscal/"
    },
    {
-    "titulo": "Comissão do Senado acaba com prazo para punir estupro e feminicídio",
-    "resumo": "A Comissão de Constituição e Justiça aprovou por 14 a 0 o projeto que torna esses crimes imprescritíveis. Se não houver recurso, o texto segue para a Câmara.",
-    "fonte": "Rondoniaovivo",
-    "link": "https://www.rondoniaovivo.com/noticia/brasilemundo/2026/12/09/projeto-de-lei-senado-aprova-projeto-que-acaba-com-prazo-para-punir-abuso-e-feminicidio.html"
+    "titulo": "Senado aprova regras e taxa para plataformas de streaming",
+    "resumo": "O projeto cria uma contribuição de até 3% sobre a receita dos serviços de vídeo e exige aumento gradual de obras brasileiras nos catálogos. O texto vai à sanção do presidente.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/09/cinema-e-streaming/senado-aprova-taxacao-de-streamings-veja-o-que-muda/"
    },
    {
-    "titulo": "TSE aprova contas de campanha de Lula e Alckmin",
-    "resumo": "O tribunal aprovou as contas por unanimidade e confirmou o resultado do segundo turno. Lula cancelou um evento para poupar a voz antes da diplomação, marcada para quinta-feira.",
-    "fonte": "TV Sim Brasil",
-    "link": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/09/lula-cancela-agenda-evita-discursos-rouquidao"
+    "titulo": "Lula e Alckmin são diplomados pelo TSE",
+    "resumo": "A Justiça Eleitoral entregou os diplomas aos eleitos, com posse marcada para 5 de janeiro. Lula também anunciou que vai mandar ao Congresso um projeto para limitar os supersalários no serviço público.",
+    "fonte": "Blog do Lago (resumo da Agência Brasil)",
+    "link": "https://blogdolago.com.br/notas-politicas-agencia-brasil-10-de-dezembro-de-2026/"
    }
   ],
   "tecnologia": [
    {
-    "titulo": "ANPD define regras para checar idade nas redes sociais",
-    "resumo": "A autoridade de dados publicou um guia dizendo que só declarar a idade ou mostrar um documento não basta. As plataformas têm até março de 2027 para se adaptar.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/anpd-define-regras-para-redes-sociais-verificarem-a-idade-de-seus-usuarios"
+    "titulo": "Brasil tem 535 data centers, a maioria no Sudeste",
+    "resumo": "Um estudo do Cetic.br encontrou centros de dados em 128 cidades, com São Paulo na frente. Sul e Sudeste concentram 71% deles.",
+    "fonte": "Convergência Digital",
+    "link": "https://convergenciadigital.com.br/mercado/brasil-tem-535-data-centers-concentrados-em-128-municipios-sp-lidera-com-168/"
    },
    {
-    "titulo": "ChatGPT testa anúncios com robôs de marcas no Brasil",
-    "resumo": "Usuários adultos das versões gratuitas podem conversar com assistentes de sete empresas, como Magazine Luiza e Volkswagen. A OpenAI diz que as marcas não veem as conversas individuais.",
-    "fonte": "Canaltech",
-    "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil"
+    "titulo": "Golpes por telefone atingem oito em cada dez brasileiros",
+    "resumo": "Levantamento da Kaspersky mostra que a maioria dos usuários recebe ligações de spam ou tentativa de golpe todo mês. Em maio, nove em cada dez receberam ao menos uma.",
+    "fonte": "Convergência Digital",
+    "link": "https://convergenciadigital.com.br/seguranca/praga-dos-golpes-telefonicos-afeta-oito-em-cada-10-brasileiros/"
    },
    {
-    "titulo": "Assinatura digital do gov.br bate recorde",
-    "resumo": "Foram 300 milhões de documentos assinados em 2026, cerca de 40% a mais que no ano passado. O serviço é gratuito para contas prata ou ouro.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/assinatura-gov-br-ja-chega-a-300-milhoes-de-documentos-em-2026"
+    "titulo": "Empresas brasileiras sofrem mais de 4 mil ataques por semana",
+    "resumo": "Dados da Check Point mostram alta de 20% em um ano nos ataques digitais contra organizações no Brasil. O setor de governo foi o mais visado.",
+    "fonte": "Convergência Digital",
+    "link": "https://convergenciadigital.com.br/seguranca/brasil-dispara-e-empresas-registraram-em-media-4009-ataques-ciberneticos-por-semana/"
    },
    {
-    "titulo": "ChatGPT foi o app mais baixado no iPhone em 2026",
-    "resumo": "A Apple divulgou seu ranking anual nos Estados Unidos, com o ChatGPT à frente do Gemini, do TikTok e do WhatsApp.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/apple-revela-os-aplicativos-mais-baixados-de-2026-veja-o-ranking"
+    "titulo": "EUA acusam executivos de levar chips Nvidia para a China",
+    "resumo": "O Departamento de Justiça americano apresentou acusações contra três executivos por um esquema de envio de servidores com chips Nvidia. O caso entrou no resumo do Olhar Digital News.",
+    "fonte": "Agora Litoral / Olhar Digital",
+    "link": "https://agoralitoral.com.br/2026/12/09/confira-o-olhar-digital-news-na-integra-08-12-2026/"
    },
    {
-    "titulo": "Xbox permite entrar com conta Apple ou Google",
-    "resumo": "A Microsoft liberou um login mais rápido no Xbox, no computador e nos consoles, usando contas da Apple e do Google.",
-    "fonte": "Canaltech",
-    "link": "https://canaltech.com.br/games/xbox-libera-login-rapido-com-apple-e-google-no-pc-e-consoles/"
+    "titulo": "Chip minúsculo transforma um laser em três novas cores",
+    "resumo": "Pesquisadores criaram um chip que converte a luz de um laser em vermelho, verde e azul sem precisar de ajustes. A técnica funcionou em todos os chips de teste.",
+    "fonte": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
    }
   ],
   "ciencia": [
    {
-    "titulo": "Brasileiros acham maior floresta marinha tropical do mundo",
-    "resumo": "Pesquisadores mapearam mais de 14 mil quilômetros quadrados de algas no Banco dos Abrolhos, na Bahia. O estudo saiu na revista Current Biology.",
-    "fonte": "News Rondônia",
-    "link": "https://newsrondonia.com.br/meio-ambiente/2026/12/07/cientistas-brasileiros-descobrem-maior-floresta-marinha-tropical-do-mundo-em-abrolhos"
+    "titulo": "Novo escorpião é descoberto em vulcões dos Andes",
+    "resumo": "Cientistas descreveram uma espécie que vive a quase 4 mil metros de altitude no norte do Chile. Mineração e retirada de água estão entre as ameaças citadas.",
+    "fonte": "Brasil 247",
+    "link": "https://www.brasil247.com/tendencias/2026/12/09/cientistas-descobrem-novo-escorpiao-que-parece-viver-so-em-vulcoes-a-quase-4-mil-metros-de-altitude-nos-andes-chilenos/"
    },
    {
-    "titulo": "Estudo explica por que o coração não se regenera",
-    "resumo": "Cientistas espanhóis viram que reduzir por um tempo a contração do músculo ajuda as células do coração a se dividirem. Um tratamento ainda está distante.",
-    "fonte": "Metrópoles",
-    "link": "https://www.metropoles.com/saude/cientistas-descobrem-por-que-o-coracao-nao-se-regenera-apos-um-infarto"
+    "titulo": "Creatina não baixa colesterol, mostra estudo da Unesp",
+    "resumo": "Uma revisão de vários estudos não encontrou efeito da creatina sobre colesterol e triglicérides em adultos. A ideia vinha de testes com animais que não se repetiram em pessoas.",
+    "fonte": "TV Sim Brasil",
+    "link": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/10/creatina-nao-reduz-colesterol-triglicerides-estudo-unesp"
    },
    {
-    "titulo": "Revista Nature destaca físico brasileiro para 2027",
-    "resumo": "O físico José Roque, formado na USP, está entre os nomes que a revista recomenda acompanhar no próximo ano.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/o-fisico-brasileiro-que-a-revista-nature-quer-que-voce-conheca"
+    "titulo": "Salgadinhos na adolescência ligados a doença do intestino",
+    "resumo": "Um estudo associou o consumo alto de salgadinhos na juventude a um risco 32% maior de doença inflamatória intestinal.",
+    "fonte": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm"
    },
    {
-    "titulo": "USP estuda como salvar bromélias da Mata Atlântica",
-    "resumo": "Uma pesquisa reuniu os fatores ambientais e as técnicas que ajudam a recuperar essas plantas que vivem sobre as árvores.",
-    "fonte": "Jornal da USP",
-    "link": "https://jornal.usp.br/ciencias/estudo-mapeia-os-desafios-para-recuperar-as-bromelias-na-mata-atlantica/"
+    "titulo": "Um terremoto pode provocar outro muito distante",
+    "resumo": "Simulações indicam que ondas sísmicas podem aumentar os tremores em lugares a milhares de quilômetros do primeiro abalo.",
+    "fonte": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
    },
    {
-    "titulo": "Drones com inteligência artificial ajudam a criar gado",
-    "resumo": "Pesquisa da USP usa drones para acompanhar o crescimento dos bois e indicar o melhor momento do abate.",
-    "fonte": "Jornal da USP",
-    "link": "https://jornal.usp.br/noticias/drones-equipados-com-inteligencia-artificial-podem-otimizar-a-producao-de-carne-bovina/"
+    "titulo": "Remédio experimental rejuvenesce a pele de camundongos",
+    "resumo": "Em animais idosos, a droga eliminou células envelhecidas e acelerou a cicatrização. Ainda são testes em laboratório.",
+    "fonte": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm"
    }
   ],
   "astronomia": [
    {
-    "titulo": "James Webb pode ter achado as primeiras luas fora do Sistema Solar",
-    "resumo": "O telescópio viu três possíveis luas em volta de um planeta jovem na Nebulosa de Órion. Ainda são precisas mais observações para confirmar.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/james-webb-pode-ter-encontrado-as-primeiras-tres-luas-fora-do-sistema-solar"
+    "titulo": "Chuva de meteoros Geminídeas tem pico neste domingo",
+    "resumo": "O melhor momento é da noite de domingo, 13, para a madrugada de segunda, 14, depois da meia-noite. No Brasil dá para ver a olho nu, mas em menor quantidade que no hemisfério norte.",
+    "fonte": "Só Notícia Boa",
+    "link": "https://www.sonoticiaboa.com.br/2026/12/10/chuva-de-meteoros-geminideas-dezembro-2026"
    },
    {
-    "titulo": "NASA encerra sonda que estudou Marte por 25 anos",
-    "resumo": "A Mars Odyssey, lançada em 2001, ficou sem combustível depois de mais de 100 mil voltas no planeta vermelho.",
+    "titulo": "NASA encerra a sonda Mars Odyssey após 25 anos",
+    "resumo": "A sonda que orbitava Marte desde 2001 teve falhas nas rodas de controle e no combustível. A NASA mandou o comando de desligamento.",
     "fonte": "Olhar Digital",
     "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/nasa-encerra-missao-de-sonda-que-explorou-marte-por-25-anos"
    },
    {
-    "titulo": "Sonda encontra estrutura curiosa na borda do Sistema Solar",
-    "resumo": "A sonda IMAP, da NASA, detectou uma espécie de filamento no limite da bolha criada pelo vento do Sol.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/sonda-da-nasa-encontra-estrutura-misteriosa-na-borda-do-sistema-solar"
+    "titulo": "Sonda Parker faz sua 30ª passagem perto do Sol",
+    "resumo": "A nave chegou a cerca de 6 milhões de quilômetros do Sol e ficou 11 dias sem contato, operando sozinha. Os dados chegam à Terra em janeiro.",
+    "fonte": "Mix Vale",
+    "link": "https://www.mixvale.com.br/2026/12/10/nasa-registra-30a-aproximacao-do-sol-com-38-milhoes-de-milhas"
    },
    {
-    "titulo": "Cientistas tentam barrar um milhão de satélites da SpaceX",
-    "resumo": "O plano aprovado nos Estados Unidos preocupa astrônomos pelo risco de colisões e de mais lixo espacial.",
+    "titulo": "Cientistas tentam barrar plano de um milhão de satélites",
+    "resumo": "Pesquisadores criticam o projeto Starmind, da SpaceX, aprovado pelos EUA, por risco de colisões e lixo espacial. Eles estudam recorrer à Justiça.",
     "fonte": "Olhar Digital",
     "link": "https://olhardigital.com.br/2026/12/09/ciencia-e-espaco/spacex-cientistas-querem-barrar-plano-de-colocar-um-milhao-de-satelites-no-espaco"
    },
    {
-    "titulo": "Novo telescópio da NASA mostra suas primeiras imagens",
-    "resumo": "O telescópio Nancy Grace Roman fez um mosaico do centro da Via Láctea com cerca de 300 milhões de estrelas.",
-    "fonte": "Surgiu",
-    "link": "https://surgiu.com.br/2026/12/08/nasa-revela-sete-imagens-impressionantes-do-universo-feitas-por-novo-telescopio-espacial/"
+    "titulo": "NASA e Itália vão construir casa para astronautas na Lua",
+    "resumo": "O acordo prevê um módulo habitável no polo sul lunar, feito na Itália, para estadias de até 30 dias. O envio está previsto a partir de 2033.",
+    "fonte": "Mix Vale",
+    "link": "https://www.mixvale.com.br/2026/12/10/nasa-e-italia-firmam-acordo-para-construir-primeira-casa-na-lua/"
    }
   ],
   "filosofia": [
    {
-    "titulo": "Oficina sobre Habermas gera debate em São Carlos",
-    "resumo": "A Câmara Municipal aprovou uma moção contra um treinamento de professores de filosofia sobre o pensador alemão. A oposição votou contra e defendeu o conteúdo.",
-    "fonte": "São Carlos Agora",
-    "link": "https://www.saocarlosagora.com.br/politica/2026/12/09/treinamento-de-filosofia-para-professores-motiva-debate-na-camara.html"
+    "titulo": "Livro une filosofia, teologia e psicanálise em Belém",
+    "resumo": "O professor Ricardo Evandro Santos Martins lança 'Mística, justiça e perdão' em 17 de dezembro. A obra dialoga com Simone Weil, Walter Benjamin e Paul Ricoeur.",
+    "fonte": "DOL",
+    "link": "https://dol.com.br/entretenimento/cultura/970723/livro-mistica-justica-e-perdao-traz-dialogo-entre-filosofia-teologia-e-psicanalise"
+   },
+   {
+    "titulo": "Filósofo Nigel Warburton escolhe os melhores livros de 2026",
+    "resumo": "A lista destaca obras sobre o poder das perguntas, o mal na política e a consciência. Quatro dos cinco livros foram escritos por mulheres.",
+    "fonte": "3 Quarks Daily",
+    "link": "https://3quarksdaily.com/3quarksdaily/2026/12/the-best-philosophy-books-of-2026.html"
+   },
+   {
+    "titulo": "Livros e podcasts para pensar o mundo atual",
+    "resumo": "Uma revista portuguesa sugere um poema épico de Afonso Cruz e um livro de Daniel Innerarity sobre democracia complexa, além de dois podcasts.",
+    "fonte": "Líder",
+    "link": "https://lidermagazine.sapo.pt/quatro-sugestoes-para-pensar-o-mundo-sem-desistir-dele"
    }
   ],
   "livros": [
    {
-    "titulo": "Falta de verba pode atrasar livros didáticos de 2027",
-    "resumo": "Editoras dizem que o programa nacional do livro didático precisaria de 3 bilhões de reais, mas o orçamento prevê menos. As entregas podem atrasar até meados do ano.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/09/pnld-2027/"
-   },
-   {
-    "titulo": "Câmara do Livro cria núcleo contra pirataria digital",
-    "resumo": "A CBL vai receber denúncias e pedir às plataformas que retirem anúncios de livros piratas.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/09/direitos-autorais-no-digital/"
-   },
-   {
-    "titulo": "Cinquenta poetas homenageiam Belchior em livro",
-    "resumo": "A antologia celebra os 50 anos do disco Alucinação e terá lançamentos em São Paulo e no Rio ainda este mês.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/09/50-poetas-antologia/"
-   },
-   {
-    "titulo": "Prêmio Sesc lança vencedores após inscrições recorde",
-    "resumo": "Os três livros premiados serão lançados na sexta-feira no Rio. Esta edição teve quase 3 mil obras inscritas.",
+    "titulo": "Prêmio Sesc lança livros vencedores de 2026",
+    "resumo": "As obras vencedoras em romance, contos e poesia são lançadas nesta sexta, 11, no Rio. O concurso teve recorde de quase 3 mil inscritos.",
     "fonte": "PublishNews",
     "link": "https://www.publishnews.com.br/materias/2026/12/09/premio-sesc-de-literatura-2026/"
    },
    {
-    "titulo": "Venda de livros cresce 12,6% no ano",
-    "resumo": "Dados do mercado editorial mostram mais de 49 milhões de exemplares vendidos em 2026, com a ficção ganhando espaço.",
-    "fonte": "Acorda Cidade",
-    "link": "https://www.acordacidade.com.br/cultura/mercado-editorial-cresce-126-em-2026-apos-politicas-de-incentivo-a-leitura-e-retomada-de-bibliotecas-no-brasil/"
+    "titulo": "Cinquenta poetas homenageiam Belchior em antologia",
+    "resumo": "O livro reúne 50 poemas inéditos pelos 50 anos do disco Alucinação. Há lançamentos em São Paulo e no Rio ainda em dezembro.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/12/09/50-poetas-antologia/"
+   },
+   {
+    "titulo": "Câmara do Livro cria núcleo contra pirataria digital",
+    "resumo": "A CBL vai notificar plataformas e pedir a retirada de anúncios de livros piratas, em um serviço para associados.",
+    "fonte": "PublishNews",
+    "link": "https://www.publishnews.com.br/materias/2026/12/09/direitos-autorais-no-digital/"
    }
   ]
  }
