@@ -134,6 +134,7 @@ Deixe uma linha em branco entre um trecho e outro."></textarea>
 <main id="pronto">
 <video id="pVid" controls playsinline></video>
 <div class="lin"><button class="bt" id="pSalva">💾 Salvar no celular</button><button class="bt am" id="pComp">📤 Compartilhar</button></div>
+<button class="bt w" id="pEdita" style="margin-top:4px">✂️ Editar no Edita Fácil (cortar silêncios e pôr legenda)</button>
 <div class="lin"><button class="bt vm" id="pDeNovo">🎬 Gravar de novo</button><button class="bt cl" data-volta>📝 Voltar ao roteiro</button></div>
 <p class="mut" id="pNota"></p>
 </main>
@@ -316,6 +317,7 @@ function terminou(){
 }
 $("#pSalva").onclick=()=>{if(!video)return;const a=document.createElement("a");a.href=video.url;a.download=video.nome;document.body.appendChild(a);a.click();a.remove();avisa("Vídeo salvo na pasta Downloads.")};
 $("#pComp").onclick=async()=>{if(!video)return;const f=new File([video.blob],video.nome,{type:video.blob.type});if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f],title:"Meu vídeo"})}catch(e){}}else avisa("Este celular não compartilha direto. Toque em Salvar no celular.")};
+$("#pEdita").onclick=async()=>{if(!video)return;try{const f=new File([video.blob],video.nome,{type:video.blob.type});const db=await new Promise((r,j)=>{const q=indexedDB.open("edita-facil",1);q.onupgradeneeded=()=>q.result.createObjectStore("kv");q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});await new Promise((r,j)=>{const t=db.transaction("kv","readwrite");t.objectStore("kv").put(f,"entrada");t.oncomplete=r;t.onerror=()=>j(t.error)});location.href="../edita-facil/?de=tp"}catch(e){avisa("Não consegui abrir no editor. Salve o vídeo e abra ele no Edita Fácil.")}};
 $("#pDeNovo").onclick=()=>{history.replaceState({t:"sRot"},"");mostra("sRot",false);abreGrav(trechoAtual)};
 
 let ped=null;$("#inst").hidden=matchMedia("(display-mode: standalone)").matches;
