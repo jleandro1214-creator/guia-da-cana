@@ -1,204 +1,186 @@
 {
-  "gerado": "2026-12-12T22:46:35-03:00",
+  "gerado": "2026-12-13T22:51:35-03:00",
   "assuntos": {
     "cana": [
       {
-        "titulo": "Moagem no Centro-Sul pode chegar a 620 milhões de toneladas",
-        "resumo": "Relatório da XP mostra que as usinas moeram 74% mais cana na primeira quinzena de novembro do que um ano antes. Analistas esperam perto de 37 milhões de toneladas de açúcar.",
-        "fonte": "Canaoeste",
-        "link": "https://canaoeste.com.br/noticias/moagem-de-cana-pode-chegar-a-620-milhoes-de-toneladas-no-centro-sul"
+        "titulo": "Copersucar passa a usar caminhões a biometano para levar etanol ao porto",
+        "resumo": "A empresa começou no fim de novembro a transportar etanol até o Porto de Santos com caminhões movidos a biometano. Segundo a Copersucar, a emissão total até o navio cai cerca de 80% em relação ao combustível marítimo fóssil.",
+        "fonte": "Diário do Grande ABC",
+        "link": "https://www.dgabc.com.br/Noticia/4374092/copersucar-adota-biometano-no-transporte-de-etanol-maritimo"
       },
       {
-        "titulo": "Só 17 de 54 usinas aumentaram a receita na safra",
-        "resumo": "Levantamento do NovaCana mostra que 36 empresas do setor faturaram menos em 2025/26. A queda do preço do açúcar e a moagem menor pesaram.",
-        "fonte": "NovaCana",
-        "link": "https://www.novacana.com/noticias/de-54-sucroenergeticas-apenas-17-tiveram-elevacao-da-receita-em-2025-26"
-      },
-      {
-        "titulo": "Raízen começa a vender área de distribuição de combustíveis",
-        "resumo": "Segundo fontes ouvidas pela Reuters, a Raízen quer vender o controle do negócio de combustíveis e lubrificantes. O valor estimado fica entre 40 e 51 bilhões de reais.",
-        "fonte": "NovaCana",
-        "link": "https://www.novacana.com/noticias/raizen-inicia-venda-de-negocio-de-distribuicao-de-combustivel-e-lubrificantes-dizem-fontes"
-      },
-      {
-        "titulo": "61 cortadores de cana são resgatados em Goiás",
-        "resumo": "A fiscalização do trabalho encontrou trabalhadores em condições análogas à escravidão em Vila Boa. A mesma usina já tinha sido flagrada em 2025.",
-        "fonte": "NovaCana",
-        "link": "https://www.novacana.com/noticias/mais-de-60-trabalhadores-sao-resgatados-em-condicoes-analogas-a-escravidao-em-usina-de-goias"
-      },
-      {
-        "titulo": "Maioria das usinas do RenovaBio vende vários produtos da cana",
-        "resumo": "Estudo da Embrapa e da UnB analisou 244 usinas certificadas. Quase 62% delas vendem quatro ou cinco produtos diferentes.",
+        "titulo": "Órgão marítimo da ONU aprova índice de carbono do etanol de cana",
+        "resumo": "A IMO aprovou um valor de referência de 21,2 gramas de CO2 por megajoule para o etanol de cana. Isso pode abrir espaço para o etanol brasileiro como combustível de navios a partir de 2030.",
         "fonte": "Click Petróleo e Gás",
-        "link": "https://clickpetroleoegas.com.br/embrapa-e-unb-mapeiam-244-usinas-certificadas-pelo-renovabio-e-veem-que-61-9-vendem-quatro-ou-cinco-produtos-da-cana-mhbb01"
+        "link": "https://clickpetroleoegas.com.br/imo-aprova-valor-de-21-2-g-de-co2-equivalente-por-megajoule-para-o-etanol-de-cana-e-abre-caminho-a-mais-portos-mhbb01"
+      },
+      {
+        "titulo": "Estudo diz que etanol de cana pode ter carbono negativo",
+        "resumo": "Pesquisa da Embrapa e da Unicamp com 62 usinas mostra que, com captura de CO2 e biochar, o etanol pode retirar mais carbono do que emite. Mas o valor atual do crédito do RenovaBio não cobre esse custo.",
+        "fonte": "Click Petróleo e Gás",
+        "link": "https://clickpetroleoegas.com.br/etanol-de-cana-pode-ter-carbono-negativo-com-captura-de-co2-e-biochar-mas-o-credito-do-renovabio-nao-paga-o-custo-mhbb01/"
+      },
+      {
+        "titulo": "Açúcar recua na bolsa de Nova York",
+        "resumo": "O preço do açúcar caiu em Nova York nesta semana. O mercado se divide entre o cenário econômico global e a oferta e demanda do produto.",
+        "fonte": "Folha Agrícola",
+        "link": "https://folhaagricola.com.br/2026/12/12/mercado-de-acucar-deve-se-dividir-entre-ambiente-macro-e-fundamentos"
       }
     ],
     "politica": [
       {
-        "titulo": "Câmara conclui pacote que taxa big techs e bancos",
-        "resumo": "O projeto cria uma contribuição de 5% sobre a receita das grandes empresas de tecnologia e aumenta a tributação do lucro dos bancos. O texto segue para sanção presidencial.",
-        "fonte": "Agência Brasil",
-        "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/camara-conclui-votacao-de-pacote-fiscal-que-taxa-big-techs"
+        "titulo": "Lula viaja aos Estados Unidos para reunião do G20",
+        "resumo": "O presidente Lula embarcou neste domingo para os Estados Unidos, onde participa da cúpula do G20. A pauta inclui paz, comércio e diplomacia.",
+        "fonte": "Brasil 247",
+        "link": "https://www.brasil247.com/brasil/lula-embarca-hoje-para-os-eua-e-leva-ao-g20-agenda-de-paz-comercio-e-articulacao-diplomatica/"
       },
       {
-        "titulo": "Congresso promulga a PEC do ajuste fiscal",
-        "resumo": "A emenda prevê economia de 78 bilhões de reais por ano a partir de 2027. A Câmara retirou três pontos que o Senado tinha aprovado. No mesmo dia, o Senado aprovou penas maiores para crimes sexuais.",
-        "fonte": "Rádio Senado",
-        "link": "https://www12.senado.leg.br/radio/1/voz-do-brasil/2026/12/11/jornal-do-senado"
+        "titulo": "PGR pede ao STF mais prazo para início da escala 5x2",
+        "resumo": "A Procuradoria-Geral da República pediu ao Supremo que amplie o prazo para começar a valer a jornada de trabalho 5x2. Integrantes do governo criticaram o pedido.",
+        "fonte": "Brasil 247",
+        "link": "https://www.brasil247.com/brasil/pgr-pede-ao-stf-ampliacao-do-prazo-para-inicio-da-jornada-de-trabalho-5x2/"
       },
       {
-        "titulo": "STF retoma na segunda julgamento sobre a jornada 5x2",
-        "resumo": "O governo pediu ao Supremo que rejeite as ações da indústria e do comércio contra a nova jornada. A Procuradoria-Geral defendeu mais prazo de adaptação, e as novas regras começam a valer no dia 16.",
-        "fonte": "Agência Brasil",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+        "titulo": "Fachin admite retomar julgamento sobre Moraes na próxima semana",
+        "resumo": "O presidente do STF, Edson Fachin, disse que o julgamento envolvendo o ministro Alexandre de Moraes pode voltar à pauta na próxima semana. Ele apontou, porém, obstáculos para isso.",
+        "fonte": "Brasil 247",
+        "link": "https://www.brasil247.com/brasilia/fachin-admite-retomar-julgamento-sobre-moraes-na-proxima-semana-mas-aponta-obstaculos/"
       },
       {
-        "titulo": "Senado vira instituição científica e libera verba fora do teto",
-        "resumo": "Um ato de Davi Alcolumbre permite que cerca de 28 milhões de reais em receitas próprias fiquem fora do limite de gastos em 2027. Críticos falam em manobra; a Advocacia do Senado diz que é legal.",
-        "fonte": "TV Sim Brasil",
-        "link": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/12/alcolumbre-senado-instituicao-cientifica-tira-278-mi-teto"
+        "titulo": "Dino propõe levar Lei de Responsabilidade Fiscal a outros Poderes",
+        "resumo": "O ministro Flávio Dino, do STF, propôs que a Lei de Responsabilidade Fiscal também valha para tribunais de contas e para o Legislativo e o Judiciário.",
+        "fonte": "Brasil 247",
+        "link": "https://www.brasil247.com/brasil/dino-propoe-estender-lei-de-responsabilidade-fiscal-aos-tribunais-de-contas-e-poderes-legislativo-e-judiciario/"
       },
       {
-        "titulo": "Posse de Lula terá 38 atrações musicais",
-        "resumo": "O governo confirmou mais 31 artistas para a festa de 5 de janeiro na Esplanada. Os custos serão cobertos com patrocínio.",
-        "fonte": "Agência Brasil",
-        "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula"
+        "titulo": "PL vive disputa interna entre líderes da direita",
+        "resumo": "O Partido Liberal enfrenta divergências entre Eduardo e Flávio Bolsonaro, o presidente do partido, Valdemar Costa Neto, e o deputado Nikolas Ferreira.",
+        "fonte": "Brasil 247",
+        "link": "https://www.brasil247.com/brasil/entenda-o-racha-no-pl-que-opoe-eduardo-flavio-bolsonaro-valdemar-e-nikolas-ferreira/"
       }
     ],
     "tecnologia": [
       {
-        "titulo": "OpenAI lança modelo que entende áudio e vídeo direto",
-        "resumo": "O GPT-6.3 Astra processa som e imagem em movimento sem converter antes em texto. Ele já está no ChatGPT para assinantes pagos, com o mesmo preço na API.",
-        "fonte": "MacMagazine",
-        "link": "https://macmagazine.com.br/post/2026/12/11/openai-lanca-gpt-6-3-astra-com-processamento-nativo-de-audio-e-video"
+        "titulo": "OpenAI lança o GPT-6.3 Astra",
+        "resumo": "A OpenAI lançou um novo modelo de inteligência artificial que entende áudio e vídeo e pode trabalhar sozinho por até 24 horas. Ele já está disponível para assinantes do ChatGPT.",
+        "fonte": "Mashable",
+        "link": "https://mashable.com/tech/openai-releases-gpt-6-3-astra"
       },
       {
-        "titulo": "Aparelho da OpenAI com Jony Ive fica para 2027",
-        "resumo": "Segundo a revista Fortune, a empresa não vai mais mostrar seu primeiro dispositivo neste ano. O produto é feito com o ex-designer da Apple.",
-        "fonte": "Investing.com (Reuters)",
-        "link": "https://investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120"
+        "titulo": "Google lança Gemini 4 Live com tradução de conversas",
+        "resumo": "O Google apresentou o Gemini 4 Live e uma versão que traduz conversas em mais de 70 idiomas, com menos espera entre as falas.",
+        "fonte": "Especialista Tech",
+        "link": "https://especialistatech.com/google-lanca-gemini-4-live-e-gemini-4-live-translate/"
       },
       {
-        "titulo": "Falhas em sistemas de imigração expõem passaportes",
-        "resumo": "Um pesquisador achou brechas nos sistemas de seis países que deixaram dados de autoridades e empresários à mostra. As falhas já foram corrigidas.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/11/seguranca/falhas-em-sistemas-de-imigracao-expoem-passaportes-de-famosos/"
+        "titulo": "Câmara aprova taxa de 5% sobre receita das big techs",
+        "resumo": "Os deputados aprovaram a CIDE-Digital, uma contribuição de 5% sobre a receita das grandes empresas de tecnologia. O texto segue para o Senado.",
+        "fonte": "Especialista Tech",
+        "link": "https://especialistatech.com/camara-aprova-cide-digital-taxa-de-5-sobre-receita-de-big-techs/"
       },
       {
-        "titulo": "Anthropic adia treinamento de novo modelo de IA",
-        "resumo": "A empresa decidiu adiar o treinamento depois de identificar riscos de segurança. A decisão saiu junto com uma atualização do seu relatório de riscos.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/anthropic-adia-treinamento-de-ia-apos-identificar-riscos-de-seguranca/"
+        "titulo": "Microsoft corrige mais de 1.300 falhas de segurança",
+        "resumo": "A atualização de dezembro da Microsoft corrigiu mais de 1.300 falhas. Uma brecha no Exchange ainda ficou sem correção.",
+        "fonte": "Especialista Tech",
+        "link": "https://especialistatech.com/microsoft-corrige-mais-de-1300-falhas-no-patch-tuesday-de-dezembro/"
       },
       {
-        "titulo": "Netflix vai transmitir Copas do Mundo nos Estados Unidos",
-        "resumo": "A plataforma ficou com os direitos dos Mundiais masculinos de 2030 e 2034 no país. A emissora Fox perdeu a disputa.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/11/cinema-e-streaming/netflix-tira-copa-do-mundo-da-tv-e-assume-transmissoes-nos-eua-ate-2034/"
+        "titulo": "Revista TIME elege Dario Amodei personalidade do ano",
+        "resumo": "A revista TIME escolheu Dario Amodei, presidente da Anthropic, como personalidade do ano de 2026.",
+        "fonte": "Especialista Tech",
+        "link": "https://especialistatech.com/time-elege-dario-amodei-da-anthropic-personalidade-do-ano-de-2026/"
       }
     ],
     "ciencia": [
       {
-        "titulo": "Sonda da NASA vê estrutura nova na borda do Sistema Solar",
-        "resumo": "A missão IMAP encontrou uma espécie de filamento na fronteira da heliosfera. Os dados sugerem que o Sistema Solar passa entre duas nuvens de gás interestelar.",
-        "fonte": "CNN Brasil",
-        "link": "https://www.cnnbrasil.com.br/ciencia/nasa-identifica-nova-estrutura-na-borda-protetora-do-sistema-solar-durante-missao-espacial/"
+        "titulo": "Brasil tem a maior floresta marinha tropical já mapeada",
+        "resumo": "Cientistas brasileiros mapearam no Banco dos Abrolhos, entre a Bahia e o Espírito Santo, uma floresta marinha de pelo menos 14,5 mil quilômetros quadrados. O estudo saiu na revista Current Biology.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/curiosidades/2026/12/12/cientistas-brasileiros-mapearam-no-banco-dos-abrolhos-entre-bahia-e-espirito-santo-a-maior-floresta-marinha-tropical-do-mundo-com-ao-menos-14-5-mil-quilometros-quadrados-em-estudo-publicado-na-current/"
       },
       {
-        "titulo": "Batimento constante dificulta a regeneração do coração",
-        "resumo": "Cientistas espanhóis viram que as células do coração voltam a se dividir quando param de contrair. Ainda não existe tratamento baseado nisso.",
-        "fonte": "Aqui (UAI)",
-        "link": "https://aqui.uai.com.br/ciencia/regeneracao-do-coracao-estudo-revela-limite-das-celulas/"
+        "titulo": "Estudo encontra 56 genes ligados à depressão na adolescência",
+        "resumo": "Pesquisa com mais de 500 mil pessoas, liderada pela Universidade de Edimburgo, achou 56 genes ligados à depressão que começa na adolescência, 38 deles inéditos. Alguns são alvo de remédios que já existem.",
+        "fonte": "TV Sim Brasil",
+        "link": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/13/cientistas-encontram-56-genes-depressao-adolescencia"
       },
       {
-        "titulo": "Bolhas criadas por acaso resistem até a agulhadas",
-        "resumo": "Pesquisadores fizeram bolhas sobre uma base que vibra e elas não estouraram nem quando furadas. Uma delas durou pelo menos três dias.",
-        "fonte": "ND Mais",
-        "link": "https://ndmais.com.br/ciencia-e-espaco/bolhas-resistentes-vibracao-agulha/"
+        "titulo": "DeepMind cria ferramenta para prever sinais dentro das células",
+        "resumo": "O Google DeepMind apresentou o AlphaFold Kinome, que indica quais enzimas agem sobre cada ponto de uma proteína. Foram mais de 150 milhões de previsões em seis espécies.",
+        "fonte": "MarkTechPost",
+        "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
       },
       {
-        "titulo": "Pitada de carbono muda como uma liga conduz eletricidade",
-        "resumo": "Um átomo de carbono para cada 800 fez uma liga de germânio e estanho se comportar de modo estranho no frio extremo. Os cientistas ainda não sabem explicar a causa.",
-        "fonte": "ANTI/HYPE",
-        "link": "https://antihype.com.br/c/ciencia/cientistas-explicam-efeito-quantico-estranho-em-liga-com-carbono/"
+        "titulo": "Cogumelo reúne substância alucinógena e toxinas mortais",
+        "resumo": "Pesquisadores da Universidade da Flórida acharam num mesmo cogumelo psilocibina e toxinas do tipo amatoxina, que atacam o fígado. O estudo foi publicado na Current Biology.",
+        "fonte": "Mix Vale",
+        "link": "https://www.mixvale.com.br/2026/12/12/galerina-indica-reune-psilocibina-e-2-amatoxinas-em-um-so-cogumelo/"
       }
     ],
     "astronomia": [
       {
-        "titulo": "Geminídeas: melhor hora é a madrugada de segunda",
-        "resumo": "A chuva de meteoros fica mais forte entre a meia-noite e o amanhecer do dia 14. A Lua se põe cedo, então basta olhar para o norte e nordeste num lugar escuro, sem telescópio.",
+        "titulo": "Chuva de meteoros Geminídeas tem pico nesta madrugada",
+        "resumo": "O melhor horário no Brasil é entre a meia-noite e o amanhecer desta segunda, dia 14. Em locais escuros dá para ver de 40 a 50 meteoros por hora, e a Lua quase não atrapalha.",
         "fonte": "Olhar Digital",
         "link": "https://olhardigital.com.br/2026/12/12/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-pico-neste-domingo-veja-como-observar"
       },
       {
-        "titulo": "SpaceX lança carga secreta de espionagem dos EUA",
-        "resumo": "Um Falcon 9 levou ao espaço uma missão do escritório de reconhecimento americano. O primeiro estágio pousou após seu 15º voo.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/11/ciencia-e-espaco/spacex-lanca-foguete-com-carga-secreta-para-agencia-de-inteligencia-dos-eua"
+        "titulo": "NASA acha estrutura inédita na fronteira do Sistema Solar",
+        "resumo": "Com os primeiros seis meses de dados da sonda IMAP, a NASA identificou um filamento na borda da região dominada pelo vento solar.",
+        "fonte": "Revista Planeta",
+        "link": "https://revistaplaneta.com.br/nasa-imap-estrutura-inedita-fronteira-sistema-solar-heliosfera"
       },
       {
-        "titulo": "Starship pode voar várias vezes por semana até 2027",
-        "resumo": "O diretor financeiro da SpaceX disse que hoje há cerca de um lançamento por mês. A meta é ter cinco torres de lançamento até o fim de 2027.",
-        "fonte": "Olhar Digital",
-        "link": "https://olhardigital.com.br/2026/12/10/ciencia-e-espaco/starship-pode-ser-lancada-varias-vezes-por-semana-ate-o-final-de-2027"
+        "titulo": "James Webb vê sinais de três possíveis luas fora do Sistema Solar",
+        "resumo": "Pesquisadores observaram quedas de brilho num objeto da Nebulosa de Órion que podem indicar três luas. Se confirmadas, seriam as primeiras exoluas comprovadas.",
+        "fonte": "Paiquerê FM",
+        "link": "https://paiquerefm.com.br/telescopio-james-webb-identifica-tres-possiveis-luas-fora-do-sistema-solar/"
       },
       {
-        "titulo": "Amazon fecha dezenas de lançamentos com a Relativity",
-        "resumo": "A rede de satélites Amazon Leo contratou até mais de 70 voos do foguete Terran R, a partir de 2028.",
-        "fonte": "Starlust",
-        "link": "https://starlust.org/space-weekly-recap-december-5-december-11-2026-key-stories-you-may-have-missed/"
+        "titulo": "Webb registra possíveis clarões em objetos jovens de Órion",
+        "resumo": "O telescópio acompanhou mais de 100 objetos jovens na Nebulosa de Órion e achou 13 possíveis clarões rápidos. A origem ainda precisa ser confirmada.",
+        "fonte": "GeekZilla",
+        "link": "https://www.geekzilla.com.br/james-webb-orion-possiveis-claroes-objetos-massa-planetaria/"
       }
     ],
     "filosofia": [
       {
-        "titulo": "Crise financeira ameaça humanidades na Universidade de Syracuse",
-        "resumo": "O blog do filósofo Brian Leiter relata que problemas de orçamento colocam cursos de humanidades em risco, incluindo filosofia.",
-        "fonte": "Leiter Reports",
-        "link": "https://leiterreports.com/2026/12/10/financial-problems-at-syracuse-university-plus-an-idiot-president-threaten-humanities-including-philosophy/"
-      },
-      {
-        "titulo": "Novo guia apresenta a filosofia continental",
-        "resumo": "Uma associação americana lançou um guia para quem quer estudar filosofia continental, a tradição de autores como Sartre e Heidegger.",
-        "fonte": "Leiter Reports",
-        "link": "https://leiterreports.com/2026/12/10/a-new-spep-guide-to-continental-philosophy/"
-      },
-      {
-        "titulo": "Filósofo lança livro sobre a mente fascista",
-        "resumo": "David Livingstone Smith apresentou seu novo livro curto, Fascist States of Mind, sobre a psicologia por trás do fascismo.",
-        "fonte": "Substack de David Livingstone Smith",
-        "link": "https://davidlivingstonesmith.substack.com/p/my-new-little-book-fascist-states"
+        "titulo": "O que Francis Bacon dizia sobre ler, conversar e escrever",
+        "resumo": "Texto revisita uma frase do filósofo inglês sobre o valor da leitura, da conversa e da escrita, tirada de seus Ensaios, e relembra sua vida.",
+        "fonte": "Revista Oeste",
+        "link": "https://revistaoeste.com/oestegeral/2026/12/11/francis-bacon-filosofo-ingles-sobre-ler-leitura-faz"
       }
     ],
     "livros": [
       {
-        "titulo": "Prêmio Sesc recebe recorde de inscrições e lança vencedores",
-        "resumo": "Os três livros premiados em romance, conto e poesia foram lançados no Rio. O concurso teve quase 3 mil obras inscritas, um recorde.",
-        "fonte": "Agência Brasil",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj"
+        "titulo": "Morre Frank Miller, um dos grandes nomes dos quadrinhos",
+        "resumo": "A família confirmou a morte do roteirista e desenhista aos 69 anos. Ele renovou a forma de contar histórias nos quadrinhos e também trabalhou no cinema.",
+        "fonte": "O Estopim",
+        "link": "https://www.oestopim.com.br/blog-1/post/publishnews-autoral-39686ae59bf672b37275"
       },
       {
-        "titulo": "Itália bate recorde em venda de direitos de tradução",
-        "resumo": "Editoras italianas venderam 8.645 direitos de tradução em 2025. O português está entre os idiomas mais procurados.",
+        "titulo": "Inteligência artificial marcou o mercado editorial em 2026",
+        "resumo": "Levantamento com mais de 45 mil matérias mostra que cerca de uma em cada doze notícias sobre livros tratou de IA neste ano. No Brasil, o tema teve metade do espaço que teve lá fora.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/11/ano-da-ia-no-mercado-editorial-2026/"
+      },
+      {
+        "titulo": "Novo instituto quer ampliar a leitura digital no Brasil",
+        "resumo": "Foi lançado em São Paulo o Instituto para a Democratização da Leitura Digital, que quer unir negócios e políticas públicas de leitura.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/11/instituto-para-a-democratizacao-da-leitura-digital-quer-conectar-negocios-e-politicas-publicas-de-leitura/"
+      },
+      {
+        "titulo": "Itália bate recorde na venda de direitos de tradução",
+        "resumo": "As editoras italianas fecharam 8.645 vendas de direitos em 2025, um recorde. O português foi a segunda língua que mais comprou.",
         "fonte": "PublishNews",
         "link": "https://www.publishnews.com.br/materias/2026/12/11/italia-bate-recorde-na-venda-de-direitos-de-traducao-em-2025/"
       },
       {
-        "titulo": "Pedro Bandeira e Torero lançam livros em Santos",
-        "resumo": "Os dois escritores voltaram à cidade natal neste sábado para lançar novos títulos.",
-        "fonte": "A Tribuna",
-        "link": "https://atribuna.com.br/galeria/programe-se/pedro-bandeira-e-jose-roberto-torero-lancam-novos-livros-em-santos-1.539937"
-      },
-      {
-        "titulo": "Balanço de 2026 destaca autores brasileiros e escritoras",
-        "resumo": "O ano teve Ana Paula Maia na final do Booker Internacional e Eliana Alves Cruz como primeira mulher negra a vencer o Jabuti de romance.",
-        "fonte": "Correio do Povo Penedo",
-        "link": "https://correiodopovopenedo.com.br/noticia/2026/12/12/livros-em-2026-brasileiros-brilham-e-escritoras-sao-premiadas"
-      },
-      {
-        "titulo": "Novo instituto quer ampliar a leitura digital no país",
-        "resumo": "O Instituto para a Democratização da Leitura Digital pretende unir negócios e políticas públicas de leitura.",
+        "titulo": "Miguel D'Alte vence o Prêmio José Saramago",
+        "resumo": "O escritor português venceu o prêmio de 2026 com o romance O lugar onde tudo se desvanece, entre 426 inscritos.",
         "fonte": "PublishNews",
-        "link": "https://www.publishnews.com.br/materias/2026/12/11/instituto-para-a-democratizacao-da-leitura-digital-quer-conectar-negocios-e-politicas-publicas-de-leitura/"
+        "link": "https://www.publishnews.com.br/materias/2026/12/10/miguel-dalte-premio/"
       }
     ]
   }
