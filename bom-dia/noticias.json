@@ -1,193 +1,187 @@
 {
- "gerado": "2026-12-14T22:50:53-03:00",
- "assuntos": {
-  "cana": [
-   {
-    "titulo": "Oferta de etanol pode crescer até 5 bilhões de litros em 2027",
-    "resumo": "Para o presidente da SCA Brasil, a produção de etanol deve aumentar bastante no ano que vem. Em 2026, atrasos em usinas de milho deixaram a oferta mais de 1 bilhão de litros abaixo do previsto.",
-    "fonte": "JornalCana",
-    "link": "https://jornalcana.com.br/mercado/etanol-encerra-2026-com-oferta-ajustada-e-perspectiva-de-expansao-de-ate-5-bilhoes-de-litros-em-2027/"
-   },
-   {
-    "titulo": "Índia libera importação de açúcar sem imposto até julho de 2027",
-    "resumo": "O governo indiano deixou as refinarias comprarem açúcar bruto de fora sem limite e sem taxa. O país espera produzir menos do que consome nesta safra.",
-    "fonte": "NovaCana",
-    "link": "https://www.novacana.com/noticias/india-permite-importacao-de-acucar-irrestrita-e-isenta-de-impostos-ate-julho-de-2027"
-   },
-   {
-    "titulo": "Açúcar sobe em Nova York com medo de chuva no Centro-Sul",
-    "resumo": "O açúcar bruto fechou em alta na sexta, perto de 17,6 centavos de dólar por libra-peso. Analistas temem que enchentes no Paraná e em São Paulo atrasem a colheita.",
-    "fonte": "NovaCana",
-    "link": "https://www.novacana.com/noticias/acucar-bruto-volta-a-subir-na-ice-com-temores-de-impactos-do-clima-no-centro-sul"
-   },
-   {
-    "titulo": "Raízen detalha nova dívida e avança rumo ao Nível 2 da B3",
-    "resumo": "A empresa apresentou como fica sua dívida reorganizada, com vencimentos entre 2032 e 2035. A B3 aprovou a mudança de segmento, mas ela depende da posse de conselheiros independentes.",
-    "fonte": "NovaCana",
-    "link": "https://www.novacana.com/noticias/raizen-detalha-novas-dividas-e-avanca-em-migracao-para-o-nivel-2-da-b3"
-   },
-   {
-    "titulo": "Órgão marítimo da ONU reconhece baixa emissão do etanol de cana",
-    "resumo": "A Organização Marítima Internacional aprovou um índice de carbono para o etanol de cana cerca de 80% menor que o do combustível fóssil dos navios. Isso pode abrir espaço para o etanol brasileiro na navegação.",
-    "fonte": "Click Petróleo e Gás",
-    "link": "https://clickpetroleoegas.com.br/imo-aprova-valor-de-21-2-g-de-co2-equivalente-por-megajoule-para-o-etanol-de-cana-e-abre-caminho-a-mais-portos-mhbb01"
-   }
-  ],
-  "politica": [
-   {
-    "titulo": "STF tem três votos para manter o fim da escala 6x1",
-    "resumo": "Os ministros Flávio Dino, Alexandre de Moraes e Cármen Lúcia votaram contra adiar a nova jornada. O limite semanal cai de 44 para 42 horas nesta quarta-feira, e o julgamento termina na terça.",
-    "fonte": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/stf-tem-tres-votos-contra-adiamento-do-fim-da-escala-6x1"
-   },
-   {
-    "titulo": "Governo e Congresso discutem projeto contra supersalários",
-    "resumo": "Alckmin, Hugo Motta e Davi Alcolumbre se reuniram para tratar do limite a pagamentos acima do teto no serviço público. A entrega do texto ao Congresso ficou para terça-feira.",
-    "fonte": "Diário Carioca",
-    "link": "https://www.diariocarioca.com/2026/12/14/politica/alckmin-motta-alcolumbre-supersalarios/"
-   },
-   {
-    "titulo": "Congresso vota diretrizes do Orçamento na última semana antes do recesso",
-    "resumo": "Deputados e senadores analisam a LDO e o Orçamento de 2027 e uma série de vetos presidenciais. O STF também tem pauta cheia antes das férias, que começam no dia 20.",
-    "fonte": "Bahia Notícias",
-    "link": "https://www.bahianoticias.com.br/noticia/324652-ultima-semana-antes-das-festas-tem-polemicas-previstas-para-os-tres-poderes-confira-a-pauta-de-brasilia"
-   },
-   {
-    "titulo": "STF forma maioria contra policiais como assessores de ministros",
-    "resumo": "Seis ministros apoiaram proibir delegados e militares de atuar em gabinetes, salvo na segurança. Um pedido de vista adiou a conclusão do caso.",
-    "fonte": "Última Hora News",
-    "link": "https://ultimahoranews.com.br/stf-forma-maioria-contra-delegados-em-gabinetes-de-ministros"
-   },
-   {
-    "titulo": "Governo decreta luto oficial de três dias pela morte de Raoni",
-    "resumo": "O líder indígena Raoni Metuktire morreu nesta segunda-feira, em Mato Grosso, aos 94 anos. O presidente Lula decretou três dias de luto oficial.",
-    "fonte": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/direitos-humanos/audio/2026-12/lula-decreta-luto-oficial-de-tres-dias-pela-morte-de-raoni"
-   }
-  ],
-  "tecnologia": [
-   {
-    "titulo": "Falha global derruba WhatsApp, Instagram e Facebook",
-    "resumo": "Os aplicativos da Meta ficaram fora do ar em vários países na manhã de segunda-feira. Dezenas de milhares de pessoas relataram problemas, e a empresa não explicou a causa.",
-    "fonte": "Euronews",
-    "link": "https://pt.euronews.com/2026/12/14/meta-sofre-falha-global-instagram-whatsapp-e-facebook-em-baixo"
-   },
-   {
-    "titulo": "Google lança agente pessoal de IA e novo Gemini Live",
-    "resumo": "O novo agente do Gemini faz resumos diários e executa tarefas com a aprovação do usuário. A nova versão do Gemini Live, que aceita vários pedidos por voz, já chegou ao Brasil.",
-    "fonte": "MacMagazine",
-    "link": "https://macmagazine.com.br/post/2026/12/14/google-lanca-agente-pessoal-de-ia-e-nova-geracao-do-gemini-live"
-   },
-   {
-    "titulo": "Chefe da Anthropic diz que a IA é mais imprevisível do que parece",
-    "resumo": "Em entrevista à TV americana, Dario Amodei disse que grandes executivos subestimam os riscos da inteligência artificial. Ele defendeu dar mais tempo para os pesquisadores criarem proteções.",
-    "fonte": "SpaceMoney",
-    "link": "https://spacemoney.com.br/tecnologia/anthropic-amodei-alerta-riscos-ia"
-   },
-   {
-    "titulo": "Índia vai exigir chip no celular para usar WhatsApp e Telegram",
-    "resumo": "A partir de janeiro de 2027, novas contas nesses aplicativos na Índia vão precisar do chip SIM no próprio aparelho. No mesmo resumo, uma falha na nuvem da Microsoft afetou vários serviços.",
-    "fonte": "Smartphonology",
-    "link": "https://www.smartphonology.it/tech-news-del-14-dicembre-2026"
-   }
-  ],
-  "ciencia": [
-   {
-    "titulo": "Pérolas naturais são registradas pela primeira vez no Rio Branco",
-    "resumo": "Um professor de Roraima achou duas pequenas pérolas dentro de um mexilhão de rio guardado havia anos numa coleção de aula. É o primeiro registro desse tipo no Rio Branco.",
-    "fonte": "Roraima em Tempo",
-    "link": "https://roraimaemtempo.com.br/educacao/pesquisa-identifica-primeiras-perolas-naturais-registradas-no-rio-branco-em-roraima"
-   },
-   {
-    "titulo": "Cientistas fazem planta produzir remédio contra o câncer",
-    "resumo": "Pesquisadores da Dinamarca descobriram todo o caminho que o teixo usa para fabricar o taxol. Colocando esses genes numa planta parente do tabaco, conseguiram produzir o remédio.",
-    "fonte": "ScienceDaily",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
-   },
-   {
-    "titulo": "Vômito fossilizado revela hábitos de répteis marinhos jurássicos",
-    "resumo": "Restos regurgitados achados perto da Noruega indicam que plesiossauros caçavam moluscos no fundo do mar. Depois, eles soltavam as conchas em águas rasas.",
-    "fonte": "ScienceDaily",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
-   },
-   {
-    "titulo": "Astrofísica brasileira da NASA volta a trabalhar no Brasil",
-    "resumo": "Duília de Mello, que passou quase 30 anos nos Estados Unidos e trabalhou com o Hubble, está voltando ao país. Ela quer unir dados do telescópio James Webb e inteligência artificial.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/cientista-brasileira-da-nasa-volta-para-casa-apos-ataques-a-ciencia-e-a-imigrantes-nos-eua/"
-   }
-  ],
-  "astronomia": [
-   {
-    "titulo": "Geminídeas ainda podem ser vistas na noite de segunda",
-    "resumo": "O pico da chuva de meteoros passou, mas ainda dá para ver dezenas de meteoros por hora em locais escuros. A Lua fina ajuda a observação.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/perdeu-a-chuva-de-meteoros-geminideas-saiba-como-ver-esta-noite/"
-   },
-   {
-    "titulo": "Telescópio Roman pode achar 100 mil planetas em cinco anos",
-    "resumo": "A NASA divulgou as primeiras imagens do novo telescópio, incluindo o centro da Via Láctea. Ele enxerga uma área do céu cerca de 100 vezes maior que a do Hubble.",
-    "fonte": "Olhar Digital",
-    "link": "https://olhardigital.com.br/2026/12/13/ciencia-e-espaco/telescopio-roman-da-nasa-pode-descobrir-ate-100-mil-planetas/"
-   },
-   {
-    "titulo": "Astrônomos acham dupla recorde de buracos negros gigantes",
-    "resumo": "Dois buracos negros supermassivos foram vistos a apenas 570 anos-luz um do outro, numa galáxia muito distante. A luz deles saiu quando o Universo era bem jovem.",
-    "fonte": "ScienceDaily",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
-   }
-  ],
-  "filosofia": [
-   {
-    "titulo": "Café Filosófico discute a filosofia chinesa do século 21",
-    "resumo": "O filósofo Antônio Florentino Neto apresentou pensadores chineses que defendem a convivência entre povos e técnicas diferentes. A conversa também tratou de inteligência artificial.",
-    "fonte": "Brasil 247",
-    "link": "https://www.brasil247.com/sul-global/filosofia-chinesa-do-seculo-xxi-propoe-coexistencia-tecnodiversidade-e-fim-da-logica-imperialista"
-   },
-   {
-    "titulo": "Filósofo Denis Rosenfield analisa o futuro da direita",
-    "resumo": "Em entrevista, o professor aposentado da UFRGS disse ver falta de liderança na direita após a última eleição. Ele citou alguns nomes que podem ganhar espaço nos próximos anos.",
-    "fonte": "Juruá 24 Horas / CNN Brasil",
-    "link": "https://jurua24horas.com/noticia/fuga-de-flavio-abriu-espaco-para-novas-liderancas-na-direita-diz-filosofo"
-   },
-   {
-    "titulo": "A frase de Nietzsche que inspirou Viktor Frankl",
-    "resumo": "Um texto relembra o aforismo de Nietzsche sobre ter um motivo para viver, escrito em 1888. A ideia foi retomada pelo psiquiatra Viktor Frankl em seu livro mais conhecido.",
-    "fonte": "Revista Oeste",
-    "link": "https://revistaoeste.com/oestegeral/2026/12/14/friedrich-nietzsche-filosofo-alemao-quem-tem-porque-viver"
-   }
-  ],
-  "livros": [
-   {
-    "titulo": "Edimilson de Almeida Pereira e Judite Canha Fernandes vencem o Oceanos",
-    "resumo": "Os dois autores dividem o principal prêmio da literatura em português, com 150 mil reais cada. A partir de 2027, a Fundação Itaú passa a organizar o prêmio.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/14/edimilson-canha-oceanos/"
-   },
-   {
-    "titulo": "Editora Bloomsbury recebe primeira parte do acordo com a Anthropic",
-    "resumo": "A editora britânica recebeu 7,2 milhões de libras do acordo coletivo sobre uso de livros no treino de IA. O acordo total prevê cerca de 3 mil dólares por obra.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/14/bloomsbury-anthropic/"
-   },
-   {
-    "titulo": "Riley Sager segue no topo dos mais vendidos no Brasil",
-    "resumo": "O suspense O massacre da família Hope liderou a lista Nielsen-PublishNews pela segunda semana. Socorro Acioli aparece em segundo lugar na ficção.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/14/riley-sager-mantem-a-lideranca-da-lista-nielsen-publishnews-pela-segunda-semana-seguida/"
-   },
-   {
-    "titulo": "HarperCollins cria selo que lança livros primeiro em áudio",
-    "resumo": "O novo selo americano vai publicar romances, fantasia e suspense começando pelo audiolivro. O livro impresso vem depois.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/14/harpercollins-cria-selo-already-booked-focado-em-audio/"
-   },
-   {
-    "titulo": "Vendas de livros na Alemanha caem e livreiros apostam no Natal",
-    "resumo": "Até novembro, o mercado alemão vendeu 1,7% menos que no ano passado. Só a ficção cresceu no período.",
-    "fonte": "PublishNews",
-    "link": "https://www.publishnews.com.br/materias/2026/12/14/mercado-alemao-de-livros-2026/"
-   }
-  ]
- }
+  "gerado": "2026-12-15T22:45:54-03:00",
+  "assuntos": {
+    "cana": [
+      {
+        "titulo": "Açúcar cai em Nova York com produção forte no Brasil e na Índia",
+        "resumo": "O açúcar bruto recuou quase dois por cento na bolsa de Nova York. Dados mostram que o Centro-Sul dobrou a produção de açúcar na segunda metade de novembro em relação ao ano passado.",
+        "fonte": "Safras & Mercado",
+        "link": "https://safras.com.br/acucar-cai-em-ny-diante-de-fortes-numeros-de-producao-no-brasil-e-india/"
+      },
+      {
+        "titulo": "Ações da Raízen disparam após plano para renegociar dívida",
+        "resumo": "Os papéis da Raízen chegaram a subir mais de vinte por cento na segunda-feira. A empresa detalhou como pretende renegociar cerca de sessenta e um bilhões de reais em dívidas, com aporte da Shell.",
+        "fonte": "NovaCana",
+        "link": "https://www.novacana.com/noticias/acoes-da-raizen-sobem-mais-de-20-apos-empresa-detalhar-plano-para-renegociar-divida-de-r-61-4-bilhoes"
+      },
+      {
+        "titulo": "Quem abasteceu só com etanol em SP economizou R$ 500",
+        "resumo": "Um cálculo do governo paulista mostra economia média de quinhentos reais em 2026 para quem usou apenas etanol. O preço médio do etanol ficou abaixo de setenta por cento do da gasolina.",
+        "fonte": "NovaCana",
+        "link": "https://www.novacana.com/noticias/quem-optou-por-etanol-em-sp-economizou-em-media-r-500-em-2026"
+      },
+      {
+        "titulo": "Usina mineira usa vinhaça para mover frota de caminhões",
+        "resumo": "Uma usina em Tupaciguara, Minas Gerais, transforma a vinhaça da cana em biometano para abastecer seus caminhões. A empresa diz que isso pode cortar até três quartos das emissões de gás carbônico da frota.",
+        "fonte": "NovaCana",
+        "link": "https://www.novacana.com/noticias/vinhaca-da-cana-vira-combustivel-renovavel-em-frota-de-usina-em-mg"
+      },
+      {
+        "titulo": "Etanol hidratado sobe e anidro cai nas usinas paulistas",
+        "resumo": "Segundo o Cepea, o litro do hidratado nas usinas de São Paulo subiu um pouco, para perto de dois reais e noventa e nove. Já o anidro teve leve queda na semana.",
+        "fonte": "NovaCana",
+        "link": "https://www.novacana.com/noticias/hidratado-sobe-0-57-e-anidro-recua-0-17-nesta-semana-nas-usinas-paulistas"
+      }
+    ],
+    "politica": [
+      {
+        "titulo": "Senado aprova nova política industrial, que vai à sanção",
+        "resumo": "O Senado aprovou o projeto que cria uma política nacional de indústria, tecnologia e comércio exterior. O texto permite dar preferência a produtos nacionais nas compras públicas e segue para o presidente.",
+        "fonte": "Agência Senado",
+        "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-apoio-a-industria-nacional-seguem-para-sancao"
+      },
+      {
+        "titulo": "Senado proíbe bancos de recusar contas de políticos",
+        "resumo": "Por quarenta e dois a trinta votos, o Senado aprovou projeto que impede bancos de negar contas e empréstimos a pessoas politicamente expostas. O relator retirou a pena de prisão, e o texto volta para a Câmara.",
+        "fonte": "SpaceMoney",
+        "link": "https://www.spacemoney.com.br/politica/senado-aprova-projeto-pessoas-politicamente-expostas"
+      },
+      {
+        "titulo": "Câmara aprova créditos de IBS e CBS ligados à reciclagem",
+        "resumo": "A Câmara aprovou por ampla maioria um projeto sobre créditos dos novos impostos IBS e CBS em operações com resíduos sólidos. A proposta agora vai ao Senado.",
+        "fonte": "Atlas Público",
+        "link": "https://atlaspublico.com.br/camara/noticias/camara-aprova-substitutivo-ao-plp-321-2026-sobre-creditos-e-111194"
+      },
+      {
+        "titulo": "Lula critica G20 por deixar o clima de fora",
+        "resumo": "O presidente Lula criticou a cúpula do G20 em Miami por não tratar das mudanças climáticas. O Brasil não assinou a declaração final divulgada pela Casa Branca.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/lula-critica-g20-por-ignorar-mudancas-climaticas-contramao-da-realidade"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Gol confirma vazamento de dados de passageiros",
+        "resumo": "A Gol informou que houve acesso indevido a um de seus sistemas, expondo nome, CPF e dados de reservas. Senhas e cartões não foram afetados, e a empresa alerta para mensagens golpistas.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/15/seguranca/gol-confirma-vazamento-de-dados-de-passageiros-e-alerta-para-golpes"
+      },
+      {
+        "titulo": "OpenAI diz ter resolvido a conjectura de Beal",
+        "resumo": "A OpenAI afirma que um modelo interno resolveu um problema matemático aberto desde 1993, com prêmio de um milhão de dólares. A solução ainda precisa ser conferida por matemáticos independentes.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/openai-afirma-ter-resolvido-problema-matematico-que-vale-mais-de-r-5-milhoes"
+      },
+      {
+        "titulo": "EUA querem 50 bilhões de dólares para IA militar",
+        "resumo": "O governo americano pediu ao Congresso cerca de cinquenta bilhões de dólares para ampliar a computação de inteligência artificial do Pentágono. A verba ainda depende das negociações do orçamento de defesa.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar"
+      },
+      {
+        "titulo": "Declaração do G20 troca IA por superinteligência",
+        "resumo": "O texto final do G20, publicado pelos Estados Unidos, usa o termo superinteligência no lugar de inteligência artificial. O Brasil não endossou o documento.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/g20-usa-termo-superinteligencia-em-declaracao-final-brasil-nao-assina-documento"
+      },
+      {
+        "titulo": "Aluguel de robôs humanoides ganha força",
+        "resumo": "Empresas começam a alugar robôs humanoides por hora, dia ou tarefa, em vez de vendê-los. A ideia é baratear o acesso a máquinas que custam milhares de dólares.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/15/robotica/quer-alugar-um-robo-humanoide-esse-pode-ser-o-proximo-grande-negocio-da-tecnologia"
+      }
+    ],
+    "ciencia": [
+      {
+        "titulo": "Cientistas criam a menor árvore de Natal do mundo",
+        "resumo": "Pesquisadores europeus montaram uma molécula em forma de árvore com pouco mais de um nanômetro de altura. Ela foi fotografada com microscópios capazes de ver átomos.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/menor-arvore-de-natal-do-mundo-e-50-mil-vezes-mais-fina-que-cabelo"
+      },
+      {
+        "titulo": "Conceito centenário da química é questionado",
+        "resumo": "Pesquisadores da Austrália e do Reino Unido mostraram que o efeito indutivo, ensinado há cerca de cem anos, falha em casos importantes. Eles propõem uma explicação mais simples para os livros didáticos.",
+        "fonte": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+      },
+      {
+        "titulo": "Luz do dia ajuda a ter sono mais profundo",
+        "resumo": "Um estudo da Universidade de Manchester mostrou que mais luz durante o dia leva a dormir e acordar mais cedo. Quem teve exposição à luz mais regular também teve sono profundo mais forte.",
+        "fonte": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm"
+      }
+    ],
+    "astronomia": [
+      {
+        "titulo": "Telescópio Roman mostra Nebulosa de Órion cheia de estrelas jovens",
+        "resumo": "O novo telescópio Roman, da NASA, fotografou a Nebulosa de Órion em detalhes. A imagem revela estrelas nascendo, discos que formam planetas e galáxias ao fundo.",
+        "fonte": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+      },
+      {
+        "titulo": "NASA libera imagens gigantes do Roman para explorar com zoom",
+        "resumo": "A NASA divulgou sete imagens do telescópio Roman, a maior com dez bilhões de pixels. As observações científicas devem começar em janeiro de 2027.",
+        "fonte": "Olhar Digital",
+        "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/nasa-divulga-imagens-de-telescopio-com-10-bilhoes-de-pixels-veja-como-explorar"
+      },
+      {
+        "titulo": "Planeta com até o dobro da massa da Terra pode existir além de Netuno",
+        "resumo": "Simulações sugerem um planeta ainda não visto nos confins do Sistema Solar. O observatório Vera Rubin poderá testar a hipótese.",
+        "fonte": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+      },
+      {
+        "titulo": "Buracos negros primordiais voltam ao debate sobre matéria escura",
+        "resumo": "Um físico americano comparou doze explicações para a matéria escura. Ele concluiu que buracos negros primordiais são tão plausíveis quanto as partículas preferidas pelos cientistas.",
+        "fonte": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm"
+      }
+    ],
+    "filosofia": [
+      {
+        "titulo": "Editora Unesp lança dois livros inéditos de Foucault",
+        "resumo": "No centenário de Michel Foucault, a Editora Unesp publica as notas de um curso que ele deu na USP em 1965 e um manuscrito dos anos 1950. Os textos mostram etapas da formação do seu pensamento.",
+        "fonte": "Deu Bom Brasília",
+        "link": "https://deubombrasilia.com.br/post/lancamento-michel-foucault-dois-titulos-recuperam-momentos-decisivos-da-formacao-de-seu-pe"
+      },
+      {
+        "titulo": "A lição de Spinoza sobre o valor do esforço",
+        "resumo": "Um texto revisita a frase final da Ética de Spinoza, que diz que o excelente é tão difícil quanto raro. A leitura apresenta a ideia como um convite ao esforço.",
+        "fonte": "Revista Oeste",
+        "link": "https://revistaoeste.com/oestegeral/2026/12/15/filosofo-holandes-baruch-spinoza-encerrou-etica-obra-famosa/"
+      }
+    ],
+    "livros": [
+      {
+        "titulo": "Memórias do cacique Raoni vencem o Prêmio Biblioteca Nacional",
+        "resumo": "O livro de memórias de Raoni, morto nesta segunda-feira, venceu o prêmio na categoria de tradição oral. A obra foi narrada em sua língua e traduzida por uma equipe indígena.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/15/livro-de-memorias-do-cacique-raoni/"
+      },
+      {
+        "titulo": "Lei Cortez sai da pauta do Senado sem votação",
+        "resumo": "O projeto que limita descontos em livros recém-lançados foi debatido no plenário do Senado. Diante das críticas, a relatora pediu a retirada da pauta.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/15/lei-cortez-e-discutida-e-retirada-de-pauta-no-senado-sem-votacao/"
+      },
+      {
+        "titulo": "Rio2C abre inscrições para pitching editorial até janeiro",
+        "resumo": "Autores e detentores de direitos podem se inscrever de graça até catorze de janeiro. Até dezoito obras serão escolhidas para apresentações em abril.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/15/editorial-rio2c-janeiro/"
+      },
+      {
+        "titulo": "Livrarias independentes do México criam sistema próprio",
+        "resumo": "A rede mexicana de livrarias independentes lançou um sistema de gestão para vendas, estoque e pedidos. A ferramenta tem preço mensal único.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/15/reli-g-sys-sistema-de-gestao-livrarias-independentes-mexico/"
+      },
+      {
+        "titulo": "Livraria australiana aposta em criadores de conteúdo",
+        "resumo": "A rede QBD Books vai criar uma comunidade de influenciadores no início de 2027. A ideia é se preparar para a chegada do TikTok Shop à Austrália.",
+        "fonte": "PublishNews",
+        "link": "https://www.publishnews.com.br/materias/2026/12/15/qbd-books-comunidade-de-criadores-tiktok-shop/"
+      }
+    ]
+  }
 }
