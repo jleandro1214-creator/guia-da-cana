@@ -54,11 +54,14 @@ label.ck input{width:24px;height:24px;accent-color:var(--verde)}
 #grav{position:fixed;inset:0;background:#000;z-index:20;overflow:hidden;color:#fff;touch-action:none}
 #cam{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #cam.esp{transform:scaleX(-1)}
+#grav.semcam #cam,#grav.semcam #bVira,#grav.semcam #rec,#grav.semcam #bRec{display:none}
+#bVoz.on{background:var(--verde)!important;border-color:var(--am)!important}
 #tela{position:absolute;left:0;right:0;top:0;height:var(--ph,46%);background:rgba(0,0,0,var(--fundo,.6));overflow:hidden;padding-top:env(safe-area-inset-top)}
 #tela.esp #rolo{transform-origin:center}
 #rolo{position:absolute;left:0;right:0;top:0;padding:0 22px;will-change:transform}
 #rolo .tb{margin:0 0 .9em;white-space:pre-wrap;font-weight:700;line-height:1.35;text-shadow:0 2px 6px rgba(0,0,0,.7)}
 #rolo .tb .pz{background:var(--am);color:#3a2300;font-size:.55em;vertical-align:middle;text-shadow:none}
+#rolo .w.lido{opacity:.45}
 #rolo .fim{color:var(--am);font-size:.7em;text-align:center;padding-bottom:200%}
 #marca{position:absolute;left:0;right:0;height:0;border-top:2px dashed rgba(242,183,5,.55);pointer-events:none}
 #marca:before{content:"";position:absolute;left:0;top:-11px;border:10px solid transparent;border-left:14px solid var(--am)}
@@ -93,11 +96,14 @@ label.ck input{width:24px;height:24px;accent-color:var(--verde)}
 <div id="lista"></div>
 <div class="card">
 <h2>⚙️ Ajustes</h2>
+<label class="ck"><input type="checkbox" id="cVoz"> 🎙️ Rolagem por voz: o texto anda junto com a sua fala</label>
+<label class="ck"><input type="checkbox" id="cSemCam"> 💻 Só o texto, sem câmera (notebook mostrando o texto e o celular filmando)</label>
 <label class="ck"><input type="checkbox" id="cEsp"> Espelhar o texto (só para vidro de teleprompter)</label>
 <div class="reg"><span>Contagem antes de gravar</span><button data-r="conta" data-d="-1">−</button><output id="oConta"></output><button data-r="conta" data-d="1">＋</button></div>
 <div class="reg"><span>Pausa padrão do [pausa]</span><button data-r="pausa" data-d="-1">−</button><output id="oPausa"></output><button data-r="pausa" data-d="1">＋</button></div>
 <div class="reg"><span>Altura da área do texto</span><button data-r="ph" data-d="-5">−</button><output id="oPh"></output><button data-r="ph" data-d="5">＋</button></div>
 <div class="reg"><span>Escurecer atrás do texto</span><button data-r="fundo" data-d="-10">−</button><output id="oFundo"></output><button data-r="fundo" data-d="10">＋</button></div>
+<p class="mut">Rolagem por voz: o app ouve pelo microfone e acompanha o que você fala. Se você para, o texto para. Funciona melhor no Chrome, com internet e sem barulho em volta.</p>
 <p class="mut">Dica: o texto fica no alto da tela, perto da câmera da frente. Assim parece que você está olhando para quem assiste.</p>
 </div>
 </main>
@@ -151,7 +157,7 @@ Deixe uma linha em branco entre um trecho e outro."></textarea>
 <div class="l1">
 <button id="vMenos" aria-label="Mais devagar">🐢</button><div class="vl">vel.<b id="vVal">5</b></div><button id="vMais" aria-label="Mais rápido">🐇</button>
 <button id="fMenos">A−</button><button id="fMais">A+</button>
-<button id="bPausa" aria-label="Pausar">⏸</button><button id="bTopo" aria-label="Voltar ao início">⏮</button><button id="bVira" aria-label="Trocar câmera">🔄</button>
+<button id="bVoz" aria-label="Rolagem por voz">🎙️</button><button id="bPausa" aria-label="Pausar">⏸</button><button id="bTopo" aria-label="Voltar ao início">⏮</button><button id="bVira" aria-label="Trocar câmera">🔄</button>
 </div>
 <div class="l2"><button class="sec" id="bSair">✕ Sair</button><button id="bRec" aria-label="Gravar"></button><button class="sec" id="bEns">👀 Ensaiar</button></div>
 </div>
@@ -203,13 +209,17 @@ Desses aqui, três viraram contos meus. O Alienista, Crime e Castigo e A Metamor
 
 let R=ler("tp-roteiros",null);
 if(!R){R=[{id:"p1",titulo:"Minha estante, parte 1",texto:P1},{id:"p2",titulo:"Minha estante, parte 2",texto:P2}];grava("tp-roteiros",R)}
-const C=Object.assign({vel:5,fonte:34,conta:3,pausa:2,ph:46,fundo:60,esp:false,frente:true},ler("tp-cfg",{}));
+const C=Object.assign({vel:5,fonte:34,conta:3,pausa:2,ph:46,fundo:60,esp:false,frente:true,voz:false,semCam:false},ler("tp-cfg",{}));
 const salvaC=()=>grava("tp-cfg",C),salvaR=()=>grava("tp-roteiros",R);
 
 const PZ=/\[pausa(?:\s+(\d+(?:[.,]\d+)?))?\]/gi;
 const trechosDe=t=>t.split(/\n\s*\n/).map(s=>s.trim()).filter(s=>s.replace(PZ,"").trim());
 const palavras=t=>(t.replace(PZ," ").match(/\S+/g)||[]).length;
 const dur=t=>{const s=Math.round(palavras(t)/2.5+[...t.matchAll(PZ)].reduce((a,m)=>a+(m[1]?parseFloat(m[1].replace(",",".")):C.pausa),0));return s<60?s+" s":Math.floor(s/60)+" min "+(s%60?s%60+" s":"")};
+const pzHtml=(s)=>`<span class="pz" data-s="${s?s.replace(",","."):""}">⏸ pausa${s?" "+s+"s":""}</span>`;
+const palHtml=t=>t.split(/(\s+)/).map(x=>/\S/.test(x)?`<span class="w">${esc(x)}</span>`:x).join("");
+const comPalavras=t=>{let o="",u=0;for(const m of t.matchAll(PZ)){o+=palHtml(t.slice(u,m.index))+pzHtml(m[1]);u=m.index+m[0].length}return o+palHtml(t.slice(u))};
+const norm=w=>w.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");
 const comPausas=t=>esc(t).replace(PZ,(m,s)=>`<span class="pz" data-s="${s?s.replace(",","."):""}">⏸ pausa${s?" "+s+"s":""}</span>`);
 
 /* navegação */
@@ -222,10 +232,12 @@ $$("[data-volta]").forEach(b=>b.onclick=volta);
 function pintaLista(){
  $("#lista").innerHTML=R.length?R.map(r=>`<div class="card rt" data-id="${r.id}"><b>${esc(r.titulo||"Sem nome")}</b><span class="mut">${trechosDe(r.texto).length} trechos · ${palavras(r.texto)} palavras · fala de ≈ ${dur(r.texto)}</span></div>`).join(""):`<p class="mut">Nenhum roteiro ainda. Toque em Novo roteiro e cole seu texto.</p>`;
  $$("#lista .rt").forEach(c=>c.onclick=()=>{atual=R.find(r=>r.id===c.dataset.id);pintaRot();mostra("sRot")});
- $("#oConta").textContent=C.conta?C.conta+" s":"sem";$("#oPausa").textContent=C.pausa+" s";$("#oPh").textContent=C.ph+"%";$("#oFundo").textContent=C.fundo+"%";$("#cEsp").checked=C.esp;
+ $("#oConta").textContent=C.conta?C.conta+" s":"sem";$("#oPausa").textContent=C.pausa+" s";$("#oPh").textContent=C.ph+"%";$("#oFundo").textContent=C.fundo+"%";$("#cEsp").checked=C.esp;$("#cVoz").checked=C.voz;$("#cSemCam").checked=C.semCam;
 }
 $$("[data-r]").forEach(b=>b.onclick=()=>{const k=b.dataset.r,d=+b.dataset.d,lim={conta:[0,10],pausa:[1,10],ph:[25,80],fundo:[0,90]}[k];C[k]=Math.min(lim[1],Math.max(lim[0],C[k]+d));salvaC();pintaLista()});
 $("#cEsp").onchange=e=>{C.esp=e.target.checked;salvaC()};
+$("#cVoz").onchange=e=>{C.voz=e.target.checked;salvaC();if(C.voz&&!SR)avisa("Este navegador não reconhece fala. Use o Chrome.")};
+$("#cSemCam").onchange=e=>{C.semCam=e.target.checked;salvaC()};
 
 function pintaRot(){
  if(!atual)return;$("#rTit").firstChild.textContent=atual.titulo||"Roteiro";$("#rSub").textContent=`${trechosDe(atual.texto).length} trechos · fala de ≈ ${dur(atual.texto)}`;
@@ -248,22 +260,43 @@ $("#eSalva").onclick=()=>{const texto=$("#eTxt").value.trim();if(!texto){avisa("
  salvaR();avisa("Roteiro salvo.");pintaRot();history.replaceState({t:"sRot"},"");mostra("sRot",false)};
 $("#eApaga").onclick=()=>{if(!edit||!confirm("Excluir este roteiro?"))return;R=R.filter(r=>r!==edit);salvaR();atual=null;edit=null;pintaLista();history.replaceState({t:"sLista"},"");mostra("sLista",false)};
 
+/* rolagem por voz */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let reco=null,ouvindo=false,vi=0,alvo=0,ws=[],wn=[];
+const parece=(a,b)=>a===b||(a.length>=4&&b.length>=4&&a.slice(0,4)===b.slice(0,4));
+function zeraVoz(){vi=0;alvo=0;ws.forEach(e=>e.classList.remove("lido"))}
+function avanca(n){if(n<=vi)return;for(let i=vi;i<n&&i<ws.length;i++)ws[i].classList.add("lido");vi=Math.min(n,ws.length);alvo=ws[Math.max(0,vi-1)].offsetTop}
+function acompanha(txt){const ps=txt.split(/\s+/).map(norm).filter(Boolean);if(!ps.length)return;
+ for(let k=Math.min(4,ps.length);k>=1;k--){const seq=ps.slice(-k);if(k===1&&seq[0].length<3)continue;
+  const ini=Math.max(0,vi-3),fim=Math.min(wn.length-k,vi+(k===1?5:k===2?12:30));
+  for(let j=ini;j<=fim;j++){let ok=true;for(let q=0;q<k;q++)if(!parece(wn[j+q],seq[q])){ok=false;break}if(ok){avanca(j+k);return}}}}
+function ligaVoz(){if(ouvindo)return true;if(!SR){avisa("Este navegador não reconhece fala. Use o Chrome.");return false}
+ reco=new SR();reco.lang="pt-BR";reco.continuous=true;reco.interimResults=true;
+ reco.onresult=e=>{let t="";for(let i=e.resultIndex;i<e.results.length;i++)t+=" "+e.results[i][0].transcript;acompanha(t)};
+ reco.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed"){ouvindo=false;avisa("Libere o microfone para usar a rolagem por voz.");mostraEst()}else if(e.error==="network"){avisa("A rolagem por voz precisa de internet.")}};
+ reco.onend=()=>{if(ouvindo)setTimeout(()=>{if(ouvindo)try{reco.start()}catch(_){}},150)};
+ ouvindo=true;try{reco.start()}catch(_){}mostraEst();return true}
+function desligaVoz(){ouvindo=false;try{reco?.stop()}catch(_){}reco=null;mostraEst()}
+$("#bVoz").onclick=()=>{C.voz=!C.voz;salvaC();$("#bVoz").classList.toggle("on",C.voz);
+ if(C.voz){const n=ws.findIndex(e=>e.offsetTop>=pos-2);vi=Math.max(0,n);alvo=pos;if(rolando)ligaVoz();avisa("Rolagem por voz ligada. O texto vai acompanhar sua fala.")}
+ else{desligaVoz();avisa("Rolagem por voz desligada. O texto volta a rolar sozinho.")}mostraEst()};
+
 /* gravação */
 let stream=null,rec=null,pedacos=[],gravando=false,ensaio=false,rolando=false,pos=0,ult=0,raf=0,pausaAte=0,pzs=[],t0=0,tick=0,wake=null,trechoAtual=null,video=null,tipo="";
 const linhaY=()=>$("#tela").clientHeight*0.3;
 const pxs=()=>C.vel*6*(C.fonte/34);
 function aplicaVisual(){const g=$("#grav");g.style.setProperty("--ph",C.ph+"%");g.style.setProperty("--fundo",C.fundo/100);$("#rolo").style.fontSize=C.fonte+"px";$("#vVal").textContent=C.vel;$("#cam").classList.toggle("esp",C.frente);$("#rolo").style.transform=`translateY(${linhaY()-pos}px)${C.esp?" scaleX(-1)":""}`;$("#marca").style.top=linhaY()+"px";mostraEst()}
-function mostraEst(){const h=$("#rolo").scrollHeight*0.33,falta=Math.max(0,($("#rolo .fim")?.offsetTop||0)-pos)/pxs()+pzs.filter(p=>!p.feito).reduce((a,p)=>a+p.s,0);$("#est").textContent="⏱ ≈ "+Math.round(falta)+" s";}
+function mostraEst(){if(C.voz){$("#est").textContent=ouvindo?"🎙️ ouvindo sua voz":"🎙️ voz pausada";return}const h=$("#rolo").scrollHeight*0.33,falta=Math.max(0,($("#rolo .fim")?.offsetTop||0)-pos)/pxs()+pzs.filter(p=>!p.feito).reduce((a,p)=>a+p.s,0);$("#est").textContent="⏱ ≈ "+Math.round(falta)+" s";}
 async function abreCam(){
  if(stream)stream.getTracks().forEach(t=>t.stop());
  try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:C.frente?"user":"environment",width:{ideal:1080},height:{ideal:1920},aspectRatio:{ideal:9/16},frameRate:{ideal:30}},audio:{echoCancellation:true,noiseSuppression:true}});$("#cam").srcObject=stream;return true}
  catch(e){avisa("Não consegui abrir a câmera. Libere câmera e microfone para este app no Chrome.");return false}
 }
 async function abreGrav(trechos,soEnsaio=false){
- trechoAtual=trechos;$("#rolo").innerHTML=trechos.map(t=>`<p class="tb">${comPausas(t)}</p>`).join("")+`<p class="tb fim">— fim —</p>`;
- pos=0;rolando=false;pzs=$$("#rolo .pz").map(e=>({e,s:parseFloat(e.dataset.s)||C.pausa,feito:false}));
- $("#grav").hidden=false;history.pushState({t:"grav"},"");$("#pausado").hidden=true;$("#bPausa").textContent="▶";$("#rec").textContent="● 00:00";$("#rec").classList.remove("on");
- aplicaVisual();await abreCam();aplicaVisual();try{wake=await navigator.wakeLock?.request("screen")}catch(e){}
+ trechoAtual=trechos;$("#rolo").innerHTML=trechos.map(t=>`<p class="tb">${comPalavras(t)}</p>`).join("")+`<p class="tb fim">— fim —</p>`;
+ pos=0;rolando=false;ws=$$("#rolo .w");wn=ws.map(e=>norm(e.textContent));vi=0;alvo=0;pzs=$$("#rolo .pz").map(e=>({e,s:parseFloat(e.dataset.s)||C.pausa,feito:false}));
+ $("#grav").classList.toggle("semcam",!!C.semCam);$("#bVoz").classList.toggle("on",!!C.voz);$("#grav").hidden=false;history.pushState({t:"grav"},"");$("#pausado").hidden=true;$("#bPausa").textContent="▶";$("#rec").textContent="● 00:00";$("#rec").classList.remove("on");
+ aplicaVisual();if(C.semCam){if(stream)stream.getTracks().forEach(t=>t.stop());stream=null}else await abreCam();aplicaVisual();try{wake=await navigator.wakeLock?.request("screen")}catch(e){}
  if(soEnsaio)comeca(false);
 }
 function fechaGrav(){paraTudo(false);if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;$("#grav").hidden=true;try{wake?.release()}catch(e){}wake=null}
@@ -272,7 +305,7 @@ $("#bSair").onclick=()=>{if(gravando&&!confirm("Parar e descartar esta gravaçã
 function contagem(n){return new Promise(r=>{const c=$("#conta");if(!n){r();return}c.hidden=false;let i=n;c.textContent=i;const t=setInterval(()=>{i--;if(i<=0){clearInterval(t);c.hidden=true;r()}else c.textContent=i},1000)})}
 let contando=false;
 async function comeca(gravar){
- if(contando)return;contando=true;pos=0;pzs.forEach(p=>p.feito=false);aplicaVisual();
+ if(contando)return;contando=true;pos=0;pzs.forEach(p=>p.feito=false);zeraVoz();aplicaVisual();
  await contagem(C.conta);contando=false;if($("#grav").hidden)return;
  if(gravar){
   if(!stream||!window.MediaRecorder){avisa("Este celular não deixou gravar. Atualize o Chrome.");return}
@@ -280,20 +313,21 @@ async function comeca(gravar){
   pedacos=[];rec=new MediaRecorder(stream,tipo?{mimeType:tipo,videoBitsPerSecond:8e6}:{});rec.ondataavailable=e=>e.data.size&&pedacos.push(e.data);rec.onstop=terminou;rec.start(1000);
   gravando=true;t0=Date.now();$("#bRec").classList.add("on");$("#rec").classList.add("on");tick=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$("#rec").textContent="● "+String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")},500);
  }
- ensaio=!gravar;$("#bEns").textContent=ensaio?"■ Parar ensaio":"👀 Ensaiar";rola(true);
+ ensaio=!gravar;$("#bEns").textContent=ensaio?(C.semCam?"■ Parar":"■ Parar ensaio"):"👀 Ensaiar";rola(true);if(C.voz)ligaVoz();
 }
 function rola(on){rolando=on;$("#pausado").hidden=on||(!gravando&&!ensaio);$("#bPausa").textContent=on?"⏸":"▶";cancelAnimationFrame(raf);if(on){ult=performance.now();raf=requestAnimationFrame(passo)}}
 function passo(t){const dt=(t-ult)/1000;ult=t;
- if(Date.now()>=pausaAte){pos+=pxs()*dt;
+ if(C.voz){pos+=(alvo-pos)*Math.min(1,dt*5)}
+ else if(Date.now()>=pausaAte){pos+=pxs()*dt;
   const ly=linhaY();for(const p of pzs){if(!p.feito&&p.e.offsetTop+p.e.offsetHeight/2<=pos){p.feito=true;pausaAte=Date.now()+p.s*1000;break}}
   const fim=$("#rolo .fim").offsetTop;if(pos>=fim){pos=fim}
  }
  aplicaVisual();if(rolando)raf=requestAnimationFrame(passo)}
-function paraTudo(salvar=true){cancelAnimationFrame(raf);rolando=false;ensaio=false;clearInterval(tick);$("#bRec").classList.remove("on");$("#rec").classList.remove("on");$("#bEns").textContent="👀 Ensaiar";$("#pausado").hidden=true;if(gravando){gravando=false;if(!salvar)rec.onstop=null;rec.stop()}}
-$("#bRec").onclick=()=>{if(contando)return;if(gravando)paraTudo(true);else{if(ensaio)paraTudo();comeca(true)}};
+function paraTudo(salvar=true){desligaVoz();cancelAnimationFrame(raf);rolando=false;ensaio=false;clearInterval(tick);$("#bRec").classList.remove("on");$("#rec").classList.remove("on");$("#bEns").textContent="👀 Ensaiar";$("#pausado").hidden=true;if(gravando){gravando=false;if(!salvar)rec.onstop=null;rec.stop()}}
+$("#bRec").onclick=()=>{if(contando)return;if(C.semCam){$("#bEns").click();return}if(gravando)paraTudo(true);else{if(ensaio)paraTudo();comeca(true)}};
 $("#bEns").onclick=()=>{if(gravando)return avisa("Pare a gravação primeiro.");if(ensaio)paraTudo();else comeca(false)};
-$("#bPausa").onclick=()=>{if(!gravando&&!ensaio){comeca(false);return}rola(!rolando)};
-$("#bTopo").onclick=()=>{pos=0;pzs.forEach(p=>p.feito=false);pausaAte=0;aplicaVisual()};
+$("#bPausa").onclick=()=>{if(!gravando&&!ensaio){comeca(false);return}rola(!rolando);if(C.voz){if(rolando)ligaVoz();else desligaVoz()}};
+$("#bTopo").onclick=()=>{pos=0;pzs.forEach(p=>p.feito=false);pausaAte=0;zeraVoz();aplicaVisual()};
 $("#vMenos").onclick=()=>{C.vel=Math.max(1,C.vel-1);salvaC();aplicaVisual()};
 $("#vMais").onclick=()=>{C.vel=Math.min(20,C.vel+1);salvaC();aplicaVisual()};
 $("#fMenos").onclick=()=>{C.fonte=Math.max(20,C.fonte-3);salvaC();aplicaVisual()};
@@ -303,7 +337,7 @@ $("#bVira").onclick=async()=>{if(gravando)return avisa("Troque a câmera antes d
 let toq=null;const tela=$("#tela");
 tela.addEventListener("pointerdown",e=>{toq={y:e.clientY,p:pos,mov:false};tela.setPointerCapture(e.pointerId)});
 tela.addEventListener("pointermove",e=>{if(!toq)return;const d=toq.y-e.clientY;if(Math.abs(d)>8)toq.mov=true;if(toq.mov){pos=Math.max(0,toq.p+d);aplicaVisual()}});
-tela.addEventListener("pointerup",()=>{if(toq&&!toq.mov)$("#bPausa").click();toq=null});
+tela.addEventListener("pointerup",()=>{if(toq&&!toq.mov)$("#bPausa").click();else if(toq&&C.voz){const n=ws.findIndex(e=>e.offsetTop>=pos-2);ws.forEach((e,i)=>e.classList.toggle("lido",i<n));vi=Math.max(0,n);alvo=pos}toq=null});
 addEventListener("keydown",e=>{if($("#grav").hidden)return;if(e.code==="Space"||e.key==="Enter"){e.preventDefault();$("#bPausa").click()}if(e.key==="ArrowUp"){C.vel=Math.min(20,C.vel+1);aplicaVisual()}if(e.key==="ArrowDown"){C.vel=Math.max(1,C.vel-1);aplicaVisual()}});
 addEventListener("resize",()=>{if(!$("#grav").hidden)aplicaVisual()});
 
