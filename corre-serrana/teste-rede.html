@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Teste de rede</title><pre id="o">...</pre><script type="module">
+const o=document.getElementById('o'),w=t=>o.textContent+='\n'+t;w('webgl '+!!document.createElement('canvas').getContext('webgl2'));
+import {sala} from './rede.js';const S=['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt'];
+for(const u of S){globalThis.__serv=[u];try{const t=performance.now();const L=[];const a=await sala(undefined,m=>{},()=>{});const b=await sala(a.cod,m=>L.push(performance.now()-m.t),()=>{});const lg=performance.now()-t;for(let i=0;i<30;i++){a.manda({t:performance.now()});await new Promise(r=>setTimeout(r,140))}await new Promise(r=>setTimeout(r,1500));w(u+' ligou em '+(lg|0)+'ms recebidas '+L.length+'/30 atraso medio '+(L.reduce((a,b)=>a+b,0)/L.length|0)+' max '+(Math.max(...L)|0));a.fecha();b.fecha()}catch(e){w(u+' ERRO '+e.message)}}w('FIM')
+</script>
