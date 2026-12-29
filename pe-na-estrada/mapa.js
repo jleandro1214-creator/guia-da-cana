@@ -5,9 +5,9 @@ const LON = -47.55, LAT = -21.19, KX = 111320 * Math.cos(LAT * Math.PI / 180) / 
 export const P = (lo, la) => [(-lo / 1e4 - LON) * KX, (la / 1e4 + LAT) * KZ]; // lon e lat escritos sem sinal e sem vírgula
 // cidade: raio no jogo, prédios (0 a 1)
 export const NOS = {
-  rp: { n: 'Ribeirão Preto', p: [477866, 211836], r: 400, pr: .5 }, ser: { n: 'Serrana', p: [476050, 212030], r: 170, pr: .06 }, caj: { n: 'Cajuru', p: [473085, 212705], r: 165, pr: .04 }, alt: { n: 'Altinópolis', p: [473702, 210264], r: 150, pr: .04 }, bat: { n: 'Batatais', p: [475905, 208935], r: 215, pr: .12 },
-  bro: { n: 'Brodowski', p: [476556, 209928], r: 155, pr: .04 }, jar: { n: 'Jardinópolis', p: [477640, 210180], r: 170, pr: .05 }, cra: { n: 'Cravinhos', p: [477265, 213357], r: 165, pr: .05 }, sim: { n: 'São Simão', p: [475510, 214768], r: 135, pr: .02 }, srv: { n: 'Santa Rosa de Viterbo', p: [473625, 214750], r: 155, pr: .04 },
-  saz: { n: 'Serra Azul', p: [475660, 213110], r: 125, pr: .02 }, ale: { n: 'Santo Antônio da Alegria', p: [471510, 210870], r: 115, pr: 0 },
+  rp: { n: 'Ribeirão Preto', p: [477866, 211836], r: 400, pr: .5 }, ser: { n: 'Serrana', p: [476050, 212030], r: 200, pr: .06 }, caj: { n: 'Cajuru', p: [473085, 212705], r: 195, pr: .04 }, alt: { n: 'Altinópolis', p: [473702, 210264], r: 190, pr: .04 }, bat: { n: 'Batatais', p: [475905, 208935], r: 215, pr: .12 },
+  bro: { n: 'Brodowski', p: [476556, 209928], r: 190, pr: .04 }, jar: { n: 'Jardinópolis', p: [477640, 210180], r: 200, pr: .05 }, cra: { n: 'Cravinhos', p: [477265, 213357], r: 195, pr: .05 }, sim: { n: 'São Simão', p: [475510, 214768], r: 195, pr: .02 }, srv: { n: 'Santa Rosa de Viterbo', p: [473625, 214750], r: 190, pr: .04 },
+  saz: { n: 'Serra Azul', p: [475660, 213110], r: 190, pr: .02 }, ale: { n: 'Santo Antônio da Alegria', p: [471510, 210870], r: 190, pr: 0 },
   t1: { p: [473073, 210260] }, t2: { p: [471814, 210281] }, t3: { p: [472964, 211654] }, t4: { p: [475149, 212731] }, t5: { p: [475794, 214597] }, t6: { p: [476418, 214684] }, t8: { p: [478242, 210514] }, rs: { p: [477583, 212068] }, rn: { p: [477762, 211192] } };
 const R333 = ['SP-333', 'Rodovia Abrão Assed'], R330 = ['SP-330', 'Rodovia Anhanguera'], R334 = ['SP-334', 'Rodovia Cândido Portinari'], R351 = ['SP-351', 'Rodovia Altino Arantes'], R338 = ['SP-338', 'Rodovia Joaquim Ferreira'], R253 = ['SP-253', 'Rodovia Conde Francisco Matarazzo Júnior'];
 // de, para, rodovia, tipo (2 dupla, 1 simples, 0 terra), limite, pontos do meio
