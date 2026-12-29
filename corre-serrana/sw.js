@@ -1,5 +1,5 @@
-const CACHE = 'corre-serrana-v3';
-const FILES = ['./three.min.js', './mapa.js', './cidade.js', './jogo.js', './mapao.js', './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const CACHE = 'corre-serrana-v4';
+const FILES = ['./three.min.js', './mapa.js', './cidade.js', './jogo.js', './mapao.js', './rede.js', './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
