@@ -188,6 +188,7 @@ export const PISTA = pts('2016 828,2018 852,2024 867,2036 890,2044 910,2055 921,
 export const TRILHAS = [pts('2057 923,2063 936,2066 942,2059 974'), pts('2066 942,2076 932,2079 923'), pts('2103 780,2170 773')];
 export const dentroDe = (p, x, z) => { let d = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > z) !== (p[j][1] > z) && x < (p[j][0] - p[i][0]) * (z - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) d = !d; return d };
 const BAIRROS = [['Centro', '2195 1376,2247 954,1902 1385,1844 1059,2481 1152,2379 1062'], ['Jardim Dom Pedro I', '2470 1633,2617 1791,2320 1668,2663 1971'], ['Jardim Cristina', '1281 1151,1071 1312,1082 1055'], ['Vila Cristina', '1594 858,1632 913'], ['Jardim Bela Vista', '996 724,1200 683,1593 1183,1542 1151'], ['Jardim das Rosas', '1974 275,1990 66'], ['Jardim Boa Vista', '1408 618,1289 720,1526 294,1467 621'], ['Jardim Rômulo Montanari', '1608 560,1735 585,1815 523'], ['Parque São José', '1751 68'], ['Dom Camilo', '2651 933']].map(([n, p]) => [n, pts(p)]);
+export const bairros = BAIRROS.map(([n, p]) => [n, p.reduce((s, q) => s + q[0], 0) / p.length, p.reduce((s, q) => s + q[1], 0) / p.length]);
 export const bairro = (x, z) => { let m = 1e9, r = ''; for (const [n, p] of BAIRROS) for (const q of p) { const d = Math.hypot(q[0] - x, q[1] - z); if (d < m) { m = d; r = n } } return r };
 export const corrego = CORREGO.map(p => P(...p));
 const cel = {}, LC = 32, ALC = 50; // índice das ruas por quadrado, para achar a mais perto sem olhar todas
