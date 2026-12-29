@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vida em Serrana</title><meta name="description" content="Simulador da vida real nas ruas de Serrana"><meta name="theme-color" content="#0f8f8a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}body{background:#a9dcf5;color:#132b2a;font:17px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block}h1,h2,p,ul{margin:0}
+button{font-family:inherit;font-size:17px;font-weight:800;line-height:1.2;border:0;border-radius:16px;min-height:50px;padding:10px 14px;background:#fff;color:#132b2a;box-shadow:0 4px 0 #0003;cursor:pointer}button:active{transform:translateY(3px);box-shadow:0 1px 0 #0003}button:disabled{opacity:.5}
+#topo{position:fixed;top:calc(8px + env(safe-area-inset-top));left:8px;right:112px;display:grid;gap:6px;pointer-events:none}
+.li{display:flex;gap:6px;flex-wrap:wrap}.li span{background:#132b2ad9;color:#fff;font-weight:800;border-radius:99px;padding:5px 11px;font-size:15px}
+.bs{background:#ffffffee;border-radius:14px;padding:7px 10px;display:grid;gap:5px}.bs div{display:grid;grid-template-columns:24px 1fr;align-items:center;gap:6px;font-size:16px}.bs i{display:block;height:11px;border-radius:9px;background:#d9e3e2;overflow:hidden}.bs u{display:block;height:100%;border-radius:9px;transition:width .3s}
+#gps{justify-self:start;background:#1546a0;color:#fff;border:2px solid #fff;border-radius:9px;padding:4px 10px;font-weight:700;font-size:14px;line-height:1.2}
+#mini{position:fixed;top:calc(8px + env(safe-area-inset-top));right:8px;width:96px;height:96px;border-radius:50%;border:4px solid #fff;box-shadow:0 2px 8px #0004}
+#lado{position:fixed;right:8px;top:calc(114px + env(safe-area-inset-top));display:grid;gap:8px;width:96px}#lado button{font-size:14px;padding:6px 4px;min-height:48px}
+#aviso{position:fixed;left:50%;top:32%;transform:translateX(-50%);width:max-content;max-width:88vw;background:#132b2aee;color:#fff;font-weight:800;font-size:18px;text-align:center;border-radius:16px;padding:10px 16px;pointer-events:none;animation:po .25s}#aviso.bom{background:#157a3c}#aviso.mal{background:#c2261e}@keyframes po{from{transform:translateX(-50%) scale(.7)}}
+#sobe{position:fixed;inset:0;pointer-events:none}#sobe b{position:absolute;top:44%;transform:translateX(-50%);font-size:23px;font-weight:900;-webkit-text-stroke:5px #132b2a;paint-order:stroke fill;animation:sb 1.4s forwards;white-space:nowrap}@keyframes sb{to{top:32%;opacity:0}}
+#alav{position:fixed;left:0;top:0;pointer-events:none}#alav:before{content:"";position:absolute;width:104px;height:104px;margin:-52px;border-radius:50%;background:#fff5;border:3px solid #fff9}#alav i{position:absolute;width:48px;height:48px;margin:-24px;border-radius:50%;background:#fffd}
+#acoes{position:fixed;left:10px;right:10px;bottom:calc(12px + env(safe-area-inset-bottom));display:grid;gap:8px;pointer-events:none}#acoes>*{pointer-events:auto}#acoes h3{margin:0;justify-self:center;background:#132b2ad9;color:#fff;border-radius:99px;padding:4px 14px;font-size:15px}
+.ac{font-size:16px;display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:8px;text-align:left;padding:8px 12px;min-height:54px;width:100%}.ac span{font-size:26px}.ac small{font-weight:700;font-size:14px;display:flex;gap:7px;white-space:nowrap}.m{color:#157a3c}.n{color:#c2261e}
+#faz{position:fixed;left:50%;bottom:16%;transform:translateX(-50%);width:min(320px,84vw);background:#fff;border-radius:18px;padding:12px 16px;font-weight:800;text-align:center;display:grid;gap:8px;box-shadow:0 4px 16px #0004}#faz i{height:12px;border-radius:9px;background:#d9e3e2;overflow:hidden;display:block}#faz u{display:block;height:100%;width:0;background:#17aaa3}
+#tela{position:fixed;inset:0;z-index:5;overflow:auto;display:grid;align-items:end;justify-items:center;padding:calc(16px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(#0000 34%,#0b5f5ce8 52%,#0b5f5cf8 70%)}#tela.ap{top:36%;background:#0b5f5c;border-radius:24px 24px 0 0;align-items:start;padding-top:14px}#tela.ap .cxa{gap:8px}#tela.ap .op{gap:6px}#tela.ap .op button:not(.tx){width:41px;min-height:41px}#tela.ap .gr{position:sticky;bottom:0}#tela.ap .op .tx{min-height:42px}#tela.cheia{background:#0b5f5cf2;align-items:center}
+.cxa{width:min(460px,100%);display:grid;gap:11px;text-align:center;color:#fff}h1{font:900 56px/.9 system-ui;letter-spacing:-2px;-webkit-text-stroke:11px #0b3f3d;paint-order:stroke fill}h1 small{display:block;font-size:36px;color:#ffc71f}h2{font-size:30px;line-height:1.1}
+.gr{min-height:62px;font-size:24px;background:#ffc71f;box-shadow:0 6px 0 #b57d00;border-radius:20px}.par{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}.cr{font-size:13px}.cr a{color:#fff}
+.li2{list-style:none;padding:0;display:grid;gap:7px;text-align:left}.li2 li,.li2 button{background:#fff;color:#132b2a;border-radius:14px;padding:9px 12px;font-weight:700;display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;width:100%;text-align:left}.li2 .ok{background:#cdeed8}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:left}.duo div{background:#fff;color:#132b2a;border-radius:14px;padding:10px 12px;font-size:15px}.duo b{display:block;font-size:16px;margin-bottom:4px}
+.op{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}.op button{width:46px;min-height:46px;padding:0;border-radius:50%;border:3px solid #fff}.op .tx{width:auto;border-radius:14px;padding:0 12px;font-size:15px}.op [aria-pressed=true]{outline:4px solid #ffc71f}.op+p,.rot{font-weight:800;font-size:15px}
+.fala{background:#fff;color:#132b2a;border-radius:18px;padding:14px 16px;text-align:left;font-size:18px}.fala b{display:block;color:#0f8f8a}.esc button{text-align:left;width:100%}.esc{display:grid;gap:9px}
+#splash{position:fixed;inset:0;z-index:99;background:#0f8f8a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .4s}#splash img{width:140px;height:140px;border-radius:30px;box-shadow:0 8px 24px #0005}#splash b{font-size:28px}#splash.fim{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+</style></head><body>
+<canvas id="c" aria-label="Cidade em 3D"></canvas>
+<div id="topo" hidden><div class="li"><span id="hr"></span><span id="di"></span></div><div class="bs"><div title="Energia">⚡<i><u id="b0"></u></i></div><div title="Barriga">🍽️<i><u id="b1"></u></i></div><div title="Alegria">😊<i><u id="b2"></u></i></div></div><div id="gps"></div></div>
+<canvas id="mini" width="200" height="200" hidden></canvas><div id="lado" hidden><button id="tar"></button><button id="pausa">❚❚ Pausa</button></div>
+<div id="aviso" role="status" hidden></div><div id="sobe"></div><div id="alav" hidden><i></i></div><div id="acoes" hidden></div><div id="faz" hidden><span id="fz"></span><i><u id="fb"></u></i></div>
+<div id="tela" hidden><div class="cxa" id="cx"></div></div>
+<div id="splash"><img src="icon-512.png" alt=""><b>Vida em Serrana</b></div>
+<script type="module" src="jogo.js"></script>
+</body></html>
