@@ -44,6 +44,7 @@ h1{font-size:38px;line-height:1.05;margin:0}h2{font-size:29px;line-height:1.1;ma
  <button id="serv" hidden></button><div id="aviso" hidden></div><div id="base"><span id="msg"></span><div class="tq" id="tq"></div></div>
 </div>
 <div id="tela" class="tela"><div class="cxa" id="cx"></div></div>
+<script src="sons.js"></script>
 <script>{
 const $=i=>document.getElementById(i),W=1086,H=1448;
 // ---- estradas: [tipo, pontos] a = asfalto, t = terra
@@ -82,10 +83,11 @@ let chuva=0;const fator=t=>t==='a'?1:chuva>0?.45:.8;
 const rota=(a,b)=>{const D=V.map(()=>1e9),P=[],S=new Set();D[a]=0;for(;;){let u=-1;for(let i=0;i<V.length;i++)if(!S.has(i)&&D[i]<1e9&&(u<0||D[i]<D[u]))u=i;if(u<0||u===b)break;S.add(u);for(const [v,d,t] of G[u]){const c=D[u]+d/fator(t);if(c<D[v]){D[v]=c;P[v]=[u,t]}}}
  if(D[b]>=1e9)return null;const o=[];let n=b;while(n!==a){o.unshift([n,P[n][1]]);n=P[n][0]}return{o,c:D[b]}};
 // ---- progresso guardado
-let S={f:1,m:0,motor:0,tanque:0,pneu:0,cam:1,rec:0,som:true,die:100,fome:100,furo:false,div:0,visto:0};try{Object.assign(S,JSON.parse(localStorage.getItem('rota-vinhaca')||'{}'))}catch(e){}
+let S={f:1,m:0,motor:0,tanque:0,pneu:0,cam:1,rec:0,som:true,die:100,fome:100,furo:false,div:0,visto:0,mus:'forro'};try{Object.assign(S,JSON.parse(localStorage.getItem('rota-vinhaca')||'{}'))}catch(e){}
 const salva=()=>{try{localStorage.setItem('rota-vinhaca',JSON.stringify(S))}catch(e){}};
 // ---- som
 let ac;const nota=(f,d=.12,at=0,tp='triangle',g=.12)=>{if(!S.som)return;try{ac=ac||new (window.AudioContext||webkitAudioContext)();const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+at;o.type=tp;o.frequency.value=f;v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d)}catch(e){}};
+const MUSICAS=['forro','viola','eletro','noite','nada'],trocaMusica=()=>{S.mus=MUSICAS[(MUSICAS.indexOf(S.mus)+1)%MUSICAS.length];salva()},nomeMus=()=>'🎵 Música: '+Sons.NOMES[S.mus];let troT=3;
 // ---- jogo
 const CORES=['#f2c230','#ff8a3d','#5cc3ff'],TEMPO=110;
 let T=[],P=[],J=null,verde=[],fx=[],on=false,tempo=0,feitos=0,perdidos=0,ganho=0,nasce=0,meta=0,combo=0,chuvaEm=0,ult=0,avT=0,alvo=null,dedo=null,andou=0,cresce={};
@@ -107,7 +109,7 @@ const proximo=t=>{t.alvo=null;if(t.q<=0){t.alvo='u';vai(t,NU);if(!t.r.length)che
  const p=L.map(p=>[rota(t.n,NF[p.i]).c,p]).sort((a,b)=>a[0]-b[0])[0][1];p.c=t.i;t.alvo=p;vai(t,NF[p.i]);if(!t.r.length)chega(t)};
 const chega=t=>{if(t.alvo==='u'){t.est='carga';t.t=1.6}else if(t.alvo&&P.includes(t.alvo)){t.est='aplica';t.t=1.6}else proximo(t)};
 const colhe=(p,quem)=>{P.splice(P.indexOf(p),1);feitos++;let g=10+Math.round(p.t/p.d*10);if(!quem){combo++;g+=Math.min(combo-1,5)*2}else g=Math.round(g/2);ganho+=g;cresce[p.i]=40;verde.push({i:p.i,t:12});fx.push({x:F[p.i][0],y:F[p.i][1],t:1.6,s:'+'+g,c:'#fff2a8'});nota(660,.1);nota(880,.14,.08);if(alvo===p)alvo=null;if(feitos===meta)aviso('Meta batida! Continue pelas estrelas',3)};
-const passo=ag=>{if(!on)return;const dt=Math.min(.05,(ag-ult)/1000);ult=ag;sim(dt);desenha(ag/1000,dt);if(on)requestAnimationFrame(passo)};
+const passo=ag=>{if(!on){Sons.quadro(false);return}const dt=Math.min(.05,(ag-ult)/1000);ult=ag;sim(dt);Sons.musica(S.mus);Sons.quadro(on&&S.som);desenha(ag/1000,dt);if(on)requestAnimationFrame(passo)};
 const teclas={};addEventListener('keydown',e=>{if(e.key.startsWith('Arrow')){teclas[e.key]=1;e.preventDefault()}});addEventListener('keyup',e=>delete teclas[e.key]);
 const direcao=()=>{let X=(teclas.ArrowRight||0)-(teclas.ArrowLeft||0),Y=(teclas.ArrowDown||0)-(teclas.ArrowUp||0);if(!X&&!Y&&dedo){X=dedo.x-dedo.ox;Y=dedo.y-dedo.oy;if(Math.hypot(X,Y)<12)return null}const l=Math.hypot(X,Y);return l?[X/l,Y/l]:null};
 // olha um pouco à frente na estrada para saber para onde ela vai de verdade
@@ -117,7 +119,7 @@ const anda=(d,dt)=>{const j=J;const u=(p,q)=>p[0]*q[0]+p[1]*q[1];
  if(u(d,h)<-.35){[j.a,j.b]=[j.b,j.a];j.s=j.d-j.s;j.v*=.4}
  j.v+=(vel()*fator(j.t)*fraco()-j.v)*Math.min(1,dt*5);let s=j.v*dt;andou+=s;
  if(S.die>0){const v=S.die;S.die=Math.max(0,S.die-s/140);if(v>25&&S.die<=25)aviso('⛽ Diesel acabando. Toque na bomba para ir ao posto',3.5);if(S.die<=0){aviso('Diesel acabou! Vá devagar até o posto',4);nota(160,.4,0,'sawtooth',.06)}}
- if(!S.furo&&S.f>=2&&j.t==='t'&&Math.random()<s/5200/(1+S.pneu*1.2)*(chuva>0?2.2:1)){S.furo=true;aviso('💥 Furou o pneu! Toque no pneu para achar a borracharia',4);nota(120,.35,0,'square',.08);nota(80,.4,.12,'square',.07)}
+ if(!S.furo&&S.f>=2&&j.t==='t'&&Math.random()<s/5200/(1+S.pneu*1.2)*(chuva>0?2.2:1)){S.furo=true;aviso('💥 Furou o pneu! Toque no pneu para achar a borracharia',4);Sons.toca('esvazia')}
  for(let k=0;s>0&&k<6;k++){const f=j.d-j.s;if(s<f){j.s+=s;break}s-=f;
   const n=j.b,o=G[n].filter(e=>e[0]!==j.a);let m=[-2];for(const e of o){const q=V[e[0]],na=guia.some((g,i)=>i&&g===V[n]&&guia[i+1]===q),c=u(d,rumo(n,e[0]))*.6+u(d,rumo(n,e[0],26))*.4+(na?.45:0);if(c>m[0])m=[c,e]}
   if(m[0]>(o.length===1?-.45:.05)){const e=m[1];j.a=n;j.b=e[0];j.d=e[1];j.t=e[2];j.s=0}else if(u(d,rumo(n,j.a))>.1){[j.a,j.b]=[j.b,j.a];j.s=0;j.v*=.4;break}else{j.s=j.d;j.v=0;break}}
@@ -128,6 +130,7 @@ let guia=[],gT=0,dist=0;const lugar=t=>SV.filter(v=>v.t===t).map(v=>[Math.min(ro
 const refaz=()=>{const n=servico?lugar(servico).no:J.q<=0?NU:alvo?NF[alvo.i]:null;if(n===null){guia=[];dist=0;return}const A=rota(J.a,n),B=rota(J.b,n);const ca=A.c+J.s/fator(J.t),cb=B.c+(J.d-J.s)/fator(J.t),b=cb<=ca;guia=[[J.x,J.y],V[b?J.b:J.a],...(b?B:A).o.map(o=>V[o[0]])];dist=Math.min(ca,cb)};
 const sim=dt=>{tempo-=dt;if(S.f>=2){const v=S.fome;S.fome=Math.max(0,S.fome-dt/1.75);if(v>22&&S.fome<=22)aviso('🍽️ Bateu a fome! Procure um restaurante',3.5)}if(avT>0&&(avT-=dt)<=0)$('aviso').hidden=true;
  if((chuvaEm-=dt)<=0){chuva=22;chuvaEm=1e9;aviso('🌧️ Chuva! Estrada de terra ficou lenta',3.5)}if(chuva>0&&(chuva-=dt)<=0)aviso('☀️ A chuva passou');
+ if(chuva>0){Sons.laco('chuva',.8);if((troT-=dt)<=0){troT=9+Math.random()*8;Sons.toca('trovao')}}else troT=1;if(J.oc?.sv?.t==='posto')Sons.laco('bomba',1);else if(J.oc&&!J.oc.sv)Sons.laco('agua',.9);
  if((nasce-=dt)<=0&&P.length<Math.min(3+Math.floor(S.f/3),7)){novoPedido();nasce=Math.max(3.5,8-S.f*.35)*(P.length<2?.4:1)}
  for(const k in cresce)cresce[k]-=dt;
  for(const p of P.slice())if(J.oc?.p!==p&&!T.some(t=>t.est==='aplica'&&t.alvo===p)&&(p.t-=dt)<=0){P.splice(P.indexOf(p),1);perdidos++;combo=0;if(alvo===p)alvo=null;fx.push({x:F[p.i][0],y:F[p.i][1],t:1.4,s:'Atrasou',c:'#ffb3a0'});nota(170,.25,0,'sawtooth',.06);T.forEach(t=>{if(t.alvo===p){t.alvo=null;t.r=t.r.slice(0,1)}})}
@@ -150,7 +153,7 @@ let chaveE='';const pEst=()=>{const b=!J.oc&&perto,k=[S.die|0,S.furo,S.fome|0,se
  const mal={posto:S.die<=25,borra:S.furo,rest:S.fome<=22};for(const e of $('est').children){e.className=mal[e.dataset.s]?'mal':'';e.setAttribute('aria-pressed',servico===e.dataset.s)}
  $('serv').hidden=!b;if(b){const p=PRECO[b.t]();$('serv').textContent={posto:'⛽ Abastecer',borra:'🛞 Consertar pneu',rest:'🍽️ Almoçar'}[b.t]+' · '+p+' 🪙'+(caixa()<p?' (fiado)':'')}};
 $('est').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b||!on)return;const t=b.dataset.s;servico=servico===t?null:t;gT=0;nota(700,.08)});
-$('serv').addEventListener('click',()=>{if(!on||!perto||J.oc||!PRECISA[perto.t]())return;const v=perto,d={posto:1.8,borra:2.2,rest:2.4}[v.t];J.oc={sv:v,pr:PRECO[v.t](),t:d,d};J.v=0;nota(440,.1)});
+$('serv').addEventListener('click',()=>{if(!on||!perto||J.oc||!PRECISA[perto.t]())return;const v=perto,d={posto:1.8,borra:2.2,rest:2.4}[v.t];J.oc={sv:v,pr:PRECO[v.t](),t:d,d};J.v=0;nota(440,.1);if(v.t==='borra')Sons.toca('chave')});
 let chave='';const painel=()=>{const s=Math.max(0,Math.ceil(tempo));$('ht').textContent=(s/60|0)+':'+String(s%60).padStart(2,'0');$('ht').parentNode.className=s<=15?'pouco':'';$('hm').textContent=feitos+'/'+meta;$('hc').textContent=caixa();pEst();
  const m=J.oc?(J.oc.sv?{posto:'Abastecendo…',borra:'Trocando o pneu…',rest:'Almoçando…'}[J.oc.sv.t]:J.oc.p?'Aplicando vinhaça…':'Enchendo o tanque…'):servico?'Linha azul: '+{posto:'posto de combustível',borra:'borracharia',rest:'restaurante'}[servico]:J.q<=0?'Tanque vazio: volte à usina':alvo?'Siga a linha amarela até a gota':'Esperando pedido…',k=m+J.q+cap();if(k===chave)return;chave=k;$('msg').textContent=m;$('tq').innerHTML=Array.from({length:cap()},(_,i)=>`<u class="${i<J.q?'on':''}"></u>`).join('');$('tq').setAttribute('aria-label',J.q+' de '+cap()+' cargas')};
 // ---- cenário: mapa grande com estradas e casas desenhadas por cima
@@ -255,17 +258,18 @@ const LOJA=[['motor','Motor mais forte','Seu caminhão anda mais rápido',4,l=>9
 const loja=()=>`<div class="loja">${LOJA.map(([k,n,d,mx,p])=>{const l=S[k],ch=l>=mx;return `<div class="it"><div><b>${n}</b><small>${d}</small></div><button data-c="${k}" ${ch||S.m<p(l)?'disabled':''}>${ch?'Completo':p(l)+' 🪙'}</button></div>`}).join('')}</div>`;
 let volta=null;
 const tela=h=>{$('cx').innerHTML=h;$('tela').hidden=false;$('tela').scrollTop=0};
-const menu=()=>{on=false;J=null;for(const i of ['hud','mini','base','est','serv','aviso'])$(i).hidden=true;volta=menu;tela(`<img src="icon-512.png" alt=""><h1>Rota da Vinhaça</h1><p>Dirija o caminhão de vinhaça pelas ruas e lavouras de Serrana.</p><button data-a="joga">${S.f>1?'Continuar no dia '+S.f:'Jogar'}</button>${S.f===1?'<div class="ens"><p><b>1.</b> Segure o dedo na tela e arraste: o caminhão vai para aquele lado.</p><p><b>2.</b> Siga a linha amarela até a gota, antes de o círculo acabar.</p><p><b>3.</b> Tanque vazio? Volte à usina para encher.</p></div>':`<p><b>${S.m} moedas</b> · recorde: ${S.rec} talhões num dia</p>${loja()}`}<div class="par"><button class="sec" data-a="som">Som: ${S.som?'ligado':'desligado'}</button><button class="sec" data-a="inst" ${sa()?'hidden':''}>📲 Instalar</button>${S.f>1?'<button class="sec" data-a="zera">Recomeçar</button>':''}</div><p class="mini" id="ms"></p>`)};
+const menu=()=>{on=false;J=null;for(const i of ['hud','mini','base','est','serv','aviso'])$(i).hidden=true;volta=menu;tela(`<img src="icon-512.png" alt=""><h1>Rota da Vinhaça</h1><p>Dirija o caminhão de vinhaça pelas ruas e lavouras de Serrana.</p><button data-a="joga">${S.f>1?'Continuar no dia '+S.f:'Jogar'}</button>${S.f===1?'<div class="ens"><p><b>1.</b> Segure o dedo na tela e arraste: o caminhão vai para aquele lado.</p><p><b>2.</b> Siga a linha amarela até a gota, antes de o círculo acabar.</p><p><b>3.</b> Tanque vazio? Volte à usina para encher.</p></div>':`<p><b>${S.m} moedas</b> · recorde: ${S.rec} talhões num dia</p>${loja()}`}<button class="sec" data-a="mus">${nomeMus()}</button><div class="par"><button class="sec" data-a="som">Som: ${S.som?'ligado':'desligado'}</button><button class="sec" data-a="inst" ${sa()?'hidden':''}>📲 Instalar</button>${S.f>1?'<button class="sec" data-a="zera">Recomeçar</button>':''}</div><p class="mini" id="ms"></p>`)};
 const fim=()=>{on=false;dedo=null;for(const i of ['hud','mini','base','est','serv','aviso'])$(i).hidden=true;const ok=feitos>=meta,es=ok?1+(feitos>=meta*1.25)+(feitos>=meta*1.25&&perdidos<=1):0;const dv=S.div;S.div=0;S.m=Math.max(0,S.m+ganho-gasto+es*15-dv);S.rec=Math.max(S.rec,feitos);const f=S.f;if(ok)S.f++;salva();if(ok)[523,659,784,1047].forEach((n,i)=>nota(n,.25,i*.12));else[330,262].forEach((n,i)=>nota(n,.3,i*.2));
  const di=DICAS[Math.random()*DICAS.length|0];volta=()=>tela(`<div class="est" aria-label="${es} estrelas">${'★'.repeat(es)}<s>${'★'.repeat(3-es)}</s></div><h2>${ok?'Dia '+f+' concluído!':'Faltou pouco!'}</h2><p>${feitos} de ${meta} talhões atendidos${perdidos?', '+perdidos+(perdidos>1?' atrasados':' atrasado'):', nenhum atrasado'}.<br>Ganhou ${ganho+es*15} · gastou ${gasto+dv}<br><b>${S.m} moedas</b> no cofre.</p>${loja()}<p class="dica">${di}</p><button data-a="joga">${ok?'Começar o dia '+S.f:'Tentar de novo'}</button><div class="par"><button class="sec" data-a="menu">Início</button><button class="sec" data-a="comp">Compartilhar</button></div>`);volta()};
 let ultRes='';
-$('pausa').onclick=()=>{if(!on)return;on=false;dedo=null;volta=null;tela('<h2>Jogo pausado</h2><button data-a="segue">Continuar</button><button class="sec" data-a="menu">Sair para o início</button>')};
+$('pausa').onclick=()=>{if(!on)return;on=false;dedo=null;volta=null;tela('<h2>Jogo pausado</h2><button data-a="segue">Continuar</button><button class="sec" data-a="mus">'+nomeMus()+'</button><button class="sec" data-a="menu">Sair para o início</button>')};
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&on)$('pausa').click()});
 let def=null;const sa=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone;addEventListener('beforeinstallprompt',e=>{e.preventDefault();def=e});
 $('cx').addEventListener('click',async e=>{const c=e.target.closest('[data-c]'),a=e.target.closest('[data-a]')?.dataset.a;
  if(c){const it=LOJA.find(l=>l[0]===c.dataset.c),p=it[4](S[it[0]]);if(S.m>=p&&S[it[0]]<it[3]){S.m-=p;S[it[0]]++;salva();nota(784,.1);nota(1047,.15,.08);const y=$('tela').scrollTop;volta&&volta();$('tela').scrollTop=y}return}
  if(a==='joga'&&S.f>1&&S.visto<2)tela('<h2>Novidades na cidade!</h2><div class="ens"><p><b>⛽ Posto</b><br>O caminhão gasta diesel. Abasteça e pague com moedas.</p><p><b>🛞 Borracharia</b><br>A estrada de terra pode furar o pneu.</p><p><b>🍽️ Restaurante</b><br>Motorista com fome rende menos. Pare para almoçar.</p><p>Toque num desses ícones durante o jogo e a <b>linha azul</b> mostra o caminho. Chegando lá, aperte o botão para pagar.</p></div><button data-a="ok">Entendi, bora!</button>');else if(a==='joga')comeca();else if(a==='ok'){S.visto=2;salva();comeca()}else if(a==='menu')menu();else if(a==='segue'){$('tela').hidden=true;on=true;ult=performance.now();requestAnimationFrame(passo)}
- else if(a==='som'){S.som=!S.som;salva();menu()}
+ else if(a==='mus'){trocaMusica();e.target.closest('[data-a]').textContent=nomeMus();if(S.som)Sons.previa(S.mus)}
+ else if(a==='som'){S.som=!S.som;Sons.cala();salva();menu()}
  else if(a==='zera'){const b=e.target;if(b.dataset.ok){Object.assign(S,{f:1,m:0,motor:0,tanque:0,pneu:0,cam:1,rec:0,die:100,fome:100,furo:false,div:0});salva();menu()}else{b.dataset.ok=1;b.textContent='Apagar tudo?'}}
  else if(a==='inst'){if(def){def.prompt();def=null}else $('ms').textContent='No Chrome, toque no menu ⋮ e depois em "Instalar app".'}
  else if(a==='comp'){const t=`Fiz ${S.rec} talhões num dia no Rota da Vinhaça, o jogo no mapa de Serrana! Joga também:`,u='https://jleandro1214-creator.github.io/guia-da-cana/rota-vinhaca/';if(navigator.share){try{await navigator.share({title:'Rota da Vinhaça',text:t,url:u})}catch(_){}}else open('https://wa.me/?text='+encodeURIComponent(t+' '+u),'_blank')}});

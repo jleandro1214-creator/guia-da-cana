@@ -30,11 +30,12 @@ h1{font:900 58px/.88 system-ui;letter-spacing:-2px;-webkit-text-stroke:11px #062
 @media (orientation:landscape) and (max-height:500px){#vol{width:120px;height:120px}#ac{height:104px}#card{bottom:12px;left:150px;right:160px}#col{right:112px;top:8px;grid-auto-flow:column}#cima{right:auto;width:330px}#aviso{top:20%}}
 </style></head><body>
 <canvas id="c" aria-label="Estrada em 3D"></canvas>
-<div id="hud" hidden><div id="sono"></div><div id="cima"><div id="nav"><i id="ns"></i><b id="n1"></b><small id="n2"></small></div><div id="via"></div><div id="bar"></div></div><canvas id="mini" width="200" height="200" role="button" tabindex="0" aria-label="Abrir o mapa da região"></canvas><div id="col"><button id="cam" aria-label="Mudar câmera">🎥</button><button id="buz" aria-label="Buzina">📯</button><button id="pau" aria-label="Pausar">❚❚</button></div>
+<div id="hud" hidden><div id="sono"></div><div id="cima"><div id="nav"><i id="ns"></i><b id="n1"></b><small id="n2"></small></div><div id="via"></div><div id="bar"></div></div><canvas id="mini" width="200" height="200" role="button" tabindex="0" aria-label="Abrir o mapa da região"></canvas><div id="col"><button id="cam" aria-label="Mudar câmera">🎥</button><button id="buz" aria-label="Buzina">📯</button><button id="rad" aria-label="Trocar a música do rádio">📻</button><button id="pau" aria-label="Pausar">❚❚</button></div>
 <div id="aviso" role="status" hidden></div><div id="vel"><div id="lim"></div><b id="kmh">0</b><small>km/h</small></div>
 <div id="vol" aria-label="Volante"><svg viewBox="0 0 140 140"><g id="vg"><circle cx="70" cy="70" r="58" fill="#0003" stroke="#1d2a31" stroke-width="15"/><circle cx="70" cy="70" r="58" fill="none" stroke="#fff8" stroke-width="2"/><path d="M14 66h112M70 70v56" stroke="#1d2a31" stroke-width="15"/><circle cx="70" cy="70" r="19" fill="#ffc71f" stroke="#1d2a31" stroke-width="5"/><rect x="65" y="4" width="10" height="16" rx="3" fill="#e5331b"/></g></svg></div>
 <div id="ped"><div id="fr">FREIO<br>e ré</div><div id="ac">ACELERA</div></div></div>
 <div id="card" hidden></div><div id="tela" hidden><div id="cx"></div></div>
 <div id="splash"><img src="icon-512.png" alt=""><b>Pé na Estrada</b></div>
+<script src="sons.js"></script>
 <script type="module" src="jogo.js"></script>
 </body></html>

@@ -1,5 +1,5 @@
-const CACHE = 'pe-na-estrada-v3';
-const FILES = ['./three.min.js', './base.js', './mapa.js', './mundo.js', './rua.js', './jogo.js', './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const CACHE = 'pe-na-estrada-v4';
+const FILES = ['./sons.js', './three.min.js', './base.js', './mapa.js', './mundo.js', './rua.js', './jogo.js', './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
