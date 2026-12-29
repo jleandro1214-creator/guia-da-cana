@@ -1,4 +1,4 @@
-const CACHE = 'pe-na-estrada-v1';
+const CACHE = 'pe-na-estrada-v2';
 const FILES = ['./three.min.js', './base.js', './mapa.js', './mundo.js', './jogo.js', './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
