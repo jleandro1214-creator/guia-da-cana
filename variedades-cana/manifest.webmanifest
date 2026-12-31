@@ -1,7 +1,7 @@
 {
-  "name": "Variedades de Cana – São Paulo",
-  "short_name": "Variedades",
-  "description": "Variedades de cana-de-açúcar de SP: colheita, ambiente, sanidade e pontos de atenção",
+  "name": "Variedades e Plantio da Cana",
+  "short_name": "Variedades e Plantio",
+  "description": "Variedades de cana de SP e ficha de qualidade do plantio, no mesmo app",
   "lang": "pt-BR",
   "id": "./",
   "start_url": "./",
@@ -26,6 +26,18 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Plantio",
+      "url": "plantio.html",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
